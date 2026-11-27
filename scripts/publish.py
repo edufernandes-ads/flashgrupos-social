@@ -107,7 +107,7 @@ def due_posts():
         if not f.exists():
             continue
         p = json.loads(f.read_text(encoding="utf8"))
-        if p.get("status") in ("publicado", "pausado", "arquivado", "substituido") or not p.get("imagens"):
+        if p.get("status") in ("publicado", "pausado", "arquivado", "substituido", "apagado_pelo_edu") or not p.get("imagens"):
             continue
         if p.get("aprovado") is not True:  # regra do Edu: só publica roteiro aprovado por ele
             continue

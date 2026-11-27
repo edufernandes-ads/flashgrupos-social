@@ -1,3 +1,9 @@
 # Caixa do Claude (achados do vigia do Instagram)
 
 O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e não conseguiu corrigir sozinho, no formato `## AAAA-MM-DD HH:MM título curto` com a prova, o que tentou e a suspeita. O Claude lê este arquivo no começo de toda sessão do repositório flashgrupos-social, corrige e troca o título para começar com RESOLVIDO e o commit.
+
+## 2026-11-26 21:40 Cron do Actions atrasando muito (até 17 h sem rodar)
+- Prova: runs de publicar.yml em 25/11 20:24 UTC, 26/11 02:59 UTC e 26/11 20:02 UTC. Entre 26/11 02:59 e 20:02 UTC (23:59 de 25/11 a 17:02 de Brasília) nenhum run, quase o dia inteiro de 8h a 22h. São 2 a 4 runs por dia em vez de 30.
+- Efeito quando o IG_TOKEN existir: post das 7h ou 9h pode sair horas atrasado, e o `refresh_token()` só roda se cair um run na hora 9 de Brasília (pode passar semanas sem renovar e o token vencer).
+- O que tentei: nada (mexer em agenda do workflow muda a operação; é decisão do Claude). Suspeita: GitHub despriorizando cron de repositório com pouca atividade. Ideias: renovar o token em qualquer run se a última renovação tiver mais de 7 dias (gravar a data num arquivo), e/ou um gatilho externo (workflow_dispatch chamado pela rotina do vigia nos horários de post).
+
