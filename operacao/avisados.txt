@@ -1,0 +1,2 @@
+2026-11-27 IG_TOKEN ausente (secret não configurado)
+2026-11-27 nenhum post aprovado nas próximas 48 h
