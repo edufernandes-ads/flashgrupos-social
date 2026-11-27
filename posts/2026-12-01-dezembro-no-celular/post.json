@@ -16,8 +16,8 @@
   "slides": [
     {
       "tipo": "capa",
-      "titulo": "Dezembro inteiro de compras. Você vai passar *no celular*?",
-      "sub": "12.12, confraternização, Natal e filho de férias. Tudo no mesmo mês.",
+      "titulo": "Dezembro de compras. Vai passar *no celular*?",
+      "sub": "12.12, Natal e filho de férias no mesmo mês.",
       "mascote": true
     },
     {
@@ -43,11 +43,9 @@
       "corpo": "Filho de férias te chamando e você no canto da sala, mandando \"só mais uma oferta\"."
     },
     {
-      "tipo": "tela",
-      "imagem": "auto.jpg",
-      "recorte": [0.03, 0.225, 0.97, 0.465],
+      "tipo": "texto",
       "titulo": "Com o envio automático ligado, as ofertas saem *sem você no celular*.",
-      "legenda": "Cada oferta com seu link e seu cupom, no horário que você definir."
+      "corpo": "Cada oferta com seu link e seu cupom, no horário que você definir."
     },
     {
       "tipo": "cta",
@@ -55,5 +53,14 @@
       "sub": "Teste 7 dias com garantia: link na bio",
       "botao": "Link na bio"
     }
-  ]
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "tema_usado": "natal"
 }

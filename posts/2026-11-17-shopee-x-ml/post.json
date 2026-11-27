@@ -4,7 +4,7 @@
   "formato": "carrossel",
   "tema": "auto",
   "pauta": "Comparação de lojas: Shopee e Mercado Livre no mesmo grupo (produto no fim)",
-  "legenda": "Shopee ou Mercado Livre no grupo de achadinhos? coloquei lado a lado e a minha resposta é: as duas.\n\nShopee: mais de 5 milhões de afiliados e pedidos via afiliados mais de 200% maiores em abril/2026 contra abril/2025 (dados da empresa, no O Povo). ticket baixo e datas duplas todo mês.\n\nMercado Livre: programa de afiliados cresceu 342% em 2025, comissão de até 16% conforme a categoria e frete grátis a partir de R$ 19 (Exame).\n\njuntas, uma cobre a outra. no Flash Grupos você escolhe quanto de cada loja vai para o grupo.\n\nqual vende mais no seu? comenta Shopee ou ML. e se quiser as duas no automático, testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro.\n\nlink na bio",
+  "legenda": "Shopee ou Mercado Livre no grupo de achadinhos? coloquei lado a lado e a minha resposta é: as duas.\n\nShopee: mais de 5 milhões de afiliados e pedidos via afiliados mais de 200% maiores em abril/2026 contra abril/2025 (dados da empresa, no O Povo). ticket baixo e datas duplas todo mês.\n\nMercado Livre: programa de afiliados cresceu 342% em 2025, comissão de até 16% conforme a categoria e frete grátis a partir de R$ 19 (Exame).\n\njuntas, uma cobre a outra. o Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher.\n\nqual vende mais no seu? comenta Shopee ou ML. e se quiser as duas no automático, testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro.\n\nlink na bio",
   "hashtags": [
     "achadinhosshopee",
     "afiliadomercadolivre",
@@ -26,7 +26,7 @@
         "rotulo": "Shopee",
         "itens": [
           "5 milhões de afiliados",
-          "Pedidos +200% (O Povo)"
+          "Pedidos +200% (abr/26, O Povo)"
         ]
       },
       "direita": {
@@ -63,7 +63,7 @@
     {
       "tipo": "texto",
       "titulo": "As duas lojas *num lugar só*.",
-      "corpo": "O Flash Grupos monta ofertas das duas com o seu link e cupom. Você escolhe quanto vai de cada."
+      "corpo": "O Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher."
     },
     {
       "tipo": "cta",
