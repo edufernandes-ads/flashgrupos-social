@@ -104,19 +104,19 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 26/11 | qui | Imagem única | Humor | black | "Amanhã é Black Friday. A preguiça já deixou tudo rodando." |
 | 27/11 | sex | Imagem única (7h) | Humor | black | "Hoje a preguiça descansa. O grupo trabalha." |
 | 29/11 | dom | Carrossel 5 | Educação | black | "Cyber Monday amanhã: confira isso hoje à noite." (tela: dashboard.jpg) |
-| 30/11 | seg | Reel | Bastidores | black | "Fim do Black November. O que aprendemos no painel." |
+| 30/11 | seg | Carrossel 7 (19h) | Educação | black | EVERGREEN posts/2026-11-09-comissao-caiu: "Os mesmos 3% de comissão. R$ 0,90 ou R$ 9." (era Reel de bastidor; robô não publica Reel e não há dado real do painel para bastidor) |
 | 01/12 | ter | Carrossel 6 | Dor do tempo | natal | "Dezembro inteiro de compras. Você vai passar no celular?" (abre Black Natalina) |
 | 02/12 | qua | Carrossel 5 | Produto | natal | "Presente fitness, casa, pet: cada nicho com seus grupos." (tela: segmentos.jpg) |
-| 03/12 | qui | Reel | Produto | natal | "30 segundos de uma oferta saindo sozinha." (tela gravada: fila.jpg) |
+| 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (era Reel com fila.jpg, que repete o fixado 2; re-render no tema natal) |
 | 07/12 | seg | Carrossel 6 | Educação | natal | "12.12 vem aí: o checklist do seu grupo." |
 | 08/12 | ter | Imagem única | Humor | natal | "Lista de Natal da preguiça: 1. Dormir. 2. O grupo envia." |
-| 09/12 | qua | Carrossel 5 | Produto | natal | "Seu grupo pode ficar parecendo robô? Veja o que você controla." |
-| 10/12 | qui | Carrossel 5 | Educação | natal | "Chamada da oferta: 4 estilos para o Natal (Padrão, Urgência, Desejo, Humor)." |
+| 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (mesmo ângulo do gancho antigo "parecendo robô"; re-render natal) |
+| 10/12 | qui | Carrossel 6 (9h) | Educação | natal | EVERGREEN posts/2026-11-17-shopee-x-ml: "Shopee e Mercado Livre: o melhor das duas." (2 dias antes do 12.12; re-render natal). "Chamada da oferta: 4 estilos" vira reserva: repete o slide 2 do post de 09/12 |
 | 12/12 | sáb | Imagem única (9h) | Humor | natal | "Hoje é 12.12. Você no almoço, o grupo no ritmo." |
 | 14/12 | seg | Carrossel 5 | Produto | natal | "Grupo lotou na promoção? O link troca de grupo sozinho." (tela: redirecionadores.jpg) |
 | 15/12 | ter | Carrossel 6 | Educação | natal | "Gestor de tráfego: custo por membro ou custo por quem ficou?" (tela: membros.jpg) |
-| 16/12 | qua | Reel | Produto | natal | "Mandei oferta da fila do mercado." (tela: controle.jpg) |
-| 17/12 | qui | Carrossel 6 | Bastidores | natal | "Perguntas que vocês mais fazem (é seguro conectar? preciso configurar?)." |
+| 16/12 | qua | Carrossel 7 (12h) | Educação | natal | EVERGREEN posts/2026-11-16-nota-por-marca: "Comissão extra de marca: receba certinho." (era Reel com controle.jpg, que repete o fixado 2; trocar "Antes de dezembro" por "Antes de fechar o ano"; re-render natal) |
+| 17/12 | qui | Carrossel 6 | Bastidores | natal | "Perguntas que vocês mais fazem (preciso configurar? quais lojas entram?)." (número seguro já sai em 03/12) |
 | 21/12 | seg | Carrossel 5 | Educação | natal | "Semana do Natal: oferta de última hora que ainda chega." |
 | 22/12 | ter | Imagem única | Humor | natal | "A preguiça já embrulhou os presentes. O grupo segue enviando." |
 | 23/12 | qua | Carrossel 5 | Dor do tempo | natal | "Quantas horas você passou montando oferta em 2026?" |
@@ -124,8 +124,10 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 25/12 | sex | Imagem única | Bastidores | natal | "Feliz Natal da preguiça e do time Flash Grupos." (sem venda) |
 | 28/12 | seg | Carrossel 6 | Bastidores | natal | "O que entrou no painel em 2026." (só funções reais) |
 | 29/12 | ter | Carrossel 5 | Educação | natal | "Planeje janeiro: nichos, grupos e horários." (tela: segmentos.jpg) |
-| 30/12 | qua | Reel | Dor do tempo | natal | "Meta de 2027: menos celular, mais vida." |
+| 30/12 | qua | Imagem única (12h) | Dor do tempo | natal | "Meta de 2027: menos celular, mais vida." (era Reel; robô não publica Reel) |
 | 31/12 | qui | Imagem única | Humor | natal | "À meia-noite o grupo descansa. Ele não envia de madrugada." |
+
+Atualizado em 26/11/2026 (estrategia-calendario): o robô (scripts/publish.py) só publica imagem única, carrossel e story. Todo Reel do calendário virou carrossel ou imagem. De 23/11 a 26/11 nada saiu (sem pasta, posts de data da Black, não voltam). Os 5 evergreen de novembro foram remarcados (30/11, 03/12, 09/12, 10/12, 16/12); os de dezembro precisam de re-render no tema natal antes da aprovação.
 
 Stories em todas as datas: contagem regressiva para 11.11, Black Friday, 12.12 e Natal; enquete "quantos grupos você tem?"; caixinha "qual sua maior dor no grupo?".
 

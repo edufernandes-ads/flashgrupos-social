@@ -1,0 +1,67 @@
+{
+  "data": "2026-11-29",
+  "hora": "20:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "pauta": "Educação, objetivo salvamento: checklist de domingo à noite para o grupo estar pronto na Cyber Monday (30/11). Produto em 1 slide (tela dashboard.jpg, bloco Precisa de atenção)",
+  "aprovado": false,
+  "legenda": "cyber monday é amanhã (30/11) e tem oferta da black ainda rodando no grupo.\n\no que eu confiro hoje à noite, antes de dormir:\num link de cada loja, para ver se puxou\noferta da black que já acabou, fora do grupo\ncupom com a validade conferida\ngrupo perto de 1.024 pessoas, que é o limite do WhatsApp (Canaltech), já com o próximo aberto\n\nsalva para riscar item por item hoje 🌙\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "blacknovember",
+    "grupodeofertas",
+    "grupodeachadinhos",
+    "flashgrupos"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Cyber Monday amanhã: *confira isso hoje à noite.*",
+      "sub": "Domingo, depois da janta, celular na mão. Salva e risca.",
+      "mascote": true
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Antes de dormir",
+      "icone": "check",
+      "itens": [
+        "Link de cada loja puxando",
+        "Oferta da Black vencida fora",
+        "Cupom com validade conferida",
+        "Ritmo espaçado, nada de rajada"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "grande": "1.024",
+      "titulo": "é o limite de um grupo de WhatsApp.",
+      "corpo": "Grupo quase lotado? Abra o próximo hoje e troque o link de convite (Canaltech)."
+    },
+    {
+      "tipo": "tela",
+      "imagem": "dashboard.jpg",
+      "recorte": [
+        0.02,
+        0.36,
+        0.98,
+        0.5
+      ],
+      "titulo": "Se o número cair *na segunda*, você fica sabendo.",
+      "legenda": "Número caiu, grupo cheio, fila parada: o Flash Grupos avisa no seu WhatsApp."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Teste 7 dias *com garantia*.",
+      "sub": "Não gostou, devolvemos seu dinheiro. Sem fidelidade.",
+      "botao": "Link na bio"
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "tema_usado": "black"
+}

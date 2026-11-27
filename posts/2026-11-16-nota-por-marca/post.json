@@ -1,6 +1,6 @@
 {
-  "data": "2026-11-16",
-  "hora": "19:00",
+  "data": "2026-12-16",
+  "hora": "12:00",
   "formato": "carrossel",
   "tema": "auto",
   "pauta": "Dúvida respondida: NFS-e por marca na comissão extra da Shopee (produto no fim)",
@@ -48,7 +48,7 @@
     },
     {
       "tipo": "lista",
-      "titulo": "Antes de dezembro",
+      "titulo": "Antes de fechar o ano",
       "itens": [
         "Liste as marcas que pagaram extra",
         "Leve a lista ao seu contador",
@@ -67,7 +67,7 @@
       "botao": "Começar pelo link na bio"
     }
   ],
-  "tema_usado": "black",
+  "tema_usado": "natal",
   "imagens": [
     "slide-01.jpg",
     "slide-02.jpg",

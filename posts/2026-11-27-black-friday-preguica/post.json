@@ -1,0 +1,27 @@
+{
+  "data": "2026-11-27",
+  "hora": "07:00",
+  "formato": "imagem",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Humor, alcance e envio por DM: a afiliada vive a Black Friday enquanto o grupo envia (bordão do mês usado aqui)",
+  "legenda": "hoje a preguiça descansa. o grupo trabalha.\n\nsexta de Black Friday, 7 da manhã, você ainda de pijama. às 9h a primeira oferta sai no grupo sozinha.\n\nvocê leva as crianças na escola, faz a sua comprinha, volta pra cama. ele segue mandando oferta com o seu link e o seu cupom, a cada 7 a 10 minutos.\n\nmanda pra amiga que vai passar o dia gerando link na mão 😅\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "blackfriday",
+    "blacknovember",
+    "grupodeachadinhos",
+    "apreguicadescansa"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Hoje a preguiça descansa. *O grupo trabalha.*",
+      "sub": "Teste 7 dias com garantia: link na bio",
+      "mascote": true
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg"
+  ],
+  "tema_usado": "black"
+}

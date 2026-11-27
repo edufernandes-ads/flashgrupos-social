@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-08",
+  "hora": "19:00",
+  "formato": "imagem",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Humor, alcance: lista de Natal da preguiça, ela descansa e o grupo envia",
+  "legenda": "lista de Natal da preguiça: 1. dormir. 2. o grupo envia.\n\nterça, 19h, você embrulhando presente na sala. no grupo, oferta da Shopee e do Mercado Livre saindo com o seu link e o seu cupom.\n\n12.12 chegando e ninguém merece passar a semana gerando link na mão.\n\nmanda pra amiga que ainda posta grupo por grupo 🎁\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "natal",
+    "1212shopee",
+    "grupodeachadinhos",
+    "blacknatalina",
+    "apreguicadescansa"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Lista de Natal da preguiça: 1. Dormir. 2. *O grupo envia.*",
+      "sub": "Teste 7 dias com garantia: link na bio",
+      "mascote": true
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg"
+  ],
+  "tema_usado": "natal"
+}

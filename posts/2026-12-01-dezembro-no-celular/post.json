@@ -1,0 +1,59 @@
+{
+  "data": "2026-12-01",
+  "hora": "19:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Dor do tempo, abre a Black Natalina: dezembro inteiro de compras (12.12, confraternização, Natal, filhos de férias) e a conta de montar oferta na mão. Objetivo: identificação e compartilhamento.",
+  "legenda": "dezembro inteiro de compras. você vai passar no celular?\n\n12.12, amigo secreto, ceia, filho de férias em casa. e a oferta não espera.\nachar produto, gerar link, pôr cupom, escrever, mandar grupo por grupo. o dia todo.\ncom o envio automático do Flash Grupos ligado, cada oferta sai com seu link e seu cupom, no horário que você definir.\nmanda pra amiga que vai passar o Natal no celular 🎄\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "1212shopee",
+    "grupodeofertas",
+    "grupodeachadinhos",
+    "blacknatalina"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Dezembro inteiro de compras. Você vai passar *no celular*?",
+      "sub": "12.12, confraternização, Natal e filho de férias. Tudo no mesmo mês.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "titulo": "12.12, 9h da manhã. *Oferta relâmpago no ar.*",
+      "corpo": "Link, cupom, texto, cola grupo por grupo. Quando chega no último grupo, já esgotou."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cada oferta, *na mão*:",
+      "icone": "x",
+      "itens": [
+        "Achar o produto",
+        "Gerar link e pôr cupom",
+        "Escrever o texto",
+        "Mandar grupo por grupo",
+        "Repetir o dia inteiro"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Dia 24, *ceia na mesa*.",
+      "corpo": "Filho de férias te chamando e você no canto da sala, mandando \"só mais uma oferta\"."
+    },
+    {
+      "tipo": "tela",
+      "imagem": "auto.jpg",
+      "recorte": [0.03, 0.225, 0.97, 0.465],
+      "titulo": "Com o envio automático ligado, as ofertas saem *sem você no celular*.",
+      "legenda": "Cada oferta com seu link e seu cupom, no horário que você definir."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Dezembro com mais *tempo pra você*.",
+      "sub": "Teste 7 dias com garantia: link na bio",
+      "botao": "Link na bio"
+    }
+  ]
+}
