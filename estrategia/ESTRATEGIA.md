@@ -106,9 +106,9 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 29/11 | dom | Carrossel 5 | Educação | black | "Cyber Monday amanhã: confira isso hoje à noite." (tela: dashboard.jpg) |
 | 30/11 | seg | Carrossel 7 (19h) | Educação | black | EVERGREEN posts/2026-11-09-comissao-caiu: "Os mesmos 3% de comissão. R$ 0,90 ou R$ 9." (era Reel de bastidor; robô não publica Reel e não há dado real do painel para bastidor) |
 | 01/12 | ter | Carrossel 6 | Dor do tempo | natal | "Dezembro inteiro de compras. Você vai passar no celular?" (abre Black Natalina) |
-| 02/12 | qua | Carrossel 5 | Produto | natal | "Presente fitness, casa, pet: cada nicho com seus grupos." (tela: segmentos.jpg) |
+| 02/12 | qua | Carrossel 5 (12h) | Produto | natal | posts/2026-12-02-qual-nicho-vende: "Fit, casa ou pet: qual grupo vende mais?" (tela: segmentos.jpg; etiqueta e Sub ID por nicho) |
 | 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (era Reel com fila.jpg, que repete o fixado 2; re-render no tema natal) |
-| 07/12 | seg | Carrossel 6 | Educação | natal | "12.12 vem aí: o checklist do seu grupo." |
+| 07/12 | seg | Carrossel 6 (19h) | Educação | natal | posts/2026-12-07-checklist-1212: "12.12 no sábado: o checklist do seu grupo." |
 | 08/12 | ter | Imagem única | Humor | natal | "Lista de Natal da preguiça: 1. Dormir. 2. O grupo envia." |
 | 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (mesmo ângulo do gancho antigo "parecendo robô"; re-render natal) |
 | 10/12 | qui | Carrossel 6 (9h) | Educação | natal | EVERGREEN posts/2026-11-17-shopee-x-ml: "Shopee e Mercado Livre: o melhor das duas." (2 dias antes do 12.12; re-render natal). "Chamada da oferta: 4 estilos" vira reserva: repete o slide 2 do post de 09/12 |

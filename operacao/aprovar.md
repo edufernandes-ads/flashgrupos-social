@@ -2,10 +2,10 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 26/11/2026 22:30.
+Atualizado: 27/11/2026 10:50.
 
 ## 27/11 sex 07:00  ·  imagem  ·  posts/2026-11-27-black-friday-preguica
-Black Friday: só vale se for aprovado até umas 12h de 27/11 (e com o IG_TOKEN configurado). Depois disso o vigia arquiva.
+Black Friday: a hora (7h de 27/11) já passou sem publicar, porque o IG_TOKEN não está configurado. Só sai hoje se o token for configurado e o post aprovado; o vigia arquiva em 29/11.
 - Slide 1: Hoje a preguiça descansa. O grupo trabalha. | Teste 7 dias com garantia: link na bio
 - Legenda: hoje a preguiça descansa. o grupo trabalha. / sexta de Black Friday, 7 da manhã, você ainda de pijama. às 9h a primeira oferta sai no grupo sozinha. / você leva as crianças na escola, faz a sua comprinha, volta pra cama. ele segue mandando oferta com o seu link e o seu cupom, a cada 7 a 10 minutos. / manda pra amiga que vai passar o dia gerando link na mão 😅 / teste 7 dias com garantia: link na bio
 - Hashtags: #blackfriday #blacknovember #grupodeachadinhos #apreguicadescansa
@@ -40,6 +40,16 @@ Black Friday: só vale se for aprovado até umas 12h de 27/11 (e com o IG_TOKEN 
 - Legenda: dezembro inteiro de compras. você vai passar no celular? / 12.12, amigo secreto, ceia, filho de férias em casa. e a oferta não espera. / achar produto, gerar link, pôr cupom, escrever, mandar grupo por grupo. o dia todo. / com o envio automático do Flash Grupos ligado, cada oferta sai com seu link e seu cupom, no horário que você definir. / manda pra amiga que vai passar o Natal no celular 🎄 / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #1212shopee #grupodeofertas #grupodeachadinhos #blacknatalina
 
+## 02/12 qua 12:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende
+Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: 01, 02 e 03/12 fecham os três com "Teste 7 dias"; se quiser respiro, troque a ordem com um post de educação.
+- Slide 1: Fit, casa ou pet: qual grupo vende mais? | Dá pra saber. É só marcar o link de cada nicho.
+- Slide 2: 2 de janeiro, relatório aberto. | Saiu legging, panela e caminha de pet. Está tudo somado. Qual grupo vendeu o quê?
+- Slide 3: Marque o link de cada nicho: | Shopee: um Sub ID por nicho; Mercado Livre: uma etiqueta por nicho; A venda volta marcada com o nicho
+- Slide 4: No Flash Grupos, cada segmento sai com a sua etiqueta. | (tela: Tela real: segmento Fitness com etiqueta do Mercado Livre e dados da Shopee próprios.)
+- Slide 5: Em janeiro, você já sabe qual nicho puxar. | Teste 7 dias com garantia: link na bio | Link na bio
+- Legenda: grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais? / a resposta tá no próprio link de afiliado. / na Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho. / aí a venda do grupo fit aparece separada da venda do grupo de casa. / no Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho. / salva pra deixar isso pronto antes do 12.12 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #blacknatalina
+
 ## 03/12 qui 09:00  ·  carrossel  ·  posts/2026-11-12-mito-ban
 - Slide 1: Número seguro e grupo vendendo todo dia. | 5 hábitos de quem vive de grupo de ofertas.
 - Slide 2: Um chip só para os grupos. | Seus contatos e conversas pessoais ficam no outro número. O grupo ganha casa própria.
@@ -51,6 +61,16 @@ Black Friday: só vale se for aprovado até umas 12h de 27/11 (e com o IG_TOKEN 
 - Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
 - Legenda: 5 hábitos de quem vive de grupo de ofertas e quer o número firme por muito tempo. / o que mais derruba conta de WhatsApp, segundo matéria do Estado de Minas (fev/2026): versão modificada do app (GB, Plus, Aero), disparo em massa por ferramenta não autorizada e mensagem para lista comprada. ter grupo de oferta, por si só, não está nessa lista. / e desde 2024 quem é adicionado num grupo vê quem adicionou e há quanto tempo o grupo existe (TNH1). por isso grupo bom cresce com convite, não adicionando gente. / no Flash Grupos o envio já vem espaçado, só de dia, com até 3 números revezando e aviso no seu WhatsApp se algo parar. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #whatsapp #gruposdewhatsapp #grupodeachadinhos #afiliadainiciante #flashgrupos
+
+## 07/12 seg 19:00  ·  carrossel  ·  posts/2026-12-07-checklist-1212
+- Slide 1: 12.12 no sábado: o checklist do seu grupo. | Cinco dias para deixar pronto. Salva e vai riscando.
+- Slide 2: Lista de presentes do grupo | Amigo secreto até R$ 50; Brinquedo para as férias; Coisa de casa para a ceia; Uma oferta de ticket maior
+- Slide 3: Na conta da comissão | Frete não entra: conta só o produto (Escola do Afiliado); Comprar presente pelo seu link? Leia antes as regras do programa
+- Slide 4: Quem pede o link no privado quer o link agora. | Deixe hoje uma resposta pronta com o link das ofertas fortes. Sábado, é só colar.
+- Slide 5: Sábado, 20h: você no amigo secreto. | Na regra recomendada do Flash Grupos, ofertas saem das 9h às 21h, com seu link e cupom.
+- Slide 6: Salva e risca até sábado. | Teste 7 dias com garantia: link na bio. | Link na bio
+- Legenda: 12.12 cai no sábado e eu já comecei a lista hoje. / o que eu deixo pronto até lá: / oferta pensando em quem compra presente: amigo secreto, criança de férias, ceia / frete não entra na comissão, só o valor do produto (Escola do Afiliado) / vai comprar seus presentes pelo seu link? lê as regras do programa antes / resposta pronta com o link das ofertas fortes, pra quem chamar no privado / salva e manda pra amiga que tem grupo 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #1212shopee #grupodeachadinhos #afiliadashopee #blacknatalina
 
 ## 08/12 ter 19:00  ·  imagem  ·  posts/2026-12-08-lista-natal-preguica
 - Slide 1: Lista de Natal da preguiça: 1. Dormir. 2. O grupo envia. | Teste 7 dias com garantia: link na bio
@@ -80,5 +100,3 @@ Black Friday: só vale se for aprovado até umas 12h de 27/11 (e com o IG_TOKEN 
 
 ## Fora da lista por enquanto
 - 09/12 qua 12:00 posts/2026-11-18-grupo-de-robo: reprovado na revisão (dava a entender que o produto cuida da avaliação do produto); corrigido, falta revisar de novo.
-- 02/12 qua 12:00 (segmentos, post de venda): pendente, precisa do processo obrigatório de venda (2 conceitos, 2 copys, revisor).
-- 07/12 seg 19:00 (checklist do 12.12): ainda sem roteiro.

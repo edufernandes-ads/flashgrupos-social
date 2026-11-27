@@ -1,0 +1,69 @@
+{
+  "data": "2026-12-07",
+  "hora": "19:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Educação (checklist de data), objetivo salvamento e compartilhamento: o que deixar pronto de segunda a sábado para o 12.12. Sem repetir os itens da Cyber Monday nem do checklist-black. Produto em 1 slide (slide 5, regras recomendadas 9h às 21h). Fatos só com fonte fora de concorrente: frete (Escola do Afiliado). Cookie, encurtador, compra pelo próprio link e resposta rápida só tinham fonte DivulgaNinja: cortados ou virados conselho sem afirmação.",
+  "legenda": "12.12 cai no sábado e eu já comecei a lista hoje.\n\no que eu deixo pronto até lá:\noferta pensando em quem compra presente: amigo secreto, criança de férias, ceia\nfrete não entra na comissão, só o valor do produto (Escola do Afiliado)\nvai comprar seus presentes pelo seu link? lê as regras do programa antes\nresposta pronta com o link das ofertas fortes, pra quem chamar no privado\n\nsalva e manda pra amiga que tem grupo 🎄\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "1212shopee",
+    "grupodeachadinhos",
+    "afiliadashopee",
+    "blacknatalina"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "12.12 no sábado: *o checklist do seu grupo.*",
+      "sub": "Cinco dias para deixar pronto. Salva e vai riscando.",
+      "mascote": true
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lista de *presentes do grupo*",
+      "icone": "check",
+      "itens": [
+        "Amigo secreto até R$ 50",
+        "Brinquedo para as férias",
+        "Coisa de casa para a ceia",
+        "Uma oferta de ticket maior"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Na conta da *comissão*",
+      "icone": "check",
+      "itens": [
+        "Frete não entra: conta só o produto (Escola do Afiliado)",
+        "Comprar presente pelo seu link? Leia antes as regras do programa"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Quem pede o link no privado *quer o link agora.*",
+      "corpo": "Deixe hoje uma resposta pronta com o link das ofertas fortes. Sábado, é só colar."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Sábado, 20h: *você no amigo secreto.*",
+      "corpo": "Na regra recomendada do Flash Grupos, ofertas saem das 9h às 21h, com seu link e cupom."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Salva e risca *até sábado.*",
+      "sub": "Teste 7 dias com garantia: link na bio.",
+      "botao": "Link na bio"
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "tema_usado": "natal"
+}

@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-02",
+  "hora": "12:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Produto (venda), Conceito B: qual nicho vende mais? Ensina Sub ID na Shopee e etiqueta no Mercado Livre por nicho, 1 slide de produto com a tela de Segmentos (recorte sem os contadores de demonstração). Junção revisada das versões v1 e v2. Objetivo: venda e salvamento.",
+  "legenda": "grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais?\n\na resposta tá no próprio link de afiliado.\nna Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho.\naí a venda do grupo fit aparece separada da venda do grupo de casa.\nno Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho.\nsalva pra deixar isso pronto antes do 12.12 🎄\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "afiliadoshopee",
+    "afiliadomercadolivre",
+    "grupodeachadinhos",
+    "blacknatalina"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Fit, casa ou pet: *qual grupo vende mais?*",
+      "sub": "Dá pra saber. É só marcar o link de cada nicho.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "titulo": "2 de janeiro, *relatório aberto*.",
+      "corpo": "Saiu legging, panela e caminha de pet. Está tudo somado. Qual grupo vendeu o quê?"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Marque *o link de cada nicho*:",
+      "icone": "check",
+      "itens": [
+        "Shopee: um Sub ID por nicho",
+        "Mercado Livre: uma etiqueta por nicho",
+        "A venda volta marcada com o nicho"
+      ]
+    },
+    {
+      "tipo": "tela",
+      "titulo": "No Flash Grupos, cada segmento sai *com a sua etiqueta*.",
+      "imagem": "segmentos.jpg",
+      "recorte": [
+        0.03,
+        0.41,
+        0.97,
+        0.76
+      ],
+      "legenda": "Tela real: segmento Fitness com etiqueta do Mercado Livre e dados da Shopee próprios."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Em janeiro, você já sabe *qual nicho puxar*.",
+      "sub": "Teste 7 dias com garantia: link na bio",
+      "botao": "Link na bio"
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "tema_usado": "natal"
+}

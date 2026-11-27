@@ -2,6 +2,11 @@
 
 O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e não conseguiu corrigir sozinho, no formato `## AAAA-MM-DD HH:MM título curto` com a prova, o que tentou e a suspeita. O Claude lê este arquivo no começo de toda sessão do repositório flashgrupos-social, corrige e troca o título para começar com RESOLVIDO e o commit.
 
+## 2026-11-27 10:45 Render na rotina: python3 da nuvem sem Pillow que funcione
+- Prova: na rodada de 27/11 10:30, `python3 scripts/render.py` (python 3.11 em /usr/local/bin) falhou com `ImportError: cannot import name '_imaging'` do Pillow do sistema, e o `pip install playwright` do REVISAO-HORA.md (item E) instala playwright 1.65, que não acha o Chromium pré-instalado (/opt/pw-browsers é da versão 1.63).
+- O que funcionou: `python3 -m pip install "playwright==1.63.0"` e Pillow 13 instalado à parte via PYTHONPATH. Os posts saíram certos.
+- Sugestão: trocar a linha do ambiente no item E do REVISAO-HORA.md por `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` (ou fixar versões num requirements), sem `playwright install`. Não mexi porque o REVISAO-HORA.md é a regra da rotina.
+
 ## 2026-11-26 21:40 Cron do Actions atrasando muito (até 17 h sem rodar)
 - Prova: runs de publicar.yml em 25/11 20:24 UTC, 26/11 02:59 UTC e 26/11 20:02 UTC. Entre 26/11 02:59 e 20:02 UTC (23:59 de 25/11 a 17:02 de Brasília) nenhum run, quase o dia inteiro de 8h a 22h. São 2 a 4 runs por dia em vez de 30.
 - Efeito quando o IG_TOKEN existir: post das 7h ou 9h pode sair horas atrasado, e o `refresh_token()` só roda se cair um run na hora 9 de Brasília (pode passar semanas sem renovar e o token vencer).
