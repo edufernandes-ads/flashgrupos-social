@@ -2,10 +2,10 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 27/11/2026 10:50.
+Atualizado: 27/11/2026 21:45.
 
 ## 27/11 sex 07:00  ·  imagem  ·  posts/2026-11-27-black-friday-preguica
-Black Friday: a hora (7h de 27/11) já passou sem publicar, porque o IG_TOKEN não está configurado. Só sai hoje se o token for configurado e o post aprovado; o vigia arquiva em 29/11.
+Black Friday: não saiu (IG_TOKEN não configurado) e o robô para às 22h de hoje. Não precisa aprovar; o vigia arquiva em 29/11.
 - Slide 1: Hoje a preguiça descansa. O grupo trabalha. | Teste 7 dias com garantia: link na bio
 - Legenda: hoje a preguiça descansa. o grupo trabalha. / sexta de Black Friday, 7 da manhã, você ainda de pijama. às 9h a primeira oferta sai no grupo sozinha. / você leva as crianças na escola, faz a sua comprinha, volta pra cama. ele segue mandando oferta com o seu link e o seu cupom, a cada 7 a 10 minutos. / manda pra amiga que vai passar o dia gerando link na mão 😅 / teste 7 dias com garantia: link na bio
 - Hashtags: #blackfriday #blacknovember #grupodeachadinhos #apreguicadescansa
@@ -77,6 +77,18 @@ Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do re
 - Legenda: lista de Natal da preguiça: 1. dormir. 2. o grupo envia. / terça, 19h, você embrulhando presente na sala. no grupo, oferta da Shopee e do Mercado Livre saindo com o seu link e o seu cupom. / 12.12 chegando e ninguém merece passar a semana gerando link na mão. / manda pra amiga que ainda posta grupo por grupo 🎁 / teste 7 dias com garantia: link na bio
 - Hashtags: #natal #1212shopee #grupodeachadinhos #blacknatalina #apreguicadescansa
 
+## 09/12 qua 12:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo
+- Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
+- Slide 2: Oferta escolhida a dedo. | Produto com boa avaliação e muitas vendas chama mais clique que produto aleatório.
+- Slide 3: Chamada que dá vontade. | Uma frase com o jeito do seu grupo antes do link: urgência, desejo ou humor.
+- Slide 4: Cupom na cara. | O código logo antes do link. Menos passos entre ver a oferta e comprar.
+- Slide 5: Hora certa. | Oferta espaçada, nada de madrugada. Promoção boa chega quando a pessoa está acordada.
+- Slide 6: Você presente. | Uma enquete de vez em quando e resposta para quem pergunta. O grupo percebe.
+- Slide 7: O Flash Grupos ajuda nos quatro primeiros. | Vitrine com comissão e vendas, chamada por IA, cupom e horário certos. O quinto é com você.
+- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
+- Legenda: o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir. / os detalhes que fazem diferença: / oferta escolhida, com avaliação e vendas / uma chamada com o jeito do seu grupo / cupom pronto antes do link / horário certo / você aparecendo de vez em quando, numa enquete ou respondendo dúvida / o Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #grupodeachadinhos #blacknatalina
+
 ## 10/12 qui 09:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml
 - Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
 - Slide 2: As duas estão crescendo | Shopee: 5 milhões de afiliados; Pedidos +200% (abr/26, O Povo) | Mercado Livre: Programa +342% em 2025; Até 16% por categoria (Exame)
@@ -99,4 +111,4 @@ Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do re
 - Hashtags: #afiliadoshopee #marketingdeafiliados #afiliadainiciante #shopee #flashgrupos
 
 ## Fora da lista por enquanto
-- 09/12 qua 12:00 posts/2026-11-18-grupo-de-robo: reprovado na revisão (dava a entender que o produto cuida da avaliação do produto); corrigido, falta revisar de novo.
+- Nenhum.

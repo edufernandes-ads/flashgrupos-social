@@ -6,11 +6,11 @@
   "pauta": "O que faz um grupo de ofertas vender mais (produto em 1 slide)",
   "legenda": "o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir.\n\nos detalhes que fazem diferença:\noferta escolhida, com avaliação e vendas\numa chamada com o jeito do seu grupo\ncupom pronto antes do link\nhorário certo\nvocê aparecendo de vez em quando, numa enquete ou respondendo dúvida\n\no Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você.\n\ntesta 7 dias no seu grupo. não gostou, devolvemos seu dinheiro.\n\nlink na bio",
   "hashtags": [
-    "grupodeachadinhos",
+    "achadinhos",
     "grupodeofertas",
-    "automacaowhatsapp",
-    "afiliadashopee",
-    "flashgrupos"
+    "achadinhosshopee",
+    "grupodeachadinhos",
+    "blacknatalina"
   ],
   "slides": [
     {
@@ -23,7 +23,7 @@
       "tipo": "texto",
       "numero": 1,
       "titulo": "Oferta *escolhida a dedo*.",
-      "corpo": "Produto com boa avaliação e muitas vendas chama mais clique que dez produtos aleatórios."
+      "corpo": "Produto com boa avaliação e muitas vendas chama mais clique que produto aleatório."
     },
     {
       "tipo": "texto",
@@ -41,7 +41,7 @@
       "tipo": "texto",
       "numero": 4,
       "titulo": "Hora *certa*.",
-      "corpo": "Das 9h às 21h, uma oferta a cada 7 a 10 minutos. Promoção boa chega quando a pessoa está acordada."
+      "corpo": "Oferta espaçada, nada de madrugada. Promoção boa chega quando a pessoa está acordada."
     },
     {
       "tipo": "texto",
@@ -72,5 +72,5 @@
     "slide-07.jpg",
     "slide-08.jpg"
   ],
-  "revisao": "reprovado 26/11 (item 5, 'cuida dos quatro primeiros' + avaliação); corrigido para 'ajuda nos quatro primeiros', falta nova revisão"
+  "revisao": "aprovado na revisão de marca 27/11 21:30 (agente separado), depois da correção de hashtags e slides 2 e 5; espera o Edu"
 }
