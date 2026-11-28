@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 27/11/2026 21:45.
+Atualizado: 28/11/2026 10:50.
 
 ## 27/11 sex 07:00  ·  imagem  ·  posts/2026-11-27-black-friday-preguica
 Black Friday: não saiu (IG_TOKEN não configurado) e o robô para às 22h de hoje. Não precisa aprovar; o vigia arquiva em 29/11.
@@ -98,6 +98,11 @@ Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do re
 - Slide 6: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
 - Legenda: Shopee ou Mercado Livre no grupo de achadinhos? coloquei lado a lado e a minha resposta é: as duas. / Shopee: mais de 5 milhões de afiliados e pedidos via afiliados mais de 200% maiores em abril/2026 contra abril/2025 (dados da empresa, no O Povo). ticket baixo e datas duplas todo mês. / Mercado Livre: programa de afiliados cresceu 342% em 2025, comissão de até 16% conforme a categoria e frete grátis a partir de R$ 19 (Exame). / juntas, uma cobre a outra. o Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher. / qual vende mais no seu? comenta Shopee ou ML. e se quiser as duas no automático, testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #achadinhosshopee #afiliadomercadolivre #mercadolivre #grupodeachadinhos #flashgrupos
+
+## 12/12 sáb 09:00  ·  imagem  ·  posts/2026-12-12-1212-no-ritmo
+- Slide 1: 12.12: você no almoço, o grupo no ritmo. | Teste 7 dias com garantia: link na bio
+- Legenda: hoje é 12.12 e o almoço de família não espera ninguém. / 12h30, prato na mão, tia perguntando se você ainda vende aquelas coisas no grupo. o celular fica na bolsa. / enquanto isso, uma oferta a cada 7 a 10 minutos, sem repetir produto, das 9h às 21h. cada uma com o seu link de afiliado. / você repete a farofa, o grupo não repete produto 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #1212shopee #grupodeachadinhos #blacknatalina #achadinhosshopee
 
 ## 16/12 qua 12:00  ·  carrossel  ·  posts/2026-11-16-nota-por-marca
 - Slide 1: Comissão extra de marca: receba certinho. | O que mudou em agosto, em 1 minuto.

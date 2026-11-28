@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-12",
+  "hora": "09:00",
+  "formato": "imagem",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Humor, alcance: dia do 12.12 no sábado, ela no almoço de família e o grupo enviando no ritmo das regras recomendadas (9h às 21h, a cada 7 a 10 min, sem repetir produto). Gancho da pauta tinha 10 palavras: encurtado para 8 (12.12: você no almoço, o grupo no ritmo).",
+  "legenda": "hoje é 12.12 e o almoço de família não espera ninguém.\n\n12h30, prato na mão, tia perguntando se você ainda vende aquelas coisas no grupo. o celular fica na bolsa.\n\nenquanto isso, uma oferta a cada 7 a 10 minutos, sem repetir produto, das 9h às 21h. cada uma com o seu link de afiliado.\n\nvocê repete a farofa, o grupo não repete produto 🎄\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "1212shopee",
+    "grupodeachadinhos",
+    "blacknatalina",
+    "achadinhosshopee"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "12.12: você no almoço, *o grupo no ritmo.*",
+      "sub": "Teste 7 dias com garantia: link na bio",
+      "mascote": true
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg"
+  ],
+  "tema_usado": "natal"
+}
