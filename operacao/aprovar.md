@@ -2,13 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 28/11/2026 21:40 (conferido, sem mudança nos roteiros).
-
-## 27/11 sex 07:00  ·  imagem  ·  posts/2026-11-27-black-friday-preguica
-Black Friday: não saiu (IG_TOKEN não configurado) e o robô para às 22h de hoje. Não precisa aprovar; o vigia arquiva em 29/11.
-- Slide 1: Hoje a preguiça descansa. O grupo trabalha. | Teste 7 dias com garantia: link na bio
-- Legenda: hoje a preguiça descansa. o grupo trabalha. / sexta de Black Friday, 7 da manhã, você ainda de pijama. às 9h a primeira oferta sai no grupo sozinha. / você leva as crianças na escola, faz a sua comprinha, volta pra cama. ele segue mandando oferta com o seu link e o seu cupom, a cada 7 a 10 minutos. / manda pra amiga que vai passar o dia gerando link na mão 😅 / teste 7 dias com garantia: link na bio
-- Hashtags: #blackfriday #blacknovember #grupodeachadinhos #apreguicadescansa
+Atualizado: 29/11/2026 10:40 (Black Friday de 27/11 arquivada; roteiros sem mudança).
 
 ## 29/11 dom 20:00  ·  carrossel  ·  posts/2026-11-29-cyber-monday-amanha
 - Slide 1: Cyber Monday amanhã: confira isso hoje à noite. | Domingo, depois da janta, celular na mão. Salva e risca.
