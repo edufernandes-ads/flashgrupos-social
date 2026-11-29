@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 28/11/2026 10:50.
+Atualizado: 28/11/2026 21:40 (conferido, sem mudança nos roteiros).
 
 ## 27/11 sex 07:00  ·  imagem  ·  posts/2026-11-27-black-friday-preguica
 Black Friday: não saiu (IG_TOKEN não configurado) e o robô para às 22h de hoje. Não precisa aprovar; o vigia arquiva em 29/11.

@@ -15,5 +15,6 @@ O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e 
 - Visto de novo 2026-11-27 10:40: último run 27/11 03:08 UTC (00:08 de Brasília); nenhum run de 8h às 10:40 de hoje. Runs de 26/11 a 27/11: 02:59, 20:02 e 03:08 UTC.
 - Visto de novo 2026-11-27 21:40: entre 27/11 03:08 UTC e 19:51 UTC (00:08 a 16:51 de Brasília) nenhum run; 1 run no dia inteiro de 8h a 22h. Log do run 46059576704: "Secret IG_TOKEN ainda não configurado: nada publicado."
 - Visto de novo 2026-11-28 10:50: entre 27/11 19:51 UTC e 28/11 13:50 UTC só 1 run (28/11 02:33 UTC = 23:33 de Brasília); nenhum run de 8h às 10:50 de hoje. Log do run 46098688391: "Secret IG_TOKEN ainda não configurado: nada publicado."
+- Visto de novo 2026-11-28 21:40: entre 28/11 02:33 UTC e 18:44 UTC (23:33 de 27/11 a 15:44 de Brasília) nenhum run; de 8h a 22h de 28/11 só 2 runs (15:44 e 21:20). Log do run 46205865043 (29/11 00:20 UTC): "Secret IG_TOKEN ainda não configurado: nada publicado."
 - O que tentei: nada (mexer em agenda do workflow muda a operação; é decisão do Claude). Suspeita: GitHub despriorizando cron de repositório com pouca atividade. Ideias: renovar o token em qualquer run se a última renovação tiver mais de 7 dias (gravar a data num arquivo), e/ou um gatilho externo (workflow_dispatch chamado pela rotina do vigia nos horários de post).
 
