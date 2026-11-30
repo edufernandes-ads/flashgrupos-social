@@ -2,16 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 29/11/2026 10:40 (Black Friday de 27/11 arquivada; roteiros sem mudança).
-
-## 29/11 dom 20:00  ·  carrossel  ·  posts/2026-11-29-cyber-monday-amanha
-- Slide 1: Cyber Monday amanhã: confira isso hoje à noite. | Domingo, depois da janta, celular na mão. Salva e risca.
-- Slide 2: Antes de dormir | Link de cada loja puxando; Oferta da Black vencida fora; Cupom com validade conferida; Ritmo espaçado, nada de rajada
-- Slide 3: 1.024 | é o limite de um grupo de WhatsApp. | Grupo quase lotado? Abra o próximo hoje e troque o link de convite (Canaltech).
-- Slide 4: Se o número cair na segunda, você fica sabendo. | Número caiu, grupo cheio, fila parada: aparece no painel e o aviso chega no seu WhatsApp.
-- Slide 5: Teste 7 dias com garantia. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Link na bio
-- Legenda: cyber monday é amanhã (30/11) e tem oferta da black ainda rodando no grupo. / o que eu confiro hoje à noite, antes de dormir: / um link de cada loja, para ver se puxou / oferta da black que já acabou, fora do grupo / cupom com a validade conferida / grupo perto de 1.024 pessoas, que é o limite do WhatsApp (Canaltech), já com o próximo aberto / salva para riscar item por item hoje 🌙 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #blacknovember #grupodeofertas #grupodeachadinhos #flashgrupos
+Atualizado: 29/11/2026 21:40 (Cyber Monday de 29/11 saiu da lista: a hora passou e o texto diz "amanhã"; demais roteiros sem mudança).
 
 ## 30/11 seg 19:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu
 - Slide 1: Os mesmos 3% de comissão. R$ 0,90 ou R$ 9. | A diferença está no produto que você escolhe.
@@ -110,4 +101,4 @@ Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do re
 - Hashtags: #afiliadoshopee #marketingdeafiliados #afiliadainiciante #shopee #flashgrupos
 
 ## Fora da lista por enquanto
-- Nenhum.
+- 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: a hora passou sem aprovação e o texto fala de "amanhã" (30/11). Não aprovar; será arquivado quando completar 2 dias vencido (item C).
