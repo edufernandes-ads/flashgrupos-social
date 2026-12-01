@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 30/11/2026 21:40 (30/11 19:00 comissao-caiu passou da hora sem aprovação: saiu da lista e ganha nova data quando completar 2 dias vencido, item C).
+Atualizado: 30/11/2026 21:40 (30/11 19:00 comissao-caiu passou da hora sem aprovação: saiu da lista e ganha nova data quando completar 2 dias vencido, item C; entrou 14/12 link-espalhado).
 
 ## 01/12 ter 19:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular
 - Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
@@ -77,6 +77,16 @@ Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do re
 - Slide 1: 12.12: você no almoço, o grupo no ritmo. | Teste 7 dias com garantia: link na bio
 - Legenda: hoje é 12.12 e o almoço de família não espera ninguém. / 12h30, prato na mão, tia perguntando se você ainda vende aquelas coisas no grupo. o celular fica na bolsa. / enquanto isso, uma oferta a cada 7 a 10 minutos, sem repetir produto, das 9h às 21h. cada uma com o seu link de afiliado. / você repete a farofa, o grupo não repete produto 🎄 / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #1212shopee #grupodeachadinhos #blacknatalina #achadinhosshopee
+
+## 14/12 seg 19:00  ·  carrossel  ·  posts/2026-12-14-link-espalhado
+Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: a tela real mostra o grupo #01 a 100% ainda como "Recebendo"; se preferir, dá para cortar a coluna de status ou trocar por um print novo.
+- Slide 1: Um link só, mesmo com o grupo 1 lotado. | O grupo 1 lotou no 12.12. E o link dele ainda está por aí.
+- Slide 2: Você abriu o grupo 2. O link do 1 ficou: | Bio do Instagram; Reel que manda pra bio; Anúncio no ar; Status que a amiga repostou
+- Slide 3: O Reel não sabe que o grupo lotou. | Vídeo antigo segue pedindo "link na bio". E a bio ainda leva pro grupo 1, cheio.
+- Slide 4: Redirecionador do Flash Grupos: um link fixo. | Põe uma vez na bio, no anúncio e no status. Grupo encheu, quem clica entra no próximo. (tela: redirecionadores.jpg, só a tabela de grupos)
+- Slide 5: Teste 7 dias com garantia: link na bio. | Monta a fila de grupos antes do Natal. Sem fidelidade. | Link na bio
+- Legenda: o grupo 1 lotou no 12.12, mas o link dele ficou espalhado por aí. / segunda à noite você já abriu o grupo 2. só que o link do 1 continua na bio, no Reel que manda pra bio, no anúncio no ar e no status que a amiga repostou. / e Reel virou rotina: desde 01/07/2026 afiliada Shopee pode marcar produto em Reels e Feed do Instagram (fonte: Mobile Time). a marcação leva pra Shopee, mas o vídeo antigo segue rodando e falando "link na bio". quem clica na bio dá de cara com grupo cheio. / no redirecionador do Flash Grupos você usa um link fixo com uma fila de grupos. põe uma vez na bio, no anúncio e no status. encheu um, quem clica entra no próximo. / monta a fila antes do Natal 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #1212shopee #grupodeachadinhos #gruposdewhatsapp #flashgrupos
 
 ## 16/12 qua 12:00  ·  carrossel  ·  posts/2026-11-16-nota-por-marca
 - Slide 1: Comissão extra de marca: receba certinho. | O que mudou em agosto, em 1 minuto.
