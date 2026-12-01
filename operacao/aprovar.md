@@ -2,18 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 29/11/2026 21:40 (Cyber Monday de 29/11 saiu da lista: a hora passou e o texto diz "amanhã"; demais roteiros sem mudança).
-
-## 30/11 seg 19:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu
-- Slide 1: Os mesmos 3% de comissão. R$ 0,90 ou R$ 9. | A diferença está no produto que você escolhe.
-- Slide 2: R$ 9 | é 3% de um produto de R$ 300. | Num de R$ 30, dão R$ 0,90. O ticket pesa mais que a porcentagem.
-- Slide 3: Comissão extra da loja soma em cima. | Em alguns produtos ela vale bem mais que a padrão. Procure pelo navegador: o app não mostra tudo.
-- Slide 4: Mercado Livre no mesmo grupo. | O programa de lá cresceu 342% em 2025 e paga até 16%, conforme a categoria (Exame).
-- Slide 5: A comissão padrão caiu. Quem escolhe bem sente menos. | Muita afiliada relata perto de 3%. Ticket certo e duas lojas mudam a conta.
-- Slide 6: Escolher melhor sem passar o dia garimpando. | A vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link.
-- Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
-- Legenda: 3% de um produto de R$ 30 dá R$ 0,90. os mesmos 3% de um produto de R$ 300 dão R$ 9. / a comissão padrão da Shopee caiu, muita afiliada relata perto de 3% (tem reclamação no Reclame Aqui com o título "de 6% para 3% sem aviso prévio"). quem está sentindo menos é quem passou a escolher melhor o produto: / olhar o ticket antes da porcentagem / procurar comissão extra da loja, pelo navegador / misturar Mercado Livre no mesmo grupo (o programa de lá cresceu 342% em 2025 e paga até 16% em algumas categorias, segundo a Exame) / a vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
-- Hashtags: #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeachadinhos #flashgrupos
+Atualizado: 30/11/2026 21:40 (30/11 19:00 comissao-caiu passou da hora sem aprovação: saiu da lista e ganha nova data quando completar 2 dias vencido, item C).
 
 ## 01/12 ter 19:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular
 - Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
@@ -102,3 +91,4 @@ Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do re
 
 ## Fora da lista por enquanto
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: a hora passou sem aprovação e o texto fala de "amanhã" (30/11). Não aprovar; será arquivado quando completar 2 dias vencido (item C).
+- 30/11 19:00 posts/2026-11-09-comissao-caiu (evergreen): a hora passou sem aprovação. Texto não depende de data; ganha nova data num dia livre (com re-render no tema natal) quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
