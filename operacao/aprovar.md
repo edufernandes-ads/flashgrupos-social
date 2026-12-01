@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 30/11/2026 21:40 (30/11 19:00 comissao-caiu passou da hora sem aprovação: saiu da lista e ganha nova data quando completar 2 dias vencido, item C; entrou 14/12 link-espalhado).
+Atualizado: 01/12/2026 10:40 (entrou 15/12 custo-por-quem-ficou, revisado; 01/12 19:00 ainda dá tempo se aprovado até as 19h).
 
 ## 01/12 ter 19:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular
 - Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
@@ -87,6 +87,17 @@ Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do re
 - Slide 5: Teste 7 dias com garantia: link na bio. | Monta a fila de grupos antes do Natal. Sem fidelidade. | Link na bio
 - Legenda: o grupo 1 lotou no 12.12, mas o link dele ficou espalhado por aí. / segunda à noite você já abriu o grupo 2. só que o link do 1 continua na bio, no Reel que manda pra bio, no anúncio no ar e no status que a amiga repostou. / e Reel virou rotina: desde 01/07/2026 afiliada Shopee pode marcar produto em Reels e Feed do Instagram (fonte: Mobile Time). a marcação leva pra Shopee, mas o vídeo antigo segue rodando e falando "link na bio". quem clica na bio dá de cara com grupo cheio. / no redirecionador do Flash Grupos você usa um link fixo com uma fila de grupos. põe uma vez na bio, no anúncio e no status. encheu um, quem clica entra no próximo. / monta a fila antes do Natal 🎄 / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #1212shopee #grupodeachadinhos #gruposdewhatsapp #flashgrupos
+
+## 15/12 ter 19:00  ·  carrossel  ·  posts/2026-12-15-custo-por-quem-ficou
+Nota do revisor (opcional): o print do slide 5 mostra entradas de 11/10; é tela real e o texto não cita esses valores.
+- Slide 1: Custo por membro ou custo por quem ficou? | O anúncio do 12.12 encheu o grupo. Agora vem a conta.
+- Slide 2: Divida a verba por quem continua no grupo. | Esse membro vê a oferta do Natal. Quem saiu na mesma noite só deixou custo.
+- Slide 3: Mesma verba, duas contas. | Por quem entrou: Inclui quem já saiu; Relatório bonito | Por quem ficou: Só quem segue no grupo; Custo de verdade
+- Slide 4: Refaça a conta uns dias depois. | Na noite do anúncio todo mundo entrou. Decida a próxima verba por quem segue lá depois.
+- Slide 5: Análise de grupos: quem ficou. | No Flash Grupos: quando entrou, se saiu e há quanto tempo está. Com Meta Ads, custo real por membro. (tela: membros.jpg, colunas Entrou, Saiu e Ficou)
+- Slide 6: Teste 7 dias com garantia: link na bio. | Mede a campanha de Natal por quem ficou. Sem fidelidade. | Link na bio
+- Legenda: gestor de tráfego, seu custo por membro conta quem já saiu? / o anúncio do 12.12 rodou, o grupo encheu no sábado e o relatório de segunda ficou lindo. só que foi verba dividida por quem entrou, inclusive quem saiu na mesma noite. / a conta que vale: verba dividida por quem continua no grupo uns dias depois. é esse membro que vê a oferta do Natal 🎄 / na análise de grupos do Flash Grupos você vê quem entrou, quem saiu e quem ficou. com Meta Ads, aparece o custo real por membro. / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #grupodeofertas #marketingdeafiliados #gestordetrafego #trafegopago
 
 ## 16/12 qua 12:00  ·  carrossel  ·  posts/2026-11-16-nota-por-marca
 - Slide 1: Comissão extra de marca: receba certinho. | O que mudou em agosto, em 1 minuto.

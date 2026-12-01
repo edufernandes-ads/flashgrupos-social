@@ -7,6 +7,7 @@ O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e 
 - O que funcionou: `python3 -m pip install "playwright==1.63.0"` e Pillow 13 instalado à parte via PYTHONPATH. Os posts saíram certos.
 - Visto de novo 2026-11-27 21:40: sem playwright no python3; `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` sozinho bastou (Pillow 13, render ok).
 - Visto de novo 2026-11-28 10:50: de novo bastou `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` + `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
+- Visto de novo 2026-12-01 10:40: render do post de 15/12 ok com `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` + `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
 - Sugestão: trocar a linha do ambiente no item E do REVISAO-HORA.md por `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` (ou fixar versões num requirements), sem `playwright install`. Não mexi porque o REVISAO-HORA.md é a regra da rotina.
 
 ## 2026-11-26 21:40 Cron do Actions atrasando muito (até 17 h sem rodar)
@@ -20,5 +21,6 @@ O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e 
 - Visto de novo 2026-11-29 21:40: runs de 29/11 de 8h a 22h de Brasília só 1 (19:05 UTC = 16:05); nenhum de 8h às 16:05. Log do job 141458958464 (run 46298872631): "Secret IG_TOKEN ainda não configurado: nada publicado."
 - Visto de novo 2026-11-30 10:40: depois de 29/11 19:05 UTC só 1 run (30/11 01:32 UTC = 22:32 de 29/11); nenhum run de 8h às 10:40 de hoje. Log do job 141574685601 (run 46335466265): "Secret IG_TOKEN ainda não configurado: nada publicado."
 - Visto de novo 2026-11-30 21:40: runs de 30/11 de 8h a 22h de Brasília só 1 (23:58 UTC = 20:58); nenhum de 8h às 20:58, então o post de 30/11 19:00 (se aprovado) teria saído quase 2 h atrasado. Log do job 142280310948 (run 46541281689): "Secret IG_TOKEN ainda não configurado: nada publicado."
+- Visto de novo 2026-12-01 10:40: depois de 30/11 23:58 UTC nenhum run até 01/12 13:38 UTC (10:38 de Brasília); nenhum run de 8h às 10:40 de hoje. Último log continua "Secret IG_TOKEN ainda não configurado: nada publicado." (job 142280310948).
 - O que tentei: nada (mexer em agenda do workflow muda a operação; é decisão do Claude). Suspeita: GitHub despriorizando cron de repositório com pouca atividade. Ideias: renovar o token em qualquer run se a última renovação tiver mais de 7 dias (gravar a data num arquivo), e/ou um gatilho externo (workflow_dispatch chamado pela rotina do vigia nos horários de post).
 

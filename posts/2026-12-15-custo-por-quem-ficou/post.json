@@ -1,0 +1,79 @@
+{
+  "data": "2026-12-15",
+  "hora": "19:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Educação para gestor de tráfego (calendário 15/12, terça 19h). Depois do anúncio do 12.12, dividir a verba por quem continua no grupo, não por quem entrou. Produto só no slide 5: análise de grupos (quem entrou, quem saiu, quem ficou; custo real por membro com Meta Ads). Tela: membros.jpg, recorte nas colunas Entrou, Saiu e Ficou, sem citar número da tela no texto. Sem número inventado: a conta é explicada em palavras.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Custo por membro ou custo por *quem ficou*?",
+      "sub": "O anúncio do 12.12 encheu o grupo. Agora vem a conta.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Divida a verba por *quem continua no grupo*.",
+      "corpo": "Esse membro vê a oferta do Natal. Quem saiu na mesma noite só deixou custo."
+    },
+    {
+      "tipo": "compara",
+      "titulo": "Mesma verba, *duas contas*.",
+      "esquerda": {
+        "rotulo": "Por quem entrou",
+        "itens": [
+          "Inclui quem já saiu",
+          "Relatório bonito"
+        ]
+      },
+      "direita": {
+        "rotulo": "Por quem ficou",
+        "itens": [
+          "Só quem segue no grupo",
+          "Custo de verdade"
+        ]
+      }
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Refaça a conta *uns dias depois*.",
+      "corpo": "Na noite do anúncio todo mundo entrou. Decida a próxima verba por quem segue lá depois."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "Análise de grupos: *quem ficou*.",
+      "imagem": "membros.jpg",
+      "recorte": [
+        0.39,
+        0.0,
+        0.985,
+        0.72
+      ],
+      "legenda": "No Flash Grupos: quando entrou, se saiu e há quanto tempo está. Com Meta Ads, custo real por membro."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Teste 7 dias com garantia: *link na bio*.",
+      "sub": "Mede a campanha de Natal por quem ficou. Sem fidelidade.",
+      "botao": "Link na bio"
+    }
+  ],
+  "legenda": "gestor de tráfego, seu custo por membro conta quem já saiu?\n\no anúncio do 12.12 rodou, o grupo encheu no sábado e o relatório de segunda ficou lindo. só que foi verba dividida por quem entrou, inclusive quem saiu na mesma noite.\n\na conta que vale: verba dividida por quem continua no grupo uns dias depois. é esse membro que vê a oferta do Natal 🎄\n\nna análise de grupos do Flash Grupos você vê quem entrou, quem saiu e quem ficou. com Meta Ads, aparece o custo real por membro.\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "grupodeofertas",
+    "marketingdeafiliados",
+    "gestordetrafego",
+    "trafegopago"
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "tema_usado": "natal"
+}
