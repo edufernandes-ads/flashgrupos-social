@@ -2,17 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 01/12/2026 10:40 (entrou 15/12 custo-por-quem-ficou, revisado; 01/12 19:00 ainda dá tempo se aprovado até as 19h).
-
-## 01/12 ter 19:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular
-- Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
-- Slide 2: 12.12, 9h da manhã. Oferta relâmpago no ar. | Link, cupom, texto, cola grupo por grupo. Quando chega no último grupo, já esgotou.
-- Slide 3: Cada oferta, na mão: | Achar o produto; Gerar link e pôr cupom; Escrever o texto; Mandar grupo por grupo; Repetir o dia inteiro
-- Slide 4: Dia 24, ceia na mesa. | Filho de férias te chamando e você no canto da sala, mandando "só mais uma oferta".
-- Slide 5: Com o envio automático ligado, as ofertas saem sem você no celular. | Cada oferta com seu link e seu cupom, no horário que você definir.
-- Slide 6: Dezembro com mais tempo pra você. | Teste 7 dias com garantia: link na bio | Link na bio
-- Legenda: dezembro inteiro de compras. você vai passar no celular? / 12.12, amigo secreto, ceia, filho de férias em casa. e a oferta não espera. / achar produto, gerar link, pôr cupom, escrever, mandar grupo por grupo. o dia todo. / com o envio automático do Flash Grupos ligado, cada oferta sai com seu link e seu cupom, no horário que você definir. / manda pra amiga que vai passar o Natal no celular 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #1212shopee #grupodeofertas #grupodeachadinhos #blacknatalina
+Atualizado: 01/12/2026 21:40 (01/12 dezembro-no-celular saiu da lista: a hora passou; Cyber Monday de 29/11 arquivado; próximo é 02/12 12:00).
 
 ## 02/12 qua 12:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende
 Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: 01, 02 e 03/12 fecham os três com "Teste 7 dias"; se quiser respiro, troque a ordem com um post de educação.
@@ -111,5 +101,6 @@ Nota do revisor (opcional): o print do slide 5 mostra entradas de 11/10; é tela
 - Hashtags: #afiliadoshopee #marketingdeafiliados #afiliadainiciante #shopee #flashgrupos
 
 ## Fora da lista por enquanto
-- 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: a hora passou sem aprovação e o texto fala de "amanhã" (30/11). Não aprovar; será arquivado quando completar 2 dias vencido (item C).
+- 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).
 - 30/11 19:00 posts/2026-11-09-comissao-caiu (evergreen): a hora passou sem aprovação. Texto não depende de data; ganha nova data num dia livre (com re-render no tema natal) quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
+- 01/12 19:00 posts/2026-12-01-dezembro-no-celular: a hora passou sem aprovação. O texto vale para dezembro inteiro (12.12, Natal); ganha nova data num dia livre antes do 12.12 quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
