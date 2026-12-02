@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 01/12/2026 21:40 (01/12 dezembro-no-celular saiu da lista: a hora passou; Cyber Monday de 29/11 arquivado; próximo é 02/12 12:00).
+Atualizado: 02/12/2026 10:40 (fila de 02/12 a 16/12 conferida, nada aprovado ainda; próximo é 02/12 12:00).
 
 ## 02/12 qua 12:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende
 Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: 01, 02 e 03/12 fecham os três com "Teste 7 dias"; se quiser respiro, troque a ordem com um post de educação.
