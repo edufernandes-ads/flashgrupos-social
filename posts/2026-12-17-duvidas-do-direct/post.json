@@ -1,0 +1,74 @@
+{
+  "data": "2026-12-17",
+  "hora": "09:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Bastidores (calendário 17/12, quinta 9h), objetivo confiança e salvamento: 4 dúvidas do FAQ do site antes de ligar o automático, respondidas sem enrolar. Fica de fora número seguro/ban (sai em 03/12) e reembolso fica só no CTA. Por ser post de dúvidas sobre o produto, o produto aparece nas respostas (exceção à regra de 1 slide, como no fixado de dúvidas). Fontes: FAQ de brand/site-copy.txt (configurar, link trocado e oferta bloqueada se não converter), BRAND.md (Shopee e ML no automático; Amazon e Magalu por grupos de monitoramento; mandar link pelo celular) e fixado 2 publicado (fila ou automático por grupo de origem). Sem número, depoimento ou desconto.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "4 dúvidas antes de *ligar o automático*.",
+      "sub": "Configurar, lojas, link e aprovação. Respondi aqui.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "numero": "1",
+      "titulo": "Preciso configurar *tudo*?",
+      "corpo": "Não. Conecta o WhatsApp, marca os grupos e cola seus dados de afiliado. Horário e intervalo já vêm no recomendado."
+    },
+    {
+      "tipo": "compara",
+      "titulo": "2. Quais lojas *entram*?",
+      "esquerda": {
+        "rotulo": "Amazon e Magalu",
+        "itens": [
+          "Pelos grupos que você acompanha",
+          "Ou link que você manda"
+        ]
+      },
+      "direita": {
+        "rotulo": "Shopee e Mercado Livre",
+        "itens": [
+          "Montadas e enviadas sozinhas"
+        ]
+      }
+    },
+    {
+      "tipo": "texto",
+      "numero": "3",
+      "titulo": "Sai com o *meu link*?",
+      "corpo": "Sai. Todo link é trocado pelo seu. Se não converter, a oferta fica bloqueada e não vai pro grupo."
+    },
+    {
+      "tipo": "texto",
+      "numero": "4",
+      "titulo": "Tenho que aprovar *cada oferta*?",
+      "corpo": "Você escolhe. Na fila, ela espera seu toque. No automático, sai sozinha. Dá pra escolher por grupo de origem."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Teste 7 dias com garantia: *link na bio*.",
+      "sub": "Sem fidelidade. Ficou outra dúvida? Manda no direct.",
+      "botao": "Link na bio"
+    }
+  ],
+  "legenda": "4 dúvidas antes de ligar o automático no seu grupo de achadinhos: preciso configurar? quais lojas entram?\n\nconfigurar: você conecta o WhatsApp, marca os grupos e cola seus dados de afiliado. horário, intervalo e modelo da mensagem já vêm no recomendado.\n\nlojas: Shopee e Mercado Livre saem no automático. Amazon e Magalu entram pelos grupos que você acompanha ou pelo link que você manda no seu grupo de disparo.\n\naprovar: você escolhe. deixa na fila e aprova com um toque, ou no automático, por grupo de origem.\n\ne todo link sai trocado pelo seu. se não converter, a oferta fica bloqueada e não vai pro grupo.\n\nficou outra dúvida? manda no direct 🎄\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "grupodeofertas",
+    "achadinhosshopee",
+    "automacaowhatsapp",
+    "blacknatalina"
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "tema_usado": "natal"
+}

@@ -2,19 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 02/12/2026 21:40 (fila de 03/12 a 20/12 conferida, nada aprovado ainda; próximo é 03/12 09:00).
-
-## 03/12 qui 09:00  ·  carrossel  ·  posts/2026-11-12-mito-ban
-- Slide 1: Número seguro e grupo vendendo todo dia. | 5 hábitos de quem vive de grupo de ofertas.
-- Slide 2: Um chip só para os grupos. | Seus contatos e conversas pessoais ficam no outro número. O grupo ganha casa própria.
-- Slide 3: App original do WhatsApp. | Versão modificada (GB, Plus, Aero) está entre as causas de bloqueio mais citadas (Estado de Minas).
-- Slide 4: Gente que quis entrar. | Cresça por link de convite e anúncio. O WhatsApp mostra quem adicionou, e adicionar sem pedir queima seu nome.
-- Slide 5: Envio espaçado, de dia. | Uma oferta a cada alguns minutos, das 9h às 21h. Nada de rajada nem madrugada.
-- Slide 6: Um número de reserva. | Se um número cair, outro assume e o grupo continua recebendo oferta.
-- Slide 7: O Flash Grupos já vem nesse ritmo. | Regras recomendadas prontas, até 3 números revezando e aviso no seu WhatsApp se algo parar.
-- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
-- Legenda: 5 hábitos de quem vive de grupo de ofertas e quer o número firme por muito tempo. / o que mais derruba conta de WhatsApp, segundo matéria do Estado de Minas (fev/2026): versão modificada do app (GB, Plus, Aero), disparo em massa por ferramenta não autorizada e mensagem para lista comprada. ter grupo de oferta, por si só, não está nessa lista. / e desde 2024 quem é adicionado num grupo vê quem adicionou e há quanto tempo o grupo existe (TNH1). por isso grupo bom cresce com convite, não adicionando gente. / no Flash Grupos o envio já vem espaçado, só de dia, com até 3 números revezando e aviso no seu WhatsApp se algo parar. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
-- Hashtags: #whatsapp #gruposdewhatsapp #grupodeachadinhos #afiliadainiciante #flashgrupos
+Atualizado: 03/12/2026 10:40 (fila de 07/12 a 20/12 conferida, 17/12 entrou, nada aprovado ainda; próximo é 07/12 19:00).
 
 ## 07/12 seg 19:00  ·  carrossel  ·  posts/2026-12-07-checklist-1212
 - Slide 1: 12.12 no sábado: o checklist do seu grupo. | Cinco dias para deixar pronto. Salva e vai riscando.
@@ -90,6 +78,17 @@ Nota do revisor (opcional): o print do slide 5 mostra entradas de 11/10; é tela
 - Legenda: a comissão extra de marca na Shopee continua caindo na conta. o que mudou foi a nota. / desde 01/08/2026 essa comissão extra tem um modelo fiscal próprio: quem é PJ emite uma NFS-e para cada marca que pagou extra, e quem é pessoa física resolve RPA e imposto de renda com cada marca. segundo os contadores, MEI não serve para essa atividade. a Shopee diz que não vai reter nem atrasar pagamento por causa disso. / fontes: DRE Contábil e Actana. / não sou contador: leva isso pro seu antes de decidir. e se o tempo anda curto, o Flash Grupos posta as ofertas por você e sobra hora para organizar a parte de empresa. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #afiliadoshopee #marketingdeafiliados #afiliadainiciante #shopee #flashgrupos
 
+## 17/12 qui 09:00  ·  carrossel  ·  posts/2026-12-17-duvidas-do-direct
+Post de dúvidas (o produto aparece nas respostas, exceção aceita pelo revisor). Escrito, renderizado e aprovado na revisão em 03/12 10:40.
+- Slide 1: 4 dúvidas antes de ligar o automático. | Configurar, lojas, link e aprovação. Respondi aqui.
+- Slide 2: Preciso configurar tudo? | Não. Conecta o WhatsApp, marca os grupos e cola seus dados de afiliado. Horário e intervalo já vêm no recomendado.
+- Slide 3: 2. Quais lojas entram? | Amazon e Magalu: Pelos grupos que você acompanha; Ou link que você manda | Shopee e Mercado Livre: Montadas e enviadas sozinhas
+- Slide 4: Sai com o meu link? | Sai. Todo link é trocado pelo seu. Se não converter, a oferta fica bloqueada e não vai pro grupo.
+- Slide 5: Tenho que aprovar cada oferta? | Você escolhe. Na fila, ela espera seu toque. No automático, sai sozinha. Dá pra escolher por grupo de origem.
+- Slide 6: Teste 7 dias com garantia: link na bio. | Sem fidelidade. Ficou outra dúvida? Manda no direct. | Link na bio
+- Legenda: 4 dúvidas antes de ligar o automático no seu grupo de achadinhos: preciso configurar? quais lojas entram? / configurar: você conecta o WhatsApp, marca os grupos e cola seus dados de afiliado. horário, intervalo e modelo da mensagem já vêm no recomendado. / lojas: Shopee e Mercado Livre saem no automático. Amazon e Magalu entram pelos grupos que você acompanha ou pelo link que você manda no seu grupo de disparo. / aprovar: você escolhe. deixa na fila e aprova com um toque, ou no automático, por grupo de origem. / e todo link sai trocado pelo seu. se não converter, a oferta fica bloqueada e não vai pro grupo. / ficou outra dúvida? manda no direct 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #automacaowhatsapp #blacknatalina
+
 ## 20/12 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu
 Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12 21:40, revisão de marca aprovou.
 - Slide 1: Os mesmos 3% de comissão. R$ 0,90 ou R$ 9. | A diferença está no produto que você escolhe.
@@ -103,6 +102,7 @@ Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12
 - Hashtags: #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeachadinhos #flashgrupos
 
 ## Fora da lista por enquanto
+- 03/12 09:00 posts/2026-11-12-mito-ban (evergreen): a hora passou sem aprovação. O texto não depende do dia; ganha nova data quando completar 2 dias vencido (05/12 09:00). Pode aprovar já, junto com a nova data.
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).
 - 01/12 19:00 posts/2026-12-01-dezembro-no-celular: a hora passou sem aprovação. O texto vale para dezembro inteiro (12.12, Natal); ganha nova data num dia livre antes do 12.12 quando completar 2 dias vencido (03/12 19:00; o estrategia-calendario reservou 06/12 dom 20:00). Pode aprovar já, junto com a nova data.
 - 02/12 12:00 posts/2026-12-02-qual-nicho-vende (venda, evergreen): a hora passou sem aprovação. O texto não depende do dia (a legenda pede "salva pra deixar isso pronto antes do 12.12": se a nova data cair depois do 12.12, essa frase muda); ganha nova data quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
