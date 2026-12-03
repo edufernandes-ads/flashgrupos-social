@@ -2,17 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 02/12/2026 10:40 (fila de 02/12 a 16/12 conferida, nada aprovado ainda; próximo é 02/12 12:00).
-
-## 02/12 qua 12:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende
-Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: 01, 02 e 03/12 fecham os três com "Teste 7 dias"; se quiser respiro, troque a ordem com um post de educação.
-- Slide 1: Fit, casa ou pet: qual grupo vende mais? | Dá pra saber. É só marcar o link de cada nicho.
-- Slide 2: 2 de janeiro, relatório aberto. | Saiu legging, panela e caminha de pet. Está tudo somado. Qual grupo vendeu o quê?
-- Slide 3: Marque o link de cada nicho: | Shopee: um Sub ID por nicho; Mercado Livre: uma etiqueta por nicho; A venda volta marcada com o nicho
-- Slide 4: No Flash Grupos, cada segmento sai com a sua etiqueta. | (tela: Tela real: segmento Fitness com etiqueta do Mercado Livre e dados da Shopee próprios.)
-- Slide 5: Em janeiro, você já sabe qual nicho puxar. | Teste 7 dias com garantia: link na bio | Link na bio
-- Legenda: grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais? / a resposta tá no próprio link de afiliado. / na Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho. / aí a venda do grupo fit aparece separada da venda do grupo de casa. / no Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho. / salva pra deixar isso pronto antes do 12.12 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #blacknatalina
+Atualizado: 02/12/2026 21:40 (fila de 03/12 a 20/12 conferida, nada aprovado ainda; próximo é 03/12 09:00).
 
 ## 03/12 qui 09:00  ·  carrossel  ·  posts/2026-11-12-mito-ban
 - Slide 1: Número seguro e grupo vendendo todo dia. | 5 hábitos de quem vive de grupo de ofertas.
@@ -100,7 +90,19 @@ Nota do revisor (opcional): o print do slide 5 mostra entradas de 11/10; é tela
 - Legenda: a comissão extra de marca na Shopee continua caindo na conta. o que mudou foi a nota. / desde 01/08/2026 essa comissão extra tem um modelo fiscal próprio: quem é PJ emite uma NFS-e para cada marca que pagou extra, e quem é pessoa física resolve RPA e imposto de renda com cada marca. segundo os contadores, MEI não serve para essa atividade. a Shopee diz que não vai reter nem atrasar pagamento por causa disso. / fontes: DRE Contábil e Actana. / não sou contador: leva isso pro seu antes de decidir. e se o tempo anda curto, o Flash Grupos posta as ofertas por você e sobra hora para organizar a parte de empresa. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #afiliadoshopee #marketingdeafiliados #afiliadainiciante #shopee #flashgrupos
 
+## 20/12 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu
+Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12 21:40, revisão de marca aprovou.
+- Slide 1: Os mesmos 3% de comissão. R$ 0,90 ou R$ 9. | A diferença está no produto que você escolhe.
+- Slide 2: R$ 9 | é 3% de um produto de R$ 300. | Num de R$ 30, dão R$ 0,90. O ticket pesa mais que a porcentagem.
+- Slide 3: Comissão extra da loja soma em cima. | Em alguns produtos ela vale bem mais que a padrão. Procure pelo navegador: o app não mostra tudo.
+- Slide 4: Mercado Livre no mesmo grupo. | O programa de lá cresceu 342% em 2025 e paga até 16%, conforme a categoria (Exame).
+- Slide 5: A comissão padrão caiu. Quem escolhe bem sente menos. | Muita afiliada relata perto de 3%. Ticket certo e duas lojas mudam a conta.
+- Slide 6: Escolher melhor sem passar o dia garimpando. | A vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link.
+- Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
+- Legenda: 3% de um produto de R$ 30 dá R$ 0,90. os mesmos 3% de um produto de R$ 300 dão R$ 9. / a comissão padrão da Shopee caiu, muita afiliada relata perto de 3% (tem reclamação no Reclame Aqui com o título "de 6% para 3% sem aviso prévio"). quem está sentindo menos é quem passou a escolher melhor o produto: / olhar o ticket antes da porcentagem / procurar comissão extra da loja, pelo navegador / misturar Mercado Livre no mesmo grupo (o programa de lá cresceu 342% em 2025 e paga até 16% em algumas categorias, segundo a Exame) / a vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeachadinhos #flashgrupos
+
 ## Fora da lista por enquanto
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).
-- 30/11 19:00 posts/2026-11-09-comissao-caiu (evergreen): a hora passou sem aprovação. Texto não depende de data; ganha nova data num dia livre (com re-render no tema natal) quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
-- 01/12 19:00 posts/2026-12-01-dezembro-no-celular: a hora passou sem aprovação. O texto vale para dezembro inteiro (12.12, Natal); ganha nova data num dia livre antes do 12.12 quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
+- 01/12 19:00 posts/2026-12-01-dezembro-no-celular: a hora passou sem aprovação. O texto vale para dezembro inteiro (12.12, Natal); ganha nova data num dia livre antes do 12.12 quando completar 2 dias vencido (03/12 19:00; o estrategia-calendario reservou 06/12 dom 20:00). Pode aprovar já, junto com a nova data.
+- 02/12 12:00 posts/2026-12-02-qual-nicho-vende (venda, evergreen): a hora passou sem aprovação. O texto não depende do dia (a legenda pede "salva pra deixar isso pronto antes do 12.12": se a nova data cair depois do 12.12, essa frase muda); ganha nova data quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
