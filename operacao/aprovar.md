@@ -2,7 +2,17 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 03/12/2026 10:40 (fila de 07/12 a 20/12 conferida, 17/12 entrou, nada aprovado ainda; próximo é 07/12 19:00).
+Atualizado: 03/12/2026 21:40 (dezembro-no-celular remarcado de 01/12 para 06/12 dom 20:00, mesmo texto e imagens; nada aprovado ainda; próximo é 06/12 20:00).
+
+## 06/12 dom 20:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular (remarcado de 01/12)
+- Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
+- Slide 2: 12.12, 9h da manhã. Oferta relâmpago no ar. | Link, cupom, texto, cola grupo por grupo. Quando chega no último grupo, já esgotou.
+- Slide 3: Cada oferta, na mão: | Achar o produto; Gerar link e pôr cupom; Escrever o texto; Mandar grupo por grupo; Repetir o dia inteiro
+- Slide 4: Dia 24, ceia na mesa. | Filho de férias te chamando e você no canto da sala, mandando "só mais uma oferta".
+- Slide 5: Com o envio automático ligado, as ofertas saem sem você no celular. | Cada oferta com seu link e seu cupom, no horário que você definir.
+- Slide 6: Dezembro com mais tempo pra você. | Teste 7 dias com garantia: link na bio | Link na bio
+- Legenda: dezembro inteiro de compras. você vai passar no celular? / 12.12, amigo secreto, ceia, filho de férias em casa. e a oferta não espera. / achar produto, gerar link, pôr cupom, escrever, mandar grupo por grupo. o dia todo. / com o envio automático do Flash Grupos ligado, cada oferta sai com seu link e seu cupom, no horário que você definir. / manda pra amiga que vai passar o Natal no celular 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #1212shopee #grupodeofertas #grupodeachadinhos #blacknatalina
 
 ## 07/12 seg 19:00  ·  carrossel  ·  posts/2026-12-07-checklist-1212
 - Slide 1: 12.12 no sábado: o checklist do seu grupo. | Cinco dias para deixar pronto. Salva e vai riscando.
@@ -104,5 +114,4 @@ Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12
 ## Fora da lista por enquanto
 - 03/12 09:00 posts/2026-11-12-mito-ban (evergreen): a hora passou sem aprovação. O texto não depende do dia; ganha nova data quando completar 2 dias vencido (05/12 09:00). Pode aprovar já, junto com a nova data.
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).
-- 01/12 19:00 posts/2026-12-01-dezembro-no-celular: a hora passou sem aprovação. O texto vale para dezembro inteiro (12.12, Natal); ganha nova data num dia livre antes do 12.12 quando completar 2 dias vencido (03/12 19:00; o estrategia-calendario reservou 06/12 dom 20:00). Pode aprovar já, junto com a nova data.
 - 02/12 12:00 posts/2026-12-02-qual-nicho-vende (venda, evergreen): a hora passou sem aprovação. O texto não depende do dia (a legenda pede "salva pra deixar isso pronto antes do 12.12": se a nova data cair depois do 12.12, essa frase muda); ganha nova data quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
