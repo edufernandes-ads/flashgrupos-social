@@ -106,7 +106,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 29/11 | dom | Carrossel 5 | Educação | black | "Cyber Monday amanhã: confira isso hoje à noite." (tela: dashboard.jpg) |
 | 30/11 | seg | Carrossel 7 (19h) | Educação | black | Não saiu (sem aprovação). Remarcado para 20/12: posts/2026-11-09-comissao-caiu |
 | 01/12 | ter | Carrossel 6 (19h) | Dor do tempo | natal | Não saiu (sem aprovação). Remarcado para 06/12: posts/2026-12-01-dezembro-no-celular |
-| 02/12 | qua | Carrossel 5 (12h) | Produto | natal | posts/2026-12-02-qual-nicho-vende: "Fit, casa ou pet: qual grupo vende mais?" (tela: segmentos.jpg; etiqueta e Sub ID por nicho) |
+| 02/12 | qua | Carrossel 5 (12h) | Produto | natal | Não saiu (sem aprovação). Remarcado para 27/12: posts/2026-12-02-qual-nicho-vende |
 | 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (era Reel com fila.jpg, que repete o fixado 2; re-render no tema natal) |
 | 06/12 | dom | Carrossel 6 (20h) | Dor do tempo | natal | posts/2026-12-01-dezembro-no-celular: "Dezembro inteiro de compras. Você vai passar no celular?" (remarcado de 01/12 em 03/12; abre a semana do 12.12) |
 | 07/12 | seg | Carrossel 6 (19h) | Educação | natal | posts/2026-12-07-checklist-1212: "12.12 no sábado: o checklist do seu grupo." |
@@ -124,6 +124,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 23/12 | qua | Carrossel 5 | Dor do tempo | natal | "Quantas horas você passou montando oferta em 2026?" |
 | 24/12 | qui | Imagem única (9h) | Humor | natal | "Véspera de Natal: o grupo para às 21h. Você também." |
 | 25/12 | sex | Imagem única | Bastidores | natal | "Feliz Natal da preguiça e do time Flash Grupos." (sem venda) |
+| 27/12 | dom | Carrossel 5 (20h) | Produto | natal | EVERGREEN posts/2026-12-02-qual-nicho-vende: "Fit, casa ou pet: qual grupo vende mais?" (remarcado de 02/12 em 04/12; antes do 12.12 só havia sexta 11/12; 13/12 colaria com o Produto de 14/12. Legenda: trocar "antes do 12.12" antes de aprovar) |
 | 28/12 | seg | Carrossel 6 | Bastidores | natal | "O que entrou no painel em 2026." (só funções reais) |
 | 29/12 | ter | Carrossel 5 | Educação | natal | "Planeje janeiro: nichos, grupos e horários." (tela: segmentos.jpg) |
 | 30/12 | qua | Imagem única (12h) | Dor do tempo | natal | "Meta de 2027: menos celular, mais vida." (era Reel; robô não publica Reel) |

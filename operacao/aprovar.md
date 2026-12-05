@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 04/12/2026 10:40 (fila de 06/12 a 20/12 conferida, imagens completas; nada aprovado ainda; próximo é 06/12 dom 20:00).
+Atualizado: 04/12/2026 21:40 (qual-nicho-vende remarcado para 27/12 e revisado; fila de 06/12 a 27/12 com imagens completas; nada aprovado ainda; próximo é 06/12 dom 20:00).
 
 ## 06/12 dom 20:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular (remarcado de 01/12)
 - Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
@@ -111,7 +111,16 @@ Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12
 - Legenda: 3% de um produto de R$ 30 dá R$ 0,90. os mesmos 3% de um produto de R$ 300 dão R$ 9. / a comissão padrão da Shopee caiu, muita afiliada relata perto de 3% (tem reclamação no Reclame Aqui com o título "de 6% para 3% sem aviso prévio"). quem está sentindo menos é quem passou a escolher melhor o produto: / olhar o ticket antes da porcentagem / procurar comissão extra da loja, pelo navegador / misturar Mercado Livre no mesmo grupo (o programa de lá cresceu 342% em 2025 e paga até 16% em algumas categorias, segundo a Exame) / a vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeachadinhos #flashgrupos
 
+## 27/12 dom 20:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende (remarcado de 02/12)
+Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou vaga); legenda trocou "antes do 12.12 🎄" por "antes de virar o ano" e #blacknatalina por #gruposdewhatsapp; revisão de marca aprovou.
+- Slide 1: Fit, casa ou pet: qual grupo vende mais? | Dá pra saber. É só marcar o link de cada nicho.
+- Slide 2: 2 de janeiro, relatório aberto. | Saiu legging, panela e caminha de pet. Está tudo somado. Qual grupo vendeu o quê?
+- Slide 3: Marque o link de cada nicho: | Shopee: um Sub ID por nicho; Mercado Livre: uma etiqueta por nicho; A venda volta marcada com o nicho
+- Slide 4: No Flash Grupos, cada segmento sai com a sua etiqueta. | (tela real: segmentos.jpg)
+- Slide 5: Em janeiro, você já sabe qual nicho puxar. | Teste 7 dias com garantia: link na bio | Link na bio
+- Legenda: grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais? / a resposta tá no próprio link de afiliado. / na Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho. / aí a venda do grupo fit aparece separada da venda do grupo de casa. / no Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho. / salva pra deixar isso pronto antes de virar o ano / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
+
 ## Fora da lista por enquanto
-- 03/12 09:00 posts/2026-11-12-mito-ban (evergreen): a hora passou sem aprovação. O texto não depende do dia; ganha nova data quando completar 2 dias vencido (05/12 09:00). Pode aprovar já, junto com a nova data.
+- 03/12 09:00 posts/2026-11-12-mito-ban (evergreen): a hora passou sem aprovação. O texto não depende do dia; ganha nova data quando completar 2 dias vencido (05/12 09:00); o estrategia-calendario sugere domingo 13/12 20:00. Pode aprovar já, junto com a nova data.
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).
-- 02/12 12:00 posts/2026-12-02-qual-nicho-vende (venda, evergreen): a hora passou sem aprovação. O texto não depende do dia (a legenda pede "salva pra deixar isso pronto antes do 12.12": se a nova data cair depois do 12.12, essa frase muda); ganha nova data quando completar 2 dias vencido. Pode aprovar já, junto com a nova data.
