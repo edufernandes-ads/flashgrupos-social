@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 04/12/2026 21:40 (qual-nicho-vende remarcado para 27/12 e revisado; fila de 06/12 a 27/12 com imagens completas; nada aprovado ainda; próximo é 06/12 dom 20:00).
+Atualizado: 05/12/2026 10:40 (mito-ban remarcado de 03/12 para 13/12 20:00, corrigido e revisado; fila de 06/12 a 27/12 com imagens completas; nada aprovado ainda; próximo é 06/12 dom 20:00).
 
 ## 06/12 dom 20:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular (remarcado de 01/12)
 - Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
@@ -55,6 +55,19 @@ Atualizado: 04/12/2026 21:40 (qual-nicho-vende remarcado para 27/12 e revisado; 
 - Slide 1: 12.12: você no almoço, o grupo no ritmo. | Teste 7 dias com garantia: link na bio
 - Legenda: hoje é 12.12 e o almoço de família não espera ninguém. / 12h30, prato na mão, tia perguntando se você ainda vende aquelas coisas no grupo. o celular fica na bolsa. / enquanto isso, uma oferta a cada 7 a 10 minutos, sem repetir produto, das 9h às 21h. cada uma com o seu link de afiliado. / você repete a farofa, o grupo não repete produto 🎄 / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #1212shopee #grupodeachadinhos #blacknatalina #achadinhosshopee
+
+## 13/12 dom 20:00  ·  carrossel  ·  posts/2026-11-12-mito-ban (remarcado de 03/12)
+- Slide 1: Número mais protegido e grupo vendendo todo dia. | 5 hábitos de quem vive de grupo de ofertas.
+- Slide 2: Um chip só para os grupos. | Seus contatos e conversas pessoais ficam no outro número. O grupo ganha casa própria.
+- Slide 3: App original do WhatsApp. | Versão modificada (GB, Plus, Aero) está entre as causas de bloqueio mais citadas (Estado de Minas).
+- Slide 4: Gente que quis entrar. | Cresça por link de convite e anúncio. O WhatsApp mostra quem adicionou, e adicionar sem pedir queima seu nome.
+- Slide 5: Envio espaçado, de dia. | Uma oferta a cada alguns minutos, das 9h às 21h. Nada de rajada nem madrugada.
+- Slide 6: Um número de reserva. | Se um número cair, outro assume e o grupo continua recebendo oferta.
+- Slide 7: No Flash Grupos, o envio já sai espaçado. | Até 3 números revezando, aviso se algo parar. Chip, app e convite seguem por sua conta.
+- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade.
+- Legenda: 5 hábitos de quem vive de grupo de ofertas e quer cuidar do número pra ele durar. / o que mais derruba conta de WhatsApp, segundo matéria do Estado de Minas (fev/2026): versão modificada do app (GB, Plus, Aero), disparo em massa por ferramenta não oficial e mensagem para lista comprada. ter grupo de oferta, por si só, não está nessa lista. / e desde 2024 quem é adicionado num grupo vê quem adicionou e há quanto tempo o grupo existe (TNH1). por isso grupo bom cresce com convite, não adicionando gente. / no Flash Grupos o envio já vem espaçado, só de dia, com até 3 números revezando e aviso no seu WhatsApp se algo parar. ele conecta como o WhatsApp Web, sem API oficial, e nenhuma ferramenta garante que o número nunca caia: os hábitos 1 a 3 continuam com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #whatsapp #gruposdewhatsapp #grupodeachadinhos #grupodeofertas #flashgrupos
+- Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
 
 ## 14/12 seg 19:00  ·  carrossel  ·  posts/2026-12-14-link-espalhado
 Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: a tela real mostra o grupo #01 a 100% ainda como "Recebendo"; se preferir, dá para cortar a coluna de status ou trocar por um print novo.
@@ -122,5 +135,4 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
 
 ## Fora da lista por enquanto
-- 03/12 09:00 posts/2026-11-12-mito-ban (evergreen): a hora passou sem aprovação. O texto não depende do dia; ganha nova data quando completar 2 dias vencido (05/12 09:00); o estrategia-calendario sugere domingo 13/12 20:00. Pode aprovar já, junto com a nova data.
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).

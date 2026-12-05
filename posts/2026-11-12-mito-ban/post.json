@@ -1,21 +1,21 @@
 {
-  "data": "2026-12-03",
-  "hora": "09:00",
+  "data": "2026-12-13",
+  "hora": "20:00",
   "formato": "carrossel",
   "tema": "auto",
   "pauta": "Dúvida respondida pelo lado da solução: número seguro e grupo vendendo",
-  "legenda": "5 hábitos de quem vive de grupo de ofertas e quer o número firme por muito tempo.\n\no que mais derruba conta de WhatsApp, segundo matéria do Estado de Minas (fev/2026): versão modificada do app (GB, Plus, Aero), disparo em massa por ferramenta não autorizada e mensagem para lista comprada. ter grupo de oferta, por si só, não está nessa lista.\n\ne desde 2024 quem é adicionado num grupo vê quem adicionou e há quanto tempo o grupo existe (TNH1). por isso grupo bom cresce com convite, não adicionando gente.\n\nno Flash Grupos o envio já vem espaçado, só de dia, com até 3 números revezando e aviso no seu WhatsApp se algo parar.\n\ntesta 7 dias no seu grupo. não gostou, devolvemos seu dinheiro.\n\nlink na bio",
+  "legenda": "5 hábitos de quem vive de grupo de ofertas e quer cuidar do número pra ele durar.\n\no que mais derruba conta de WhatsApp, segundo matéria do Estado de Minas (fev/2026): versão modificada do app (GB, Plus, Aero), disparo em massa por ferramenta não oficial e mensagem para lista comprada. ter grupo de oferta, por si só, não está nessa lista.\n\ne desde 2024 quem é adicionado num grupo vê quem adicionou e há quanto tempo o grupo existe (TNH1). por isso grupo bom cresce com convite, não adicionando gente.\n\nno Flash Grupos o envio já vem espaçado, só de dia, com até 3 números revezando e aviso no seu WhatsApp se algo parar. ele conecta como o WhatsApp Web, sem API oficial, e nenhuma ferramenta garante que o número nunca caia: os hábitos 1 a 3 continuam com você.\n\ntesta 7 dias no seu grupo. não gostou, devolvemos seu dinheiro.\n\nlink na bio",
   "hashtags": [
     "whatsapp",
     "gruposdewhatsapp",
     "grupodeachadinhos",
-    "afiliadainiciante",
+    "grupodeofertas",
     "flashgrupos"
   ],
   "slides": [
     {
       "tipo": "capa",
-      "titulo": "Número seguro e *grupo vendendo todo dia*.",
+      "titulo": "Número mais protegido e *grupo vendendo todo dia*.",
       "sub": "5 hábitos de quem vive de grupo de ofertas.",
       "mascote": true
     },
@@ -51,8 +51,8 @@
     },
     {
       "tipo": "texto",
-      "titulo": "O Flash Grupos já vem *nesse ritmo*.",
-      "corpo": "Regras recomendadas prontas, até 3 números revezando e aviso no seu WhatsApp se algo parar."
+      "titulo": "No Flash Grupos, *o envio já sai espaçado*.",
+      "corpo": "Até 3 números revezando, aviso se algo parar. Chip, app e convite seguem por sua conta."
     },
     {
       "tipo": "cta",

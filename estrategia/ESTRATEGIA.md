@@ -107,17 +107,18 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 30/11 | seg | Carrossel 7 (19h) | Educação | black | Não saiu (sem aprovação). Remarcado para 20/12: posts/2026-11-09-comissao-caiu |
 | 01/12 | ter | Carrossel 6 (19h) | Dor do tempo | natal | Não saiu (sem aprovação). Remarcado para 06/12: posts/2026-12-01-dezembro-no-celular |
 | 02/12 | qua | Carrossel 5 (12h) | Produto | natal | Não saiu (sem aprovação). Remarcado para 27/12: posts/2026-12-02-qual-nicho-vende |
-| 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (era Reel com fila.jpg, que repete o fixado 2; re-render no tema natal) |
+| 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | Não saiu (sem aprovação). Remarcado para 13/12: posts/2026-11-12-mito-ban |
 | 06/12 | dom | Carrossel 6 (20h) | Dor do tempo | natal | posts/2026-12-01-dezembro-no-celular: "Dezembro inteiro de compras. Você vai passar no celular?" (remarcado de 01/12 em 03/12; abre a semana do 12.12) |
 | 07/12 | seg | Carrossel 6 (19h) | Educação | natal | posts/2026-12-07-checklist-1212: "12.12 no sábado: o checklist do seu grupo." |
 | 08/12 | ter | Imagem única | Humor | natal | "Lista de Natal da preguiça: 1. Dormir. 2. O grupo envia." |
 | 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (mesmo ângulo do gancho antigo "parecendo robô"; re-render natal) |
 | 10/12 | qui | Carrossel 6 (9h) | Educação | natal | EVERGREEN posts/2026-11-17-shopee-x-ml: "Shopee e Mercado Livre: o melhor das duas." (2 dias antes do 12.12; re-render natal). "Chamada da oferta: 4 estilos" vira reserva: repete o slide 2 do post de 09/12 |
 | 12/12 | sáb | Imagem única (9h) | Humor | natal | "Hoje é 12.12. Você no almoço, o grupo no ritmo." |
+| 13/12 | dom | Carrossel 8 (20h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (remarcado de 03/12 em 05/12; único dia livre permitido antes do 17/12; Educação, não colide com o Produto de 14/12) |
 | 14/12 | seg | Carrossel 5 | Produto | natal | "Grupo lotou na promoção? O link troca de grupo sozinho." (tela: redirecionadores.jpg) |
 | 15/12 | ter | Carrossel 6 | Educação | natal | "Gestor de tráfego: custo por membro ou custo por quem ficou?" (tela: membros.jpg) |
 | 16/12 | qua | Carrossel 7 (12h) | Educação | natal | EVERGREEN posts/2026-11-16-nota-por-marca: "Comissão extra de marca: receba certinho." (era Reel com controle.jpg, que repete o fixado 2; trocar "Antes de dezembro" por "Antes de fechar o ano"; re-render natal) |
-| 17/12 | qui | Carrossel 6 | Bastidores | natal | "Perguntas que vocês mais fazem (preciso configurar? quais lojas entram?)." (número seguro já sai em 03/12) |
+| 17/12 | qui | Carrossel 6 | Bastidores | natal | "Perguntas que vocês mais fazem (preciso configurar? quais lojas entram?)." (número seguro já sai em 13/12) |
 | 20/12 | dom | Carrossel 7 (20h) | Educação | auto | EVERGREEN posts/2026-11-09-comissao-caiu: "Os mesmos 3% de comissão. R$ 0,90 ou R$ 9." (remarcado de 30/11 em 02/12; longe de 10/12 e 16/12, que também falam de Mercado Livre e comissão extra) |
 | 21/12 | seg | Carrossel 5 | Educação | natal | "Semana do Natal: oferta de última hora que ainda chega." |
 | 22/12 | ter | Imagem única | Humor | natal | "A preguiça já embrulhou os presentes. O grupo segue enviando." |
