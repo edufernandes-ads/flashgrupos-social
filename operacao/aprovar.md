@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 05/12/2026 21:40 (fila de 06/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; próximo é 06/12 dom 20:00, amanhã).
+Atualizado: 06/12/2026 10:40 (fila de 06/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; próximo é 06/12 dom 20:00, hoje à noite).
 
 ## 06/12 dom 20:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular (remarcado de 01/12)
 - Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.

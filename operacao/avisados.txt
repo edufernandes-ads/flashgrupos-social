@@ -16,3 +16,5 @@
 2026-12-04 nenhum post aprovado nas próximas 48 h
 2026-12-05 IG_TOKEN ausente (secret não configurado)
 2026-12-05 nenhum post aprovado nas próximas 48 h
+2026-12-06 IG_TOKEN ausente (secret não configurado)
+2026-12-06 nenhum post aprovado nas próximas 48 h
