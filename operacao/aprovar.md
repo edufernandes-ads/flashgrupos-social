@@ -2,9 +2,9 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 06/12/2026 10:40 (fila de 06/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; próximo é 06/12 dom 20:00, hoje à noite).
+Atualizado: 07/12/2026 10:50 (fila de 07/12 a 27/12 conferida, todos com imagens e revisão; entrou o rascunho revisado de 21/12; nada aprovado ainda; próximo é hoje, 07/12 seg 19:00).
 
-## 06/12 dom 20:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular (remarcado de 01/12)
+## 06/12 dom 20:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular (remarcado de 01/12; NÃO SAIU em 06/12 por falta de aprovação; se o Edu aprovar, ganha nova data)
 - Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
 - Slide 2: 12.12, 9h da manhã. Oferta relâmpago no ar. | Link, cupom, texto, cola grupo por grupo. Quando chega no último grupo, já esgotou.
 - Slide 3: Cada oferta, na mão: | Achar o produto; Gerar link e pôr cupom; Escrever o texto; Mandar grupo por grupo; Repetir o dia inteiro
@@ -123,6 +123,15 @@ Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12
 - Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
 - Legenda: 3% de um produto de R$ 30 dá R$ 0,90. os mesmos 3% de um produto de R$ 300 dão R$ 9. / a comissão padrão da Shopee caiu, muita afiliada relata perto de 3% (tem reclamação no Reclame Aqui com o título "de 6% para 3% sem aviso prévio"). quem está sentindo menos é quem passou a escolher melhor o produto: / olhar o ticket antes da porcentagem / procurar comissão extra da loja, pelo navegador / misturar Mercado Livre no mesmo grupo (o programa de lá cresceu 342% em 2025 e paga até 16% em algumas categorias, segundo a Exame) / a vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeachadinhos #flashgrupos
+
+## 21/12 seg 19:00  ·  carrossel  ·  posts/2026-12-21-ultima-hora-natal
+- Slide 1: Semana do Natal: oferta de última hora que chega. | Ainda dá pra vender presente até a véspera. Desde que chegue a tempo.
+- Slide 2: "Chega antes do Natal?" | Essa semana o privado enche dessa pergunta. Quem responde é a página do produto, não você.
+- Slide 3: Antes de postar, confere: | Prazo de entrega na página; Simula com um CEP da sua região; Na mensagem: "confere o prazo pro seu CEP"
+- Slide 4: Prazo passou do dia 24? Guarda a oferta. | Depois do Natal vem Ano Novo e criança de férias em casa. A oferta vende lá.
+- Slide 5: Salva e confere antes de postar. | Teste 7 dias com garantia: link na bio. | Link na bio
+- Legenda: semana do Natal e ainda tem gente comprando presente no grupo. / a pergunta da semana no privado: "chega antes do Natal?" / quem responde é a página do produto, não você. / antes de postar, confere o prazo de entrega com um CEP da sua região. / na mensagem, pede pra pessoa conferir o prazo pro CEP dela. / passou do dia 24? guarda a oferta pro Ano Novo e pras férias. / salva e manda pra amiga que tem grupo 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #natal #achadinhosshopee #grupodeofertas #grupodeachadinhos #blacknatalina
 
 ## 27/12 dom 20:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende (remarcado de 02/12)
 Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou vaga); legenda trocou "antes do 12.12 🎄" por "antes de virar o ano" e #blacknatalina por #gruposdewhatsapp; revisão de marca aprovou.

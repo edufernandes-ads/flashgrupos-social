@@ -1,0 +1,59 @@
+{
+  "data": "2026-12-21",
+  "hora": "19:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Educação (checklist de data), objetivo salvamento: semana do Natal (Natal na sexta 25/12), o que postar de última hora sem prometer entrega. Regra do post: a afiliada não promete prazo; manda conferir o prazo na página do produto com o CEP. Prazo passou do dia 24, a oferta fica para Ano Novo e férias. Sem fato numérico (nada com fonte sobre prazo de entrega na PESQUISA-PUBLICO.md). Sem slide de produto: o produto só aparece no CTA padrão.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Semana do Natal: *oferta de última hora que chega.*",
+      "sub": "Ainda dá pra vender presente até a véspera. Desde que chegue a tempo.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"Chega antes do Natal?\"",
+      "corpo": "Essa semana o privado enche dessa pergunta. Quem responde é a página do produto, não você."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Antes de postar, *confere:*",
+      "icone": "check",
+      "itens": [
+        "Prazo de entrega na página",
+        "Simula com um CEP da sua região",
+        "Na mensagem: \"confere o prazo pro seu CEP\""
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Prazo passou do dia 24? *Guarda a oferta.*",
+      "corpo": "Depois do Natal vem Ano Novo e criança de férias em casa. A oferta vende lá."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Salva e *confere antes de postar.*",
+      "sub": "Teste 7 dias com garantia: link na bio.",
+      "botao": "Link na bio"
+    }
+  ],
+  "legenda": "semana do Natal e ainda tem gente comprando presente no grupo.\n\na pergunta da semana no privado: \"chega antes do Natal?\"\nquem responde é a página do produto, não você.\nantes de postar, confere o prazo de entrega com um CEP da sua região.\nna mensagem, pede pra pessoa conferir o prazo pro CEP dela.\npassou do dia 24? guarda a oferta pro Ano Novo e pras férias.\n\nsalva e manda pra amiga que tem grupo 🎄\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "natal",
+    "achadinhosshopee",
+    "grupodeofertas",
+    "grupodeachadinhos",
+    "blacknatalina"
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "tema_usado": "natal",
+  "revisao": "aprovado na revisão de marca 07/12 10:50 (agente separado); espera o Edu"
+}

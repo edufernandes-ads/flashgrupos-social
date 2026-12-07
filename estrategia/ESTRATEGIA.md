@@ -120,7 +120,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 16/12 | qua | Carrossel 7 (12h) | Educação | natal | EVERGREEN posts/2026-11-16-nota-por-marca: "Comissão extra de marca: receba certinho." (era Reel com controle.jpg, que repete o fixado 2; trocar "Antes de dezembro" por "Antes de fechar o ano"; re-render natal) |
 | 17/12 | qui | Carrossel 6 | Bastidores | natal | "Perguntas que vocês mais fazem (preciso configurar? quais lojas entram?)." (número seguro já sai em 13/12) |
 | 20/12 | dom | Carrossel 7 (20h) | Educação | auto | EVERGREEN posts/2026-11-09-comissao-caiu: "Os mesmos 3% de comissão. R$ 0,90 ou R$ 9." (remarcado de 30/11 em 02/12; longe de 10/12 e 16/12, que também falam de Mercado Livre e comissão extra) |
-| 21/12 | seg | Carrossel 5 | Educação | natal | "Semana do Natal: oferta de última hora que ainda chega." |
+| 21/12 | seg | Carrossel 5 (19h) | Educação | natal | posts/2026-12-21-ultima-hora-natal: "Semana do Natal: oferta de última hora que chega." (rascunho revisado em 07/12) |
 | 22/12 | ter | Imagem única | Humor | natal | "A preguiça já embrulhou os presentes. O grupo segue enviando." |
 | 23/12 | qua | Carrossel 5 | Dor do tempo | natal | "Quantas horas você passou montando oferta em 2026?" |
 | 24/12 | qui | Imagem única (9h) | Humor | natal | "Véspera de Natal: o grupo para às 21h. Você também." |
