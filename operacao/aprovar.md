@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 07/12/2026 10:50 (fila de 07/12 a 27/12 conferida, todos com imagens e revisão; entrou o rascunho revisado de 21/12; nada aprovado ainda; próximo é hoje, 07/12 seg 19:00).
+Atualizado: 07/12/2026 21:40 (fila de 08/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; o de 07/12 não saiu por falta de aprovação; próximo é amanhã, 08/12 ter 19:00).
 
 ## 06/12 dom 20:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular (remarcado de 01/12; NÃO SAIU em 06/12 por falta de aprovação; se o Edu aprovar, ganha nova data)
 - Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
@@ -14,7 +14,7 @@ Atualizado: 07/12/2026 10:50 (fila de 07/12 a 27/12 conferida, todos com imagens
 - Legenda: dezembro inteiro de compras. você vai passar no celular? / 12.12, amigo secreto, ceia, filho de férias em casa. e a oferta não espera. / achar produto, gerar link, pôr cupom, escrever, mandar grupo por grupo. o dia todo. / com o envio automático do Flash Grupos ligado, cada oferta sai com seu link e seu cupom, no horário que você definir. / manda pra amiga que vai passar o Natal no celular 🎄 / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #1212shopee #grupodeofertas #grupodeachadinhos #blacknatalina
 
-## 07/12 seg 19:00  ·  carrossel  ·  posts/2026-12-07-checklist-1212
+## 07/12 seg 19:00  ·  carrossel  ·  posts/2026-12-07-checklist-1212 (NÃO SAIU em 07/12 por falta de aprovação; se o Edu aprovar até 09/12 19:00 o robô ainda publica; depois disso, post de data do 12.12, ganha nova data ou é arquivado após 12/12)
 - Slide 1: 12.12 no sábado: o checklist do seu grupo. | Cinco dias para deixar pronto. Salva e vai riscando.
 - Slide 2: Lista de presentes do grupo | Amigo secreto até R$ 50; Brinquedo para as férias; Coisa de casa para a ceia; Uma oferta de ticket maior
 - Slide 3: Na conta da comissão | Frete não entra: conta só o produto (Escola do Afiliado); Comprar presente pelo seu link? Leia antes as regras do programa
