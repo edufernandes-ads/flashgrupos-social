@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 09/12/2026 21:40 (fila de 10/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; 06/12 e 07/12 arquivados, presos ao 12.12; 08/12 e 09/12 não saíram por falta de aprovação; próximo é amanhã, 10/12 qui 09:00).
+Atualizado: 10/12/2026 10:40 (fila de 10/12 a 27/12 conferida, todos com imagens e revisão; entraram 22/12, 23/12 e 24/12; nada aprovado ainda; 08/12, 09/12 e 10/12 não saíram por falta de aprovação; próximo é 12/12 sáb 09:00).
 
 ## 08/12 ter 19:00  ·  imagem  ·  posts/2026-12-08-lista-natal-preguica (NÃO SAIU em 08/12 por falta de aprovação; se o Edu aprovar até 10/12 19:00 o robô ainda publica; depois disso, ganha nova data ou é arquivado)
 - Slide 1: Lista de Natal da preguiça: 1. Dormir. 2. O grupo envia. | Teste 7 dias com garantia: link na bio
@@ -111,6 +111,25 @@ Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12
 - Slide 4: Prazo passou do dia 24? Guarda a oferta. | Depois do Natal vem Ano Novo e criança de férias em casa. A oferta vende lá.
 - Slide 5: Salva e confere antes de postar. | Teste 7 dias com garantia: link na bio. | Link na bio
 - Legenda: semana do Natal e ainda tem gente comprando presente no grupo. / a pergunta da semana no privado: "chega antes do Natal?" / quem responde é a página do produto, não você. / antes de postar, confere o prazo de entrega com um CEP da sua região. / na mensagem, pede pra pessoa conferir o prazo pro CEP dela. / passou do dia 24? guarda a oferta pro Ano Novo e pras férias. / salva e manda pra amiga que tem grupo 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #natal #achadinhosshopee #grupodeofertas #grupodeachadinhos #blacknatalina
+
+## 22/12 ter 19:00  ·  imagem  ·  posts/2026-12-22-preguica-embrulhou
+- Slide 1: A preguiça embrulhou tudo. *O grupo segue enviando.* | Teste 7 dias com garantia: link na bio
+- Legenda: a preguiça embrulhou tudo e foi deitar. / 20h, a criança dormiu e os presentes saíram de cima do guarda-roupa. faltou papel no último e a fita grudou no dedo. / o celular ficou no sofá, virado pra baixo. / no grupo, as ofertas seguem saindo no horário que você deixou configurado, montadas no seu padrão. / marca a amiga que embrulha presente escondida 🎁 / teste 7 dias com garantia: link na bio
+- Hashtags: #natal #achadinhosshopee #achadinhosdodia #grupodeachadinhos #apreguicadescansa
+
+## 23/12 qua 12:00  ·  carrossel  ·  posts/2026-12-23-horas-montando-oferta
+- Slide 1: Quantas horas você passou *montando oferta em 2026?* | Faz a conta antes do ano virar. Leva um minuto.
+- Slide 2: Cronometra *uma oferta só*. | Achar o produto, gerar o link, pôr o cupom, escrever, mandar até o último grupo. Para o relógio.
+- Slide 3: Agora *multiplica*. | Minutos de uma oferta, vezes ofertas por dia, vezes os dias que você postou no ano.
+- Slide 4: Lembra *onde você estava*. | Na fila da escola. No almoço de domingo. No sofá às 23h, gerando link com o celular na cara.
+- Slide 5: Em 2027, *a oferta sai sem cronômetro.* | Flash Grupos põe seu link e cupom e envia. Teste 7 dias com garantia: link na bio. | Link na bio
+- Legenda: quantas horas do seu 2026 ficaram montando oferta na mão? / faz o teste hoje: cronometra uma oferta, do achar o produto até mandar no último grupo. / multiplica pelas ofertas do dia e pelos dias que você postou no ano. / não precisa me contar o número. só olha pra ele. / no Flash Grupos a oferta sai montada com seu link e seu cupom, e esse tempo fica pra você em 2027. / salva pra fazer a conta com calma ⏱️ / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #afiliadoshopee #marketingdeafiliados #grupodeachadinhos #automacaowhatsapp
+
+## 24/12 qui 09:00  ·  imagem  ·  posts/2026-12-24-vespera-para-21h
+- Slide 1: Véspera: o grupo para às 21h. *Você também.* | Teste 7 dias com garantia: link na bio
+- Legenda: véspera de Natal e até o grupo tem hora pra sair. / na regra recomendada do Flash Grupos, o envio vai das 9h às 21h e não sai nada de madrugada. / 21h a ceia está na mesa, o grupo parou e o celular pode ir pra gaveta. / oferta mandada às 23h da véspera ninguém lê mesmo 🎄 / teste 7 dias com garantia: link na bio
 - Hashtags: #natal #achadinhosshopee #grupodeofertas #grupodeachadinhos #blacknatalina
 
 ## 27/12 dom 20:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende (remarcado de 02/12)

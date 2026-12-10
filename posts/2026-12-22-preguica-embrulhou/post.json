@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-22",
+  "hora": "19:00",
+  "formato": "imagem",
+  "tema": "auto",
+  "aprovado": false,
+  "revisao": "aprovado na revisão de marca 10/12 10:38 (agente separado); espera o Edu",
+  "pauta": "Humor, alcance: terça antes do Natal, presentes embrulhados à noite depois que a criança dorme, celular de lado e o grupo seguindo no ritmo configurado. Gancho do calendário tinha 10 palavras: encurtado para 8 (A preguiça embrulhou tudo. O grupo segue enviando.). Sem número, sem slide de produto. Cena diferente do 08/12 (lá era embrulhar na sala às 19h; aqui é esconder presente e o celular virado no sofá).",
+  "legenda": "a preguiça embrulhou tudo e foi deitar.\n\n20h, a criança dormiu e os presentes saíram de cima do guarda-roupa. faltou papel no último e a fita grudou no dedo.\n\no celular ficou no sofá, virado pra baixo.\n\nno grupo, as ofertas seguem saindo no horário que você deixou configurado, montadas no seu padrão.\n\nmarca a amiga que embrulha presente escondida 🎁\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "natal",
+    "achadinhosshopee",
+    "achadinhosdodia",
+    "grupodeachadinhos",
+    "apreguicadescansa"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "A preguiça embrulhou tudo. *O grupo segue enviando.*",
+      "sub": "Teste 7 dias com garantia: link na bio",
+      "mascote": true
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg"
+  ],
+  "tema_usado": "natal"
+}

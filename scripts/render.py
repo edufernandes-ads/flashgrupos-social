@@ -139,7 +139,9 @@ def slide_html(s: dict, i: int, n: int, T: dict, assets: dict) -> str:
     if t == "capa":
         body = f'<h1>{rich(s.get("titulo"))}</h1>'
         if s.get("sub"):
-            body += f'<p class="sub">{rich(s["sub"])}</p>'
+            # com heroi o sub fica na coluna esquerda (o círculo começa em x=530): título de 4 linhas empurrava o sub para trás da mascote
+            sub_w = ' style="max-width:440px"' if (s.get("mascote", True) and assets["heroi"]) else ""
+            body += f'<p class="sub"{sub_w}>{rich(s["sub"])}</p>'
         if s.get("mascote", True):
             if assets["heroi"]:
                 body += f'<div class="heroi"><img src="{assets["heroi"]}"></div>'

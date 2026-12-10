@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-23",
+  "hora": "12:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "revisao": "aprovado na revisão de marca 10/12 10:38 (agente separado); espera o Edu",
+  "pauta": "Dor do tempo, objetivo salvamento: fim de ano, a afiliada faz a própria conta de quantas horas passou montando oferta na mão em 2026 (cronometra uma oferta, multiplica por ofertas por dia e dias postados). Sem número nosso: a única estimativa de horas na PESQUISA-PUBLICO.md é do blog DivulgaNinja, proibido como fonte. Produto só no CTA (envio automático com link e cupom dela), 1 slide.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Quantas horas você passou *montando oferta em 2026?*",
+      "sub": "Faz a conta antes do ano virar. Leva um minuto.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Cronometra *uma oferta só*.",
+      "corpo": "Achar o produto, gerar o link, pôr o cupom, escrever, mandar até o último grupo. Para o relógio."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Agora *multiplica*.",
+      "corpo": "Minutos de uma oferta, vezes ofertas por dia, vezes os dias que você postou no ano."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Lembra *onde você estava*.",
+      "corpo": "Na fila da escola. No almoço de domingo. No sofá às 23h, gerando link com o celular na cara."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Em 2027, *a oferta sai sem cronômetro.*",
+      "sub": "Flash Grupos põe seu link e cupom e envia. Teste 7 dias com garantia: link na bio.",
+      "botao": "Link na bio"
+    }
+  ],
+  "legenda": "quantas horas do seu 2026 ficaram montando oferta na mão?\n\nfaz o teste hoje: cronometra uma oferta, do achar o produto até mandar no último grupo.\nmultiplica pelas ofertas do dia e pelos dias que você postou no ano.\nnão precisa me contar o número. só olha pra ele.\nno Flash Grupos a oferta sai montada com seu link e seu cupom, e esse tempo fica pra você em 2027.\n\nsalva pra fazer a conta com calma ⏱️\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "afiliadoshopee",
+    "marketingdeafiliados",
+    "grupodeachadinhos",
+    "automacaowhatsapp"
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+  ],
+  "tema_usado": "natal"
+}

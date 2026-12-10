@@ -121,9 +121,9 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 17/12 | qui | Carrossel 6 | Bastidores | natal | "Perguntas que vocês mais fazem (preciso configurar? quais lojas entram?)." (número seguro já sai em 13/12) |
 | 20/12 | dom | Carrossel 7 (20h) | Educação | auto | EVERGREEN posts/2026-11-09-comissao-caiu: "Os mesmos 3% de comissão. R$ 0,90 ou R$ 9." (remarcado de 30/11 em 02/12; longe de 10/12 e 16/12, que também falam de Mercado Livre e comissão extra) |
 | 21/12 | seg | Carrossel 5 (19h) | Educação | natal | posts/2026-12-21-ultima-hora-natal: "Semana do Natal: oferta de última hora que chega." (rascunho revisado em 07/12) |
-| 22/12 | ter | Imagem única | Humor | natal | "A preguiça já embrulhou os presentes. O grupo segue enviando." |
-| 23/12 | qua | Carrossel 5 | Dor do tempo | natal | "Quantas horas você passou montando oferta em 2026?" |
-| 24/12 | qui | Imagem única (9h) | Humor | natal | "Véspera de Natal: o grupo para às 21h. Você também." |
+| 22/12 | ter | Imagem única | Humor | natal | posts/2026-12-22-preguica-embrulhou (19h): "A preguiça embrulhou tudo. O grupo segue enviando." (rascunho revisado em 10/12) |
+| 23/12 | qua | Carrossel 5 | Dor do tempo | natal | posts/2026-12-23-horas-montando-oferta (12h): "Quantas horas você passou montando oferta em 2026?" (rascunho revisado em 10/12) |
+| 24/12 | qui | Imagem única (9h) | Humor | natal | posts/2026-12-24-vespera-para-21h: "Véspera: o grupo para às 21h. Você também." (rascunho revisado em 10/12) |
 | 25/12 | sex | Imagem única | Bastidores | natal | "Feliz Natal da preguiça e do time Flash Grupos." (sem venda) |
 | 27/12 | dom | Carrossel 5 (20h) | Produto | natal | EVERGREEN posts/2026-12-02-qual-nicho-vende: "Fit, casa ou pet: qual grupo vende mais?" (remarcado de 02/12 em 04/12; antes do 12.12 só havia sexta 11/12; 13/12 colaria com o Produto de 14/12. Legenda: trocar "antes do 12.12" antes de aprovar) |
 | 28/12 | seg | Carrossel 6 | Bastidores | natal | "O que entrou no painel em 2026." (só funções reais) |
