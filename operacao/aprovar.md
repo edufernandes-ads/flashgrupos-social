@@ -21,7 +21,7 @@ Atualizado: 09/12/2026 21:40 (fila de 10/12 a 27/12 conferida, todos com imagens
 - Legenda: o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir. / os detalhes que fazem diferença: / oferta escolhida, com avaliação e vendas / uma chamada com o jeito do seu grupo / cupom pronto antes do link / horário certo / você aparecendo de vez em quando, numa enquete ou respondendo dúvida / o Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #grupodeachadinhos #blacknatalina
 
-## 10/12 qui 09:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml
+## 10/12 qui 09:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml (NÃO SAIU em 10/12 às 9h por falta de aprovação; se o Edu aprovar até 12/12 09:00 o robô ainda publica; depois disso, ganha nova data)
 - Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
 - Slide 2: As duas estão crescendo | Shopee: 5 milhões de afiliados; Pedidos +200% (abr/26, O Povo) | Mercado Livre: Programa +342% em 2025; Até 16% por categoria (Exame)
 - Slide 3: Onde cada uma brilha | Shopee: Ticket baixo, impulso; Datas duplas: 11.11, 12.12 | Mercado Livre: Frete grátis desde R$ 19 (Exame); Entrega rápida passa confiança
