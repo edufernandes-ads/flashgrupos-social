@@ -2,34 +2,14 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 07/12/2026 21:40 (fila de 08/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; o de 07/12 não saiu por falta de aprovação; próximo é amanhã, 08/12 ter 19:00).
+Atualizado: 09/12/2026 21:40 (fila de 10/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; 06/12 e 07/12 arquivados, presos ao 12.12; 08/12 e 09/12 não saíram por falta de aprovação; próximo é amanhã, 10/12 qui 09:00).
 
-## 06/12 dom 20:00  ·  carrossel  ·  posts/2026-12-01-dezembro-no-celular (remarcado de 01/12; NÃO SAIU em 06/12 por falta de aprovação; se o Edu aprovar, ganha nova data)
-- Slide 1: Dezembro de compras. Vai passar no celular? | 12.12, Natal e filho de férias no mesmo mês.
-- Slide 2: 12.12, 9h da manhã. Oferta relâmpago no ar. | Link, cupom, texto, cola grupo por grupo. Quando chega no último grupo, já esgotou.
-- Slide 3: Cada oferta, na mão: | Achar o produto; Gerar link e pôr cupom; Escrever o texto; Mandar grupo por grupo; Repetir o dia inteiro
-- Slide 4: Dia 24, ceia na mesa. | Filho de férias te chamando e você no canto da sala, mandando "só mais uma oferta".
-- Slide 5: Com o envio automático ligado, as ofertas saem sem você no celular. | Cada oferta com seu link e seu cupom, no horário que você definir.
-- Slide 6: Dezembro com mais tempo pra você. | Teste 7 dias com garantia: link na bio | Link na bio
-- Legenda: dezembro inteiro de compras. você vai passar no celular? / 12.12, amigo secreto, ceia, filho de férias em casa. e a oferta não espera. / achar produto, gerar link, pôr cupom, escrever, mandar grupo por grupo. o dia todo. / com o envio automático do Flash Grupos ligado, cada oferta sai com seu link e seu cupom, no horário que você definir. / manda pra amiga que vai passar o Natal no celular 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #1212shopee #grupodeofertas #grupodeachadinhos #blacknatalina
-
-## 07/12 seg 19:00  ·  carrossel  ·  posts/2026-12-07-checklist-1212 (NÃO SAIU em 07/12 por falta de aprovação; se o Edu aprovar até 09/12 19:00 o robô ainda publica; depois disso, post de data do 12.12, ganha nova data ou é arquivado após 12/12)
-- Slide 1: 12.12 no sábado: o checklist do seu grupo. | Cinco dias para deixar pronto. Salva e vai riscando.
-- Slide 2: Lista de presentes do grupo | Amigo secreto até R$ 50; Brinquedo para as férias; Coisa de casa para a ceia; Uma oferta de ticket maior
-- Slide 3: Na conta da comissão | Frete não entra: conta só o produto (Escola do Afiliado); Comprar presente pelo seu link? Leia antes as regras do programa
-- Slide 4: Quem pede o link no privado quer o link agora. | Deixe hoje uma resposta pronta com o link das ofertas fortes. Sábado, é só colar.
-- Slide 5: Sábado, 20h: você no amigo secreto. | Na regra recomendada do Flash Grupos, ofertas saem das 9h às 21h, com seu link e cupom.
-- Slide 6: Salva e risca até sábado. | Teste 7 dias com garantia: link na bio. | Link na bio
-- Legenda: 12.12 cai no sábado e eu já comecei a lista hoje. / o que eu deixo pronto até lá: / oferta pensando em quem compra presente: amigo secreto, criança de férias, ceia / frete não entra na comissão, só o valor do produto (Escola do Afiliado) / vai comprar seus presentes pelo seu link? lê as regras do programa antes / resposta pronta com o link das ofertas fortes, pra quem chamar no privado / salva e manda pra amiga que tem grupo 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #1212shopee #grupodeachadinhos #afiliadashopee #blacknatalina
-
-## 08/12 ter 19:00  ·  imagem  ·  posts/2026-12-08-lista-natal-preguica
+## 08/12 ter 19:00  ·  imagem  ·  posts/2026-12-08-lista-natal-preguica (NÃO SAIU em 08/12 por falta de aprovação; se o Edu aprovar até 10/12 19:00 o robô ainda publica; depois disso, ganha nova data ou é arquivado)
 - Slide 1: Lista de Natal da preguiça: 1. Dormir. 2. O grupo envia. | Teste 7 dias com garantia: link na bio
 - Legenda: lista de Natal da preguiça: 1. dormir. 2. o grupo envia. / terça, 19h, você embrulhando presente na sala. no grupo, oferta da Shopee e do Mercado Livre saindo com o seu link e o seu cupom. / 12.12 chegando e ninguém merece passar a semana gerando link na mão. / manda pra amiga que ainda posta grupo por grupo 🎁 / teste 7 dias com garantia: link na bio
 - Hashtags: #natal #1212shopee #grupodeachadinhos #blacknatalina #apreguicadescansa
 
-## 09/12 qua 12:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo
+## 09/12 qua 12:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (NÃO SAIU em 09/12 por falta de aprovação; se o Edu aprovar até 11/12 12:00 o robô ainda publica; depois disso, ganha nova data)
 - Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
 - Slide 2: Oferta escolhida a dedo. | Produto com boa avaliação e muitas vendas chama mais clique que produto aleatório.
 - Slide 3: Chamada que dá vontade. | Uma frase com o jeito do seu grupo antes do link: urgência, desejo ou humor.
@@ -144,4 +124,6 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
 
 ## Fora da lista por enquanto
+- 06/12 20:00 posts/2026-12-01-dezembro-no-celular: arquivado em 09/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12 e sem dia livre antes de 12/12. Se o Edu quiser aproveitar, a vaga é 23/12 12:00 tirando o 12.12 da capa, do slide 2 e da legenda).
+- 07/12 19:00 posts/2026-12-07-checklist-1212: arquivado em 09/12 21:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).

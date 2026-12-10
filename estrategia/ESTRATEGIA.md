@@ -108,8 +108,8 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 01/12 | ter | Carrossel 6 (19h) | Dor do tempo | natal | Não saiu (sem aprovação). Remarcado para 06/12: posts/2026-12-01-dezembro-no-celular |
 | 02/12 | qua | Carrossel 5 (12h) | Produto | natal | Não saiu (sem aprovação). Remarcado para 27/12: posts/2026-12-02-qual-nicho-vende |
 | 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | Não saiu (sem aprovação). Remarcado para 13/12: posts/2026-11-12-mito-ban |
-| 06/12 | dom | Carrossel 6 (20h) | Dor do tempo | natal | posts/2026-12-01-dezembro-no-celular: "Dezembro inteiro de compras. Você vai passar no celular?" (remarcado de 01/12 em 03/12; abre a semana do 12.12) |
-| 07/12 | seg | Carrossel 6 (19h) | Educação | natal | posts/2026-12-07-checklist-1212: "12.12 no sábado: o checklist do seu grupo." |
+| 06/12 | dom | Carrossel 6 (20h) | Dor do tempo | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-01-dezembro-no-celular, texto preso ao 12.12, sem dia livre antes de 12/12 (se aproveitar: 23/12 12h, tirando o 12.12) |
+| 07/12 | seg | Carrossel 6 (19h) | Educação | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-07-checklist-1212, post de data do 12.12 vencido |
 | 08/12 | ter | Imagem única | Humor | natal | "Lista de Natal da preguiça: 1. Dormir. 2. O grupo envia." |
 | 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (mesmo ângulo do gancho antigo "parecendo robô"; re-render natal) |
 | 10/12 | qui | Carrossel 6 (9h) | Educação | natal | EVERGREEN posts/2026-11-17-shopee-x-ml: "Shopee e Mercado Livre: o melhor das duas." (2 dias antes do 12.12; re-render natal). "Chamada da oferta: 4 estilos" vira reserva: repete o slide 2 do post de 09/12 |
