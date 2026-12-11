@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 10/12/2026 21:40 (fila de 12/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; 08/12 arquivado, vencido e preso ao 12.12; 09/12 e 10/12 não saíram por falta de aprovação; próximo é 12/12 sáb 09:00).
+Atualizado: 11/12/2026 10:50 (entrou 25/12 sex 10:00, rascunho revisado; fila de 12/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; 09/12 e 10/12 não saíram por falta de aprovação; próximo é 12/12 sáb 09:00).
 
 ## 09/12 qua 12:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (NÃO SAIU em 09/12 por falta de aprovação; se o Edu aprovar até 11/12 12:00 o robô ainda publica; depois disso, ganha nova data)
 - Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
@@ -126,6 +126,12 @@ Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12
 - Slide 1: Véspera: o grupo para às 21h. *Você também.* | Teste 7 dias com garantia: link na bio
 - Legenda: véspera de Natal e até o grupo tem hora pra sair. / na regra recomendada do Flash Grupos, o envio vai das 9h às 21h e não sai nada de madrugada. / 21h a ceia está na mesa, o grupo parou e o celular pode ir pra gaveta. / oferta mandada às 23h da véspera ninguém lê mesmo 🎄 / teste 7 dias com garantia: link na bio
 - Hashtags: #natal #achadinhosshopee #grupodeofertas #grupodeachadinhos #blacknatalina
+
+## 25/12 sex 10:00  ·  imagem  ·  posts/2026-12-25-feliz-natal-preguica
+Bastidores, sem venda (calendário). Revisão de marca aprovou em 11/12; nota do revisor: "gaveta" também aparece na legenda de 24/12, troque se quiser variar.
+- Slide 1: Feliz Natal da preguiça *e do time.* | Hoje o celular pode ficar na gaveta.
+- Legenda: feliz Natal de todo o time Flash Grupos 🎄 / dezembro foi de 12.12, Black Natalina e muita oferta montada tarde da noite por aí. / hoje a gente só deseja uma coisa: celular na gaveta e prato cheio. / obrigado por acompanhar a preguiça desde novembro. / um abraço de gorro e fone daqui da equipe.
+- Hashtags: #natal #achadinhosshopee #blacknatalina #apreguicadescansa #grupodeachadinhos
 
 ## 27/12 dom 20:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende (remarcado de 02/12)
 Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou vaga); legenda trocou "antes do 12.12 🎄" por "antes de virar o ano" e #blacknatalina por #gruposdewhatsapp; revisão de marca aprovou.

@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-25",
+  "hora": "10:00",
+  "formato": "imagem",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Bastidores, sem venda: Natal na sexta, a preguiça de gorro e o time desejam feliz Natal a quem acompanhou o perfil desde novembro. Sem CTA de venda, sem número, sem função citada. Gancho do calendário tinha 9 palavras: encurtado para 7 (Feliz Natal da preguiça e do time.). Hora 10:00: o ESTRATEGIA.md só libera sexta nas datas (25/12), sem hora definida; 10h é manhã de Natal, depois do café e antes do almoço.",
+  "legenda": "feliz Natal de todo o time Flash Grupos 🎄\n\ndezembro foi de 12.12, Black Natalina e muita oferta montada tarde da noite por aí.\n\nhoje a gente só deseja uma coisa: celular na gaveta e prato cheio.\n\nobrigado por acompanhar a preguiça desde novembro.\n\num abraço de gorro e fone daqui da equipe.",
+  "hashtags": [
+    "natal",
+    "achadinhosshopee",
+    "blacknatalina",
+    "apreguicadescansa",
+    "grupodeachadinhos"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Feliz Natal da preguiça *e do time.*",
+      "sub": "Hoje o celular pode ficar na gaveta.",
+      "mascote": true
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg"
+  ],
+  "tema_usado": "natal",
+  "revisao": "aprovado na revisão de marca 11/12 10:50 (agente separado; #flashgrupos trocada por #achadinhosshopee para ter 1 média); espera o Edu"
+}
