@@ -2,12 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 10/12/2026 10:40 (fila de 10/12 a 27/12 conferida, todos com imagens e revisão; entraram 22/12, 23/12 e 24/12; nada aprovado ainda; 08/12, 09/12 e 10/12 não saíram por falta de aprovação; próximo é 12/12 sáb 09:00).
-
-## 08/12 ter 19:00  ·  imagem  ·  posts/2026-12-08-lista-natal-preguica (NÃO SAIU em 08/12 por falta de aprovação; se o Edu aprovar até 10/12 19:00 o robô ainda publica; depois disso, ganha nova data ou é arquivado)
-- Slide 1: Lista de Natal da preguiça: 1. Dormir. 2. O grupo envia. | Teste 7 dias com garantia: link na bio
-- Legenda: lista de Natal da preguiça: 1. dormir. 2. o grupo envia. / terça, 19h, você embrulhando presente na sala. no grupo, oferta da Shopee e do Mercado Livre saindo com o seu link e o seu cupom. / 12.12 chegando e ninguém merece passar a semana gerando link na mão. / manda pra amiga que ainda posta grupo por grupo 🎁 / teste 7 dias com garantia: link na bio
-- Hashtags: #natal #1212shopee #grupodeachadinhos #blacknatalina #apreguicadescansa
+Atualizado: 10/12/2026 21:40 (fila de 12/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; 08/12 arquivado, vencido e preso ao 12.12; 09/12 e 10/12 não saíram por falta de aprovação; próximo é 12/12 sáb 09:00).
 
 ## 09/12 qua 12:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (NÃO SAIU em 09/12 por falta de aprovação; se o Edu aprovar até 11/12 12:00 o robô ainda publica; depois disso, ganha nova data)
 - Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
@@ -143,6 +138,7 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
 
 ## Fora da lista por enquanto
+- 08/12 19:00 posts/2026-12-08-lista-natal-preguica: arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).
 - 06/12 20:00 posts/2026-12-01-dezembro-no-celular: arquivado em 09/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12 e sem dia livre antes de 12/12. Se o Edu quiser aproveitar, a vaga é 23/12 12:00 tirando o 12.12 da capa, do slide 2 e da legenda).
 - 07/12 19:00 posts/2026-12-07-checklist-1212: arquivado em 09/12 21:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).
