@@ -2,19 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 11/12/2026 10:50 (entrou 25/12 sex 10:00, rascunho revisado; fila de 12/12 a 27/12 conferida, todos com imagens e revisão; nada aprovado ainda; 09/12 e 10/12 não saíram por falta de aprovação; próximo é 12/12 sáb 09:00).
-
-## 09/12 qua 12:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (NÃO SAIU em 09/12 por falta de aprovação; se o Edu aprovar até 11/12 12:00 o robô ainda publica; depois disso, ganha nova data)
-- Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
-- Slide 2: Oferta escolhida a dedo. | Produto com boa avaliação e muitas vendas chama mais clique que produto aleatório.
-- Slide 3: Chamada que dá vontade. | Uma frase com o jeito do seu grupo antes do link: urgência, desejo ou humor.
-- Slide 4: Cupom na cara. | O código logo antes do link. Menos passos entre ver a oferta e comprar.
-- Slide 5: Hora certa. | Oferta espaçada, nada de madrugada. Promoção boa chega quando a pessoa está acordada.
-- Slide 6: Você presente. | Uma enquete de vez em quando e resposta para quem pergunta. O grupo percebe.
-- Slide 7: O Flash Grupos ajuda nos quatro primeiros. | Vitrine com comissão e vendas, chamada por IA, cupom e horário certos. O quinto é com você.
-- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
-- Legenda: o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir. / os detalhes que fazem diferença: / oferta escolhida, com avaliação e vendas / uma chamada com o jeito do seu grupo / cupom pronto antes do link / horário certo / você aparecendo de vez em quando, numa enquete ou respondendo dúvida / o Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
-- Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #grupodeachadinhos #blacknatalina
+Atualizado: 11/12/2026 21:40 (grupo-de-robo, que era 09/12, remarcado para 29/12 ter 19:00, texto igual; fila de 12/12 a 29/12 conferida, todos com imagens e revisão; nada aprovado ainda; 10/12 shopee-x-ml ainda sai se aprovado até 12/12 09:00; próximo é 12/12 sáb 09:00).
 
 ## 10/12 qui 09:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml (NÃO SAIU em 10/12 às 9h por falta de aprovação; se o Edu aprovar até 12/12 09:00 o robô ainda publica; depois disso, ganha nova data)
 - Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
@@ -142,6 +130,18 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Slide 5: Em janeiro, você já sabe qual nicho puxar. | Teste 7 dias com garantia: link na bio | Link na bio
 - Legenda: grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais? / a resposta tá no próprio link de afiliado. / na Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho. / aí a venda do grupo fit aparece separada da venda do grupo de casa. / no Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho. / salva pra deixar isso pronto antes de virar o ano / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
+
+## 29/12 ter 19:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (remarcado de 09/12 em 11/12, não saiu por falta de aprovação; texto igual)
+- Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
+- Slide 2: Oferta escolhida a dedo. | Produto com boa avaliação e muitas vendas chama mais clique que produto aleatório.
+- Slide 3: Chamada que dá vontade. | Uma frase com o jeito do seu grupo antes do link: urgência, desejo ou humor.
+- Slide 4: Cupom na cara. | O código logo antes do link. Menos passos entre ver a oferta e comprar.
+- Slide 5: Hora certa. | Oferta espaçada, nada de madrugada. Promoção boa chega quando a pessoa está acordada.
+- Slide 6: Você presente. | Uma enquete de vez em quando e resposta para quem pergunta. O grupo percebe.
+- Slide 7: O Flash Grupos ajuda nos quatro primeiros. | Vitrine com comissão e vendas, chamada por IA, cupom e horário certos. O quinto é com você.
+- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
+- Legenda: o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir. / os detalhes que fazem diferença: / oferta escolhida, com avaliação e vendas / uma chamada com o jeito do seu grupo / cupom pronto antes do link / horário certo / você aparecendo de vez em quando, numa enquete ou respondendo dúvida / o Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #grupodeachadinhos #blacknatalina
 
 ## Fora da lista por enquanto
 - 08/12 19:00 posts/2026-12-08-lista-natal-preguica: arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).

@@ -111,7 +111,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 06/12 | dom | Carrossel 6 (20h) | Dor do tempo | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-01-dezembro-no-celular, texto preso ao 12.12, sem dia livre antes de 12/12 (se aproveitar: 23/12 12h, tirando o 12.12) |
 | 07/12 | seg | Carrossel 6 (19h) | Educação | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-07-checklist-1212, post de data do 12.12 vencido |
 | 08/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 10/12: posts/2026-12-08-lista-natal-preguica, texto preso ao 12.12 |
-| 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (mesmo ângulo do gancho antigo "parecendo robô"; re-render natal) |
+| 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | Não saiu (sem aprovação). Remarcado para 29/12: posts/2026-11-18-grupo-de-robo |
 | 10/12 | qui | Carrossel 6 (9h) | Educação | natal | EVERGREEN posts/2026-11-17-shopee-x-ml: "Shopee e Mercado Livre: o melhor das duas." (2 dias antes do 12.12; re-render natal). "Chamada da oferta: 4 estilos" vira reserva: repete o slide 2 do post de 09/12 |
 | 12/12 | sáb | Imagem única (9h) | Humor | natal | "Hoje é 12.12. Você no almoço, o grupo no ritmo." |
 | 13/12 | dom | Carrossel 8 (20h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (remarcado de 03/12 em 05/12; único dia livre permitido antes do 17/12; Educação, não colide com o Produto de 14/12) |
@@ -127,7 +127,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 25/12 | sex | Imagem única (10h) | Bastidores | natal | posts/2026-12-25-feliz-natal-preguica: "Feliz Natal da preguiça e do time." (sem venda; rascunho revisado em 11/12) |
 | 27/12 | dom | Carrossel 5 (20h) | Produto | natal | EVERGREEN posts/2026-12-02-qual-nicho-vende: "Fit, casa ou pet: qual grupo vende mais?" (remarcado de 02/12 em 04/12; antes do 12.12 só havia sexta 11/12; 13/12 colaria com o Produto de 14/12. Legenda: trocar "antes do 12.12" antes de aprovar) |
 | 28/12 | seg | Carrossel 6 | Bastidores | natal | "O que entrou no painel em 2026." (só funções reais) |
-| 29/12 | ter | Carrossel 5 | Educação | natal | "Planeje janeiro: nichos, grupos e horários." (tela: segmentos.jpg) |
+| 29/12 | ter | Carrossel 8 (19h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (remarcado de 09/12 em 11/12; de 12 a 27/12 não há dia livre fora de sex/sáb; 29/12 fica 2 dias depois do Produto de 27/12. "Planeje janeiro: nichos, grupos e horários." (tela: segmentos.jpg) vira reserva para dom 03/01 20h) |
 | 30/12 | qua | Imagem única (12h) | Dor do tempo | natal | "Meta de 2027: menos celular, mais vida." (era Reel; robô não publica Reel) |
 | 31/12 | qui | Imagem única | Humor | natal | "À meia-noite o grupo descansa. Ele não envia de madrugada." |
 
