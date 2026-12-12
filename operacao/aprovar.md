@@ -2,19 +2,9 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 11/12/2026 21:40 (grupo-de-robo, que era 09/12, remarcado para 29/12 ter 19:00, texto igual; fila de 12/12 a 29/12 conferida, todos com imagens e revisão; nada aprovado ainda; 10/12 shopee-x-ml ainda sai se aprovado até 12/12 09:00; próximo é 12/12 sáb 09:00).
+Atualizado: 12/12/2026 10:30 (shopee-x-ml, que era 10/12, remarcado para 05/01/2027 ter 19:00, texto igual; 12/12 1212-no-ritmo não saiu às 9h por falta de aprovação, se aprovado ainda hoje o robô publica no próximo run, senão vai para arquivado em 14/12; fila de 13/12 a 29/12 conferida, todos com imagens e revisão; nada aprovado ainda; próximo é 13/12 dom 20:00).
 
-## 10/12 qui 09:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml (NÃO SAIU em 10/12 às 9h por falta de aprovação; se o Edu aprovar até 12/12 09:00 o robô ainda publica; depois disso, ganha nova data)
-- Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
-- Slide 2: As duas estão crescendo | Shopee: 5 milhões de afiliados; Pedidos +200% (abr/26, O Povo) | Mercado Livre: Programa +342% em 2025; Até 16% por categoria (Exame)
-- Slide 3: Onde cada uma brilha | Shopee: Ticket baixo, impulso; Datas duplas: 11.11, 12.12 | Mercado Livre: Frete grátis desde R$ 19 (Exame); Entrega rápida passa confiança
-- Slide 4: Juntas, uma cobre a outra. | Comissão mudou numa? A outra segura. Faltou oferta boa de um lado, sobra do outro.
-- Slide 5: As duas lojas num lugar só. | O Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher.
-- Slide 6: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
-- Legenda: Shopee ou Mercado Livre no grupo de achadinhos? coloquei lado a lado e a minha resposta é: as duas. / Shopee: mais de 5 milhões de afiliados e pedidos via afiliados mais de 200% maiores em abril/2026 contra abril/2025 (dados da empresa, no O Povo). ticket baixo e datas duplas todo mês. / Mercado Livre: programa de afiliados cresceu 342% em 2025, comissão de até 16% conforme a categoria e frete grátis a partir de R$ 19 (Exame). / juntas, uma cobre a outra. o Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher. / qual vende mais no seu? comenta Shopee ou ML. e se quiser as duas no automático, testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
-- Hashtags: #achadinhosshopee #afiliadomercadolivre #mercadolivre #grupodeachadinhos #flashgrupos
-
-## 12/12 sáb 09:00  ·  imagem  ·  posts/2026-12-12-1212-no-ritmo
+## 12/12 sáb 09:00  ·  imagem  ·  posts/2026-12-12-1212-no-ritmo (NÃO SAIU em 12/12 às 9h por falta de aprovação; post de data do 12.12: se o Edu aprovar ainda hoje o robô publica no próximo run; depois vai para arquivado em 14/12)
 - Slide 1: 12.12: você no almoço, o grupo no ritmo. | Teste 7 dias com garantia: link na bio
 - Legenda: hoje é 12.12 e o almoço de família não espera ninguém. / 12h30, prato na mão, tia perguntando se você ainda vende aquelas coisas no grupo. o celular fica na bolsa. / enquanto isso, uma oferta a cada 7 a 10 minutos, sem repetir produto, das 9h às 21h. cada uma com o seu link de afiliado. / você repete a farofa, o grupo não repete produto 🎄 / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #1212shopee #grupodeachadinhos #blacknatalina #achadinhosshopee
@@ -142,6 +132,16 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
 - Legenda: o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir. / os detalhes que fazem diferença: / oferta escolhida, com avaliação e vendas / uma chamada com o jeito do seu grupo / cupom pronto antes do link / horário certo / você aparecendo de vez em quando, numa enquete ou respondendo dúvida / o Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #grupodeachadinhos #blacknatalina
+
+## 05/01 ter 19:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml (remarcado de 10/12 em 12/12, não saiu por falta de aprovação; texto igual)
+- Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
+- Slide 2: As duas estão crescendo | Shopee: 5 milhões de afiliados; Pedidos +200% (abr/26, O Povo) | Mercado Livre: Programa +342% em 2025; Até 16% por categoria (Exame)
+- Slide 3: Onde cada uma brilha | Shopee: Ticket baixo, impulso; Datas duplas: 11.11, 12.12 | Mercado Livre: Frete grátis desde R$ 19 (Exame); Entrega rápida passa confiança
+- Slide 4: Juntas, uma cobre a outra. | Comissão mudou numa? A outra segura. Faltou oferta boa de um lado, sobra do outro.
+- Slide 5: As duas lojas num lugar só. | O Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher.
+- Slide 6: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
+- Legenda: Shopee ou Mercado Livre no grupo de achadinhos? coloquei lado a lado e a minha resposta é: as duas. / Shopee: mais de 5 milhões de afiliados e pedidos via afiliados mais de 200% maiores em abril/2026 contra abril/2025 (dados da empresa, no O Povo). ticket baixo e datas duplas todo mês. / Mercado Livre: programa de afiliados cresceu 342% em 2025, comissão de até 16% conforme a categoria e frete grátis a partir de R$ 19 (Exame). / juntas, uma cobre a outra. o Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher. / qual vende mais no seu? comenta Shopee ou ML. e se quiser as duas no automático, testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #achadinhosshopee #afiliadomercadolivre #mercadolivre #grupodeachadinhos #flashgrupos
 
 ## Fora da lista por enquanto
 - 08/12 19:00 posts/2026-12-08-lista-natal-preguica: arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).

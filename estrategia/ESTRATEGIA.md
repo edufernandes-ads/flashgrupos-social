@@ -112,7 +112,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 07/12 | seg | Carrossel 6 (19h) | Educação | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-07-checklist-1212, post de data do 12.12 vencido |
 | 08/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 10/12: posts/2026-12-08-lista-natal-preguica, texto preso ao 12.12 |
 | 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | Não saiu (sem aprovação). Remarcado para 29/12: posts/2026-11-18-grupo-de-robo |
-| 10/12 | qui | Carrossel 6 (9h) | Educação | natal | EVERGREEN posts/2026-11-17-shopee-x-ml: "Shopee e Mercado Livre: o melhor das duas." (2 dias antes do 12.12; re-render natal). "Chamada da oferta: 4 estilos" vira reserva: repete o slide 2 do post de 09/12 |
+| 10/12 | qui | Carrossel 6 (9h) | Educação | natal | Não saiu (sem aprovação). Remarcado para 05/01: posts/2026-11-17-shopee-x-ml |
 | 12/12 | sáb | Imagem única (9h) | Humor | natal | "Hoje é 12.12. Você no almoço, o grupo no ritmo." |
 | 13/12 | dom | Carrossel 8 (20h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (remarcado de 03/12 em 05/12; único dia livre permitido antes do 17/12; Educação, não colide com o Produto de 14/12) |
 | 14/12 | seg | Carrossel 5 | Produto | natal | "Grupo lotou na promoção? O link troca de grupo sozinho." (tela: redirecionadores.jpg) |
@@ -130,6 +130,12 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 29/12 | ter | Carrossel 8 (19h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (remarcado de 09/12 em 11/12; de 12 a 27/12 não há dia livre fora de sex/sáb; 29/12 fica 2 dias depois do Produto de 27/12. "Planeje janeiro: nichos, grupos e horários." (tela: segmentos.jpg) vira reserva para dom 03/01 20h) |
 | 30/12 | qua | Imagem única (12h) | Dor do tempo | natal | "Meta de 2027: menos celular, mais vida." (era Reel; robô não publica Reel) |
 | 31/12 | qui | Imagem única | Humor | natal | "À meia-noite o grupo descansa. Ele não envia de madrugada." |
+
+Janeiro 2027 (remarcações):
+
+| Data | Dia | Formato | Pilar | Tema | Gancho |
+|---|---|---|---|---|---|
+| 05/01 | ter | Carrossel 6 (19h) | Educação | auto | EVERGREEN posts/2026-11-17-shopee-x-ml: "Shopee e Mercado Livre: o melhor das duas." (remarcado de 10/12 em 12/12; até 31/12 não há dia livre fora de sex/sáb, e 28, 30 e 31/12 colariam a oferta do slide 6 com o Produto de 27/12 e o Educação + produto de 29/12; 05/01 fica longe do 20/12 comissao-caiu e deixa dom 03/01 para a reserva "Planeje janeiro") |
 
 Atualizado em 26/11/2026 (estrategia-calendario): o robô (scripts/publish.py) só publica imagem única, carrossel e story. Todo Reel do calendário virou carrossel ou imagem. De 23/11 a 26/11 nada saiu (sem pasta, posts de data da Black, não voltam). Os 5 evergreen de novembro foram remarcados (30/11, 03/12, 09/12, 10/12, 16/12); os de dezembro precisam de re-render no tema natal antes da aprovação.
 
