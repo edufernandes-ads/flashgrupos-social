@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 12/12/2026 21:30 (12/12 1212-no-ritmo não saiu: o dia 12.12 acabou sem aprovação e sem run no horário, saiu da lista para não ir ao ar atrasado com "hoje é 12.12"; vai para arquivado em 14/12; fila de 13/12 a 29/12 e 05/01 conferida, todos com imagens e revisão; nada aprovado ainda; próximo é 13/12 dom 20:00).
+Atualizado: 13/12/2026 10:30 (fila de 13/12 a 29/12 e 05/01 conferida, todos com imagens e revisão; nada aprovado ainda; próximo é hoje, 13/12 dom 20:00, mito-ban; o 1212-no-ritmo segue fora da lista e vai para arquivado em 14/12).
 
 ## 13/12 dom 20:00  ·  carrossel  ·  posts/2026-11-12-mito-ban (remarcado de 03/12)
 - Slide 1: Número mais protegido e grupo vendendo todo dia. | 5 hábitos de quem vive de grupo de ofertas.
