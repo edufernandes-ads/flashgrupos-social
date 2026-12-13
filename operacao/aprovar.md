@@ -2,12 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 12/12/2026 10:30 (shopee-x-ml, que era 10/12, remarcado para 05/01/2027 ter 19:00, texto igual; 12/12 1212-no-ritmo não saiu às 9h por falta de aprovação, se aprovado ainda hoje o robô publica no próximo run, senão vai para arquivado em 14/12; fila de 13/12 a 29/12 conferida, todos com imagens e revisão; nada aprovado ainda; próximo é 13/12 dom 20:00).
-
-## 12/12 sáb 09:00  ·  imagem  ·  posts/2026-12-12-1212-no-ritmo (NÃO SAIU em 12/12 às 9h por falta de aprovação; post de data do 12.12: se o Edu aprovar ainda hoje o robô publica no próximo run; depois vai para arquivado em 14/12)
-- Slide 1: 12.12: você no almoço, o grupo no ritmo. | Teste 7 dias com garantia: link na bio
-- Legenda: hoje é 12.12 e o almoço de família não espera ninguém. / 12h30, prato na mão, tia perguntando se você ainda vende aquelas coisas no grupo. o celular fica na bolsa. / enquanto isso, uma oferta a cada 7 a 10 minutos, sem repetir produto, das 9h às 21h. cada uma com o seu link de afiliado. / você repete a farofa, o grupo não repete produto 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #1212shopee #grupodeachadinhos #blacknatalina #achadinhosshopee
+Atualizado: 12/12/2026 21:30 (12/12 1212-no-ritmo não saiu: o dia 12.12 acabou sem aprovação e sem run no horário, saiu da lista para não ir ao ar atrasado com "hoje é 12.12"; vai para arquivado em 14/12; fila de 13/12 a 29/12 e 05/01 conferida, todos com imagens e revisão; nada aprovado ainda; próximo é 13/12 dom 20:00).
 
 ## 13/12 dom 20:00  ·  carrossel  ·  posts/2026-11-12-mito-ban (remarcado de 03/12)
 - Slide 1: Número mais protegido e grupo vendendo todo dia. | 5 hábitos de quem vive de grupo de ofertas.
@@ -144,6 +139,7 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Hashtags: #achadinhosshopee #afiliadomercadolivre #mercadolivre #grupodeachadinhos #flashgrupos
 
 ## Fora da lista por enquanto
+- 12/12 09:00 posts/2026-12-12-1212-no-ritmo: NÃO APROVAR. Saiu da lista em 12/12 21:30: o dia 12.12 passou sem aprovação; o robô ainda publicaria até 14/12 09:00 se aprovado, com texto "hoje é 12.12". Vai para arquivado em 14/12.
 - 08/12 19:00 posts/2026-12-08-lista-natal-preguica: arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).
 - 06/12 20:00 posts/2026-12-01-dezembro-no-celular: arquivado em 09/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12 e sem dia livre antes de 12/12. Se o Edu quiser aproveitar, a vaga é 23/12 12:00 tirando o 12.12 da capa, do slide 2 e da legenda).
 - 07/12 19:00 posts/2026-12-07-checklist-1212: arquivado em 09/12 21:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).

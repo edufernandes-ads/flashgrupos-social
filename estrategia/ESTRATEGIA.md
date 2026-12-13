@@ -113,7 +113,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 08/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 10/12: posts/2026-12-08-lista-natal-preguica, texto preso ao 12.12 |
 | 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | Não saiu (sem aprovação). Remarcado para 29/12: posts/2026-11-18-grupo-de-robo |
 | 10/12 | qui | Carrossel 6 (9h) | Educação | natal | Não saiu (sem aprovação). Remarcado para 05/01: posts/2026-11-17-shopee-x-ml |
-| 12/12 | sáb | Imagem única (9h) | Humor | natal | "Hoje é 12.12. Você no almoço, o grupo no ritmo." |
+| 12/12 | sáb | Imagem única (9h) | Humor | natal | Não saiu (sem aprovação). posts/2026-12-12-1212-no-ritmo: "Hoje é 12.12. Você no almoço, o grupo no ritmo." Fora da fila do Edu desde 12/12 21:30; arquivar em 14/12 (post de data) |
 | 13/12 | dom | Carrossel 8 (20h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (remarcado de 03/12 em 05/12; único dia livre permitido antes do 17/12; Educação, não colide com o Produto de 14/12) |
 | 14/12 | seg | Carrossel 5 | Produto | natal | "Grupo lotou na promoção? O link troca de grupo sozinho." (tela: redirecionadores.jpg) |
 | 15/12 | ter | Carrossel 6 | Educação | natal | "Gestor de tráfego: custo por membro ou custo por quem ficou?" (tela: membros.jpg) |
