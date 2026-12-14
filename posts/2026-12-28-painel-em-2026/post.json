@@ -1,0 +1,64 @@
+{
+  "data": "2026-12-28",
+  "hora": "19:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Bastidores (calendário 28/12, segunda 19h), objetivo confiança: retrospectiva do ano, o que o painel faz hoje. Não há registro no repositório de quando cada função chegou, então o post não afirma datas de lançamento nem diz que algo 'entrou em 2026'. Só funções de 'O que faz' do BRAND.md, conferidas em brand/site-copy.txt: agendar oferta pelo grupo só seu (site-copy: 'Agende, salve na fila ou peça uma prévia', exemplo 'agendar 20:00'), Time de WhatsApp com envio dividido pelo número que enviou menos (site-copy), avisos quando algo para, cupons do dia e página pública de cupons. Por ser bastidor do painel, o produto aparece nos slides 2 a 5 (exceção à regra de 1 slide, como no post de dúvidas de 17/12). Fica de fora o que já está em 27/12 (segmentos e etiqueta por nicho) e 29/12 (vitrine, chamada por IA, cupom antes do link, horário), e as telas de 14/12 (redirecionadores) e 15/12 (membros). Sem print: a revisão de marca de 14/12 achou dashboard.jpg ilegível no celular. Slide 2 trocado para não repetir o fixado 2 (mandar pelo celular) e slide 3 reescrito para não repetir o mito-ban. Sem número, depoimento ou desconto.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "2026 no painel: *o que ele faz hoje*.",
+      "sub": "Bastidor de fim de ano. Só o que já está funcionando.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "numero": "1",
+      "titulo": "Link com *hora marcada*.",
+      "corpo": "Achou a oferta às 13h, o grupo compra à noite? Mande \"agendar 20:00\" com o link num grupo só seu."
+    },
+    {
+      "tipo": "texto",
+      "numero": "2",
+      "titulo": "Três números, *envio dividido*.",
+      "corpo": "Cada oferta sai pelo número que mandou menos no dia. Um saiu do ar no sábado? Seguem os outros."
+    },
+    {
+      "tipo": "texto",
+      "numero": "3",
+      "titulo": "Algo parou? *Chega no seu WhatsApp.*",
+      "corpo": "Número caiu, grupo cheio, fila parada. Você fica sabendo sem precisar abrir o painel."
+    },
+    {
+      "tipo": "texto",
+      "numero": "4",
+      "titulo": "\"Tem cupom?\" *Tem página.*",
+      "corpo": "Biblioteca de cupons, cupons do dia e uma página pública de cupons pra mandar no grupo."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Começa 2027 com o grupo *no automático*.",
+      "sub": "Teste 7 dias com garantia: link na bio.",
+      "botao": "Link na bio"
+    }
+  ],
+  "legenda": "fechando 2026 com um bastidor: o que o painel faz hoje, além de achar a oferta e postar.\n\nviu a oferta no almoço e quer que saia às 20h? manda \"agendar 20:00\" e o link num grupo só seu.\ncom 2 ou 3 números, cada oferta sai pelo que mandou menos no dia.\nnúmero caiu, grupo cheio ou fila parada: chega aviso no seu WhatsApp.\ncupons do dia e uma página pública de cupons pra quando perguntam \"tem cupom?\".\n\nqual desses você ainda não usa? conta aqui 🎄\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "grupodeachadinhos",
+    "automacaowhatsapp",
+    "flashgrupos",
+    "blacknatalina"
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "tema_usado": "natal",
+  "revisao": "REPROVADO pelo revisao-marca em 14/12/2026 (v2): slide 2 (agendar pelo celular) repete o fixado 2 no ar e o comando \"agendar 20:00\" só aparece numa tela de demonstração do site-copy; slide 3 e 4 refazem o fechamento do mito-ban (números revezando + aviso); produto nos slides 2 a 5 (regra: no máximo 1), e 27, 28 e 29/12 seriam 3 dias seguidos de produto. NÃO está na fila do Edu."
+}

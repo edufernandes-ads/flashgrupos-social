@@ -2,6 +2,11 @@
 
 O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e não conseguiu corrigir sozinho, no formato `## AAAA-MM-DD HH:MM título curto` com a prova, o que tentou e a suspeita. O Claude lê este arquivo no começo de toda sessão do repositório flashgrupos-social, corrige e troca o título para começar com RESOLVIDO e o commit.
 
+## 2026-12-14 10:40 Pauta de 28/12 ("O que entrou no painel em 2026") não passa na revisão
+- Prova: rascunho posts/2026-12-28-painel-em-2026 (copy + render ok) reprovado 2 vezes pelo revisao-marca nesta rodada. v1: slide "mandar pelo celular" repete o fixado 2 no ar; "outro número assume" repete o mito-ban (13/12); print da dashboard.jpg ilegível. v2: agendamento ("agendar 20:00") também está no slide 7 do fixado 2 e a sintaxe só aparece numa tela de demonstração do site-copy; números revezando + aviso refazem o fechamento do mito-ban; produto nos slides 2 a 5 (BRAND: no máximo 1); 27/12 Produto, 28/12 e 29/12 Educação + produto dariam 3 dias seguidos de produto.
+- O que tentei: 2 versões do copy com as correções do revisor. Parei para não forçar volume sem qualidade (REVISAO-HORA.md item C). Rascunho ficou no repositório com `aprovado: false` e campo "revisao", fora do operacao/aprovar.md.
+- Suspeita/sugestão: a pauta é toda produto e quase tudo do painel já está nos fixados ou em posts de dezembro. Trocar 28/12 por um bastidor sem produto (ex.: o que o time aprendeu com as perguntas do direct em 2026, sem números inventados) ou deixar 28/12 vazio (29/12 já tem post). Decisão do estrategia-calendario/Claude; o dia é o 14º da janela, não é urgente.
+
 ## 2026-11-27 10:45 Render na rotina: python3 da nuvem sem Pillow que funcione
 - Prova: na rodada de 27/11 10:30, `python3 scripts/render.py` (python 3.11 em /usr/local/bin) falhou com `ImportError: cannot import name '_imaging'` do Pillow do sistema, e o `pip install playwright` do REVISAO-HORA.md (item E) instala playwright 1.65, que não acha o Chromium pré-instalado (/opt/pw-browsers é da versão 1.63).
 - O que funcionou: `python3 -m pip install "playwright==1.63.0"` e Pillow 13 instalado à parte via PYTHONPATH. Os posts saíram certos.
