@@ -107,14 +107,14 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 30/11 | seg | Carrossel 7 (19h) | Educação | black | Não saiu (sem aprovação). Remarcado para 20/12: posts/2026-11-09-comissao-caiu |
 | 01/12 | ter | Carrossel 6 (19h) | Dor do tempo | natal | Não saiu (sem aprovação). Remarcado para 06/12: posts/2026-12-01-dezembro-no-celular |
 | 02/12 | qua | Carrossel 5 (12h) | Produto | natal | Não saiu (sem aprovação). Remarcado para 27/12: posts/2026-12-02-qual-nicho-vende |
-| 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | Não saiu (sem aprovação). Remarcado para 13/12: posts/2026-11-12-mito-ban |
+| 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | Não saiu (sem aprovação). Remarcado para 13/12 e depois para 07/01: posts/2026-11-12-mito-ban |
 | 06/12 | dom | Carrossel 6 (20h) | Dor do tempo | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-01-dezembro-no-celular, texto preso ao 12.12, sem dia livre antes de 12/12 (se aproveitar: 23/12 12h, tirando o 12.12) |
 | 07/12 | seg | Carrossel 6 (19h) | Educação | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-07-checklist-1212, post de data do 12.12 vencido |
 | 08/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 10/12: posts/2026-12-08-lista-natal-preguica, texto preso ao 12.12 |
 | 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | Não saiu (sem aprovação). Remarcado para 29/12: posts/2026-11-18-grupo-de-robo |
 | 10/12 | qui | Carrossel 6 (9h) | Educação | natal | Não saiu (sem aprovação). Remarcado para 05/01: posts/2026-11-17-shopee-x-ml |
 | 12/12 | sáb | Imagem única (9h) | Humor | natal | Não saiu (sem aprovação). posts/2026-12-12-1212-no-ritmo: "Hoje é 12.12. Você no almoço, o grupo no ritmo." Arquivado em 14/12 pelo vigia (post de data vencido) |
-| 13/12 | dom | Carrossel 8 (20h) | Educação (dúvida) | natal | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (remarcado de 03/12 em 05/12; único dia livre permitido antes do 17/12; Educação, não colide com o Produto de 14/12) |
+| 13/12 | dom | Carrossel 8 (20h) | Educação (dúvida) | natal | Não saiu (sem aprovação). Remarcado em 15/12 para 07/01 9h: posts/2026-11-12-mito-ban |
 | 14/12 | seg | Carrossel 5 | Produto | natal | "Grupo lotou na promoção? O link troca de grupo sozinho." (tela: redirecionadores.jpg) |
 | 15/12 | ter | Carrossel 6 | Educação | natal | "Gestor de tráfego: custo por membro ou custo por quem ficou?" (tela: membros.jpg) |
 | 16/12 | qua | Carrossel 7 (12h) | Educação | natal | EVERGREEN posts/2026-11-16-nota-por-marca: "Comissão extra de marca: receba certinho." (era Reel com controle.jpg, que repete o fixado 2; trocar "Antes de dezembro" por "Antes de fechar o ano"; re-render natal) |
@@ -136,6 +136,7 @@ Janeiro 2027 (remarcações):
 | Data | Dia | Formato | Pilar | Tema | Gancho |
 |---|---|---|---|---|---|
 | 05/01 | ter | Carrossel 6 (19h) | Educação | auto | EVERGREEN posts/2026-11-17-shopee-x-ml: "Shopee e Mercado Livre: o melhor das duas." (remarcado de 10/12 em 12/12; até 31/12 não há dia livre fora de sex/sáb, e 28, 30 e 31/12 colariam a oferta do slide 6 com o Produto de 27/12 e o Educação + produto de 29/12; 05/01 fica longe do 20/12 comissao-caiu e deixa dom 03/01 para a reserva "Planeje janeiro") |
+| 07/01 | qui | Carrossel 8 (9h) | Educação (dúvida) | auto | EVERGREEN posts/2026-11-12-mito-ban: "Número seguro e grupo vendendo todo dia." (remarcado de 03/12 e de 13/12, em 15/12; de 16 a 27/12 não há dia livre fora de sex/sáb; 28, 30 e 31/12 colariam com o grupo-de-robo de 29/12, que tem a mesma estrutura de 5 itens, o mesmo "envio espaçado, de dia" e o mesmo CTA de teste, e 28/12 daria 3 dias seguidos de venda com o Produto de 27/12; 04 e 06/01 colariam com o shopee-x-ml de 05/01; 07/01 quinta 9h fica 2 dias depois dele, com assunto diferente. 28/12 segue PENDENTE de nova pauta, sem produto) |
 
 Atualizado em 26/11/2026 (estrategia-calendario): o robô (scripts/publish.py) só publica imagem única, carrossel e story. Todo Reel do calendário virou carrossel ou imagem. De 23/11 a 26/11 nada saiu (sem pasta, posts de data da Black, não voltam). Os 5 evergreen de novembro foram remarcados (30/11, 03/12, 09/12, 10/12, 16/12); os de dezembro precisam de re-render no tema natal antes da aprovação.
 

@@ -2,20 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 14/12/2026 21:40 (fila de 15/12 a 21/12 conferida, todos com imagens e revisão; nada aprovado ainda; o link-espalhado de 14/12 19:00 não saiu e ganha nova data ou ajuste de texto se passar de 16/12 sem aprovação; o mito-ban de 13/12 ganha nova data se passar de 15/12 sem aprovação; próximo é amanhã, 15/12 ter 19:00, custo-por-quem-ficou; 28/12 segue sem post revisado).
-
-## 13/12 dom 20:00  ·  carrossel  ·  posts/2026-11-12-mito-ban (remarcado de 03/12)
-- Slide 1: Número mais protegido e grupo vendendo todo dia. | 5 hábitos de quem vive de grupo de ofertas.
-- Slide 2: Um chip só para os grupos. | Seus contatos e conversas pessoais ficam no outro número. O grupo ganha casa própria.
-- Slide 3: App original do WhatsApp. | Versão modificada (GB, Plus, Aero) está entre as causas de bloqueio mais citadas (Estado de Minas).
-- Slide 4: Gente que quis entrar. | Cresça por link de convite e anúncio. O WhatsApp mostra quem adicionou, e adicionar sem pedir queima seu nome.
-- Slide 5: Envio espaçado, de dia. | Uma oferta a cada alguns minutos, das 9h às 21h. Nada de rajada nem madrugada.
-- Slide 6: Um número de reserva. | Se um número cair, outro assume e o grupo continua recebendo oferta.
-- Slide 7: No Flash Grupos, o envio já sai espaçado. | Até 3 números revezando, aviso se algo parar. Chip, app e convite seguem por sua conta.
-- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade.
-- Legenda: 5 hábitos de quem vive de grupo de ofertas e quer cuidar do número pra ele durar. / o que mais derruba conta de WhatsApp, segundo matéria do Estado de Minas (fev/2026): versão modificada do app (GB, Plus, Aero), disparo em massa por ferramenta não oficial e mensagem para lista comprada. ter grupo de oferta, por si só, não está nessa lista. / e desde 2024 quem é adicionado num grupo vê quem adicionou e há quanto tempo o grupo existe (TNH1). por isso grupo bom cresce com convite, não adicionando gente. / no Flash Grupos o envio já vem espaçado, só de dia, com até 3 números revezando e aviso no seu WhatsApp se algo parar. ele conecta como o WhatsApp Web, sem API oficial, e nenhuma ferramenta garante que o número nunca caia: os hábitos 1 a 3 continuam com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
-- Hashtags: #whatsapp #gruposdewhatsapp #grupodeachadinhos #grupodeofertas #flashgrupos
-- Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
+Atualizado: 15/12/2026 21:40 (fila de 16/12 a 22/12 conferida, todos com imagens e revisão; nada aprovado ainda; o mito-ban de 13/12 venceu há mais de 2 dias e foi remarcado para qui 07/01 09:00, re-renderizado no tema padrão e aprovado de novo na revisão; o custo-por-quem-ficou de 15/12 19:00 não saiu; o link-espalhado de 14/12 ganha nova data ou ajuste de texto se passar de 16/12 19:00 sem aprovação; próximo é amanhã, 16/12 qua 12:00, nota-por-marca; 28/12 segue sem post revisado).
 
 ## 14/12 seg 19:00  ·  carrossel  ·  posts/2026-12-14-link-espalhado
 Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: a tela real mostra o grupo #01 a 100% ainda como "Recebendo"; se preferir, dá para cortar a coluna de status ou trocar por um print novo.
@@ -137,6 +124,20 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Slide 6: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
 - Legenda: Shopee ou Mercado Livre no grupo de achadinhos? coloquei lado a lado e a minha resposta é: as duas. / Shopee: mais de 5 milhões de afiliados e pedidos via afiliados mais de 200% maiores em abril/2026 contra abril/2025 (dados da empresa, no O Povo). ticket baixo e datas duplas todo mês. / Mercado Livre: programa de afiliados cresceu 342% em 2025, comissão de até 16% conforme a categoria e frete grátis a partir de R$ 19 (Exame). / juntas, uma cobre a outra. o Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher. / qual vende mais no seu? comenta Shopee ou ML. e se quiser as duas no automático, testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #achadinhosshopee #afiliadomercadolivre #mercadolivre #grupodeachadinhos #flashgrupos
+
+## 07/01 qui 09:00  ·  carrossel  ·  posts/2026-11-12-mito-ban (remarcado de 03/12 e de 13/12)
+Remarcado em 15/12 21:30 pelo estrategia-calendario (venceu em 13/12 sem aprovação; texto igual). Não foi para 28/12 para não juntar 3 dias de venda (27, 28 e 29/12) nem colar com o grupo-de-robo de 29/12, de mesma estrutura.
+- Slide 1: Número mais protegido e grupo vendendo todo dia. | 5 hábitos de quem vive de grupo de ofertas.
+- Slide 2: Um chip só para os grupos. | Seus contatos e conversas pessoais ficam no outro número. O grupo ganha casa própria.
+- Slide 3: App original do WhatsApp. | Versão modificada (GB, Plus, Aero) está entre as causas de bloqueio mais citadas (Estado de Minas).
+- Slide 4: Gente que quis entrar. | Cresça por link de convite e anúncio. O WhatsApp mostra quem adicionou, e adicionar sem pedir queima seu nome.
+- Slide 5: Envio espaçado, de dia. | Uma oferta a cada alguns minutos, das 9h às 21h. Nada de rajada nem madrugada.
+- Slide 6: Um número de reserva. | Se um número cair, outro assume e o grupo continua recebendo oferta.
+- Slide 7: No Flash Grupos, o envio já sai espaçado. | Até 3 números revezando, aviso se algo parar. Chip, app e convite seguem por sua conta.
+- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade.
+- Legenda: 5 hábitos de quem vive de grupo de ofertas e quer cuidar do número pra ele durar. / o que mais derruba conta de WhatsApp, segundo matéria do Estado de Minas (fev/2026): versão modificada do app (GB, Plus, Aero), disparo em massa por ferramenta não oficial e mensagem para lista comprada. ter grupo de oferta, por si só, não está nessa lista. / e desde 2024 quem é adicionado num grupo vê quem adicionou e há quanto tempo o grupo existe (TNH1). por isso grupo bom cresce com convite, não adicionando gente. / no Flash Grupos o envio já vem espaçado, só de dia, com até 3 números revezando e aviso no seu WhatsApp se algo parar. ele conecta como o WhatsApp Web, sem API oficial, e nenhuma ferramenta garante que o número nunca caia: os hábitos 1 a 3 continuam com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #whatsapp #gruposdewhatsapp #grupodeachadinhos #grupodeofertas #flashgrupos
+- Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
 
 ## Fora da lista por enquanto
 - 12/12 09:00 posts/2026-12-12-1212-no-ritmo: arquivado em 14/12 10:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
