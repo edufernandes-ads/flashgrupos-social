@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 15/12/2026 21:40 (fila de 16/12 a 22/12 conferida, todos com imagens e revisão; nada aprovado ainda; o mito-ban de 13/12 venceu há mais de 2 dias e foi remarcado para qui 07/01 09:00, re-renderizado no tema padrão e aprovado de novo na revisão; o custo-por-quem-ficou de 15/12 19:00 não saiu; o link-espalhado de 14/12 ganha nova data ou ajuste de texto se passar de 16/12 19:00 sem aprovação; próximo é amanhã, 16/12 qua 12:00, nota-por-marca; 28/12 segue sem post revisado).
+Atualizado: 16/12/2026 10:40 (fila de 16/12 a 22/12 conferida, todos com imagens e revisão; nada aprovado ainda; 18/12 e 19/12 não têm post no calendário; o link-espalhado de 14/12 ganha nova data ou ajuste de texto se passar de hoje, 16/12 19:00, sem aprovação; o custo-por-quem-ficou de 15/12 19:00 não saiu; próximo é hoje, 16/12 qua 12:00, nota-por-marca; 28/12 segue sem post revisado).
 
 ## 14/12 seg 19:00  ·  carrossel  ·  posts/2026-12-14-link-espalhado
 Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: a tela real mostra o grupo #01 a 100% ainda como "Recebendo"; se preferir, dá para cortar a coluna de status ou trocar por um print novo.
