@@ -2,17 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 16/12/2026 10:40 (fila de 16/12 a 22/12 conferida, todos com imagens e revisão; nada aprovado ainda; 18/12 e 19/12 não têm post no calendário; o link-espalhado de 14/12 ganha nova data ou ajuste de texto se passar de hoje, 16/12 19:00, sem aprovação; o custo-por-quem-ficou de 15/12 19:00 não saiu; próximo é hoje, 16/12 qua 12:00, nota-por-marca; 28/12 segue sem post revisado).
-
-## 14/12 seg 19:00  ·  carrossel  ·  posts/2026-12-14-link-espalhado
-Post de venda (processo obrigatório: 2 conceitos, 2 copys, revisor). Nota do revisor: a tela real mostra o grupo #01 a 100% ainda como "Recebendo"; se preferir, dá para cortar a coluna de status ou trocar por um print novo.
-- Slide 1: Um link só, mesmo com o grupo 1 lotado. | O grupo 1 lotou no 12.12. E o link dele ainda está por aí.
-- Slide 2: Você abriu o grupo 2. O link do 1 ficou: | Bio do Instagram; Reel que manda pra bio; Anúncio no ar; Status que a amiga repostou
-- Slide 3: O Reel não sabe que o grupo lotou. | Vídeo antigo segue pedindo "link na bio". E a bio ainda leva pro grupo 1, cheio.
-- Slide 4: Redirecionador do Flash Grupos: um link fixo. | Põe uma vez na bio, no anúncio e no status. Grupo encheu, quem clica entra no próximo. (tela: redirecionadores.jpg, só a tabela de grupos)
-- Slide 5: Teste 7 dias com garantia: link na bio. | Monta a fila de grupos antes do Natal. Sem fidelidade. | Link na bio
-- Legenda: o grupo 1 lotou no 12.12, mas o link dele ficou espalhado por aí. / segunda à noite você já abriu o grupo 2. só que o link do 1 continua na bio, no Reel que manda pra bio, no anúncio no ar e no status que a amiga repostou. / e Reel virou rotina: desde 01/07/2026 afiliada Shopee pode marcar produto em Reels e Feed do Instagram (fonte: Mobile Time). a marcação leva pra Shopee, mas o vídeo antigo segue rodando e falando "link na bio". quem clica na bio dá de cara com grupo cheio. / no redirecionador do Flash Grupos você usa um link fixo com uma fila de grupos. põe uma vez na bio, no anúncio e no status. encheu um, quem clica entra no próximo. / monta a fila antes do Natal 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #1212shopee #grupodeachadinhos #gruposdewhatsapp #flashgrupos
+Atualizado: 16/12/2026 21:40 (fila de 17/12 a 23/12 conferida, todos com imagens e revisão; nada aprovado ainda; 18/12 e 19/12 não têm post no calendário; nota-por-marca de 16/12 12:00 e custo-por-quem-ficou de 15/12 19:00 não saíram; link-espalhado de 14/12 remarcado para 11/01 e fora da lista até ajustar o texto; novo rascunho revisado para 30/12; próximo é amanhã, 17/12 qui 09:00, duvidas-do-direct; 28/12 segue sem post revisado).
 
 ## 15/12 ter 19:00  ·  carrossel  ·  posts/2026-12-15-custo-por-quem-ficou
 Nota do revisor (opcional): o print do slide 5 mostra entradas de 11/10; é tela real e o texto não cita esses valores.
@@ -115,6 +105,12 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Legenda: o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir. / os detalhes que fazem diferença: / oferta escolhida, com avaliação e vendas / uma chamada com o jeito do seu grupo / cupom pronto antes do link / horário certo / você aparecendo de vez em quando, numa enquete ou respondendo dúvida / o Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #grupodeachadinhos #blacknatalina
 
+## 30/12 qua 12:00  ·  imagem  ·  posts/2026-12-30-meta-2027
+Rascunho novo de 16/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
+- Imagem: Meta de 2027: menos celular, mais vida. | Teste 7 dias com garantia: link na bio
+- Legenda: meta de 2027: menos celular, mais vida. / almoço de 30/12 na casa da sogra e você gerando meli.la debaixo da mesa, porque a oferta relâmpago não espera ninguém terminar a farofa. / a lista de metas já tá na porta da geladeira. "menos celular" é sempre a primeira e a que dura menos. / enquanto a farofa passa de mão em mão, o Flash Grupos manda a oferta nos seus grupos já com seu link e seu cupom. / conta aqui qual é a sua meta número 1 pra 2027 🥂 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #afiliadoshopee #achadinhosdodia #grupodeachadinhos #apreguicadescansa
+
 ## 05/01 ter 19:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml (remarcado de 10/12 em 12/12, não saiu por falta de aprovação; texto igual)
 - Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
 - Slide 2: As duas estão crescendo | Shopee: 5 milhões de afiliados; Pedidos +200% (abr/26, O Povo) | Mercado Livre: Programa +342% em 2025; Até 16% por categoria (Exame)
@@ -140,6 +136,7 @@ Remarcado em 15/12 21:30 pelo estrategia-calendario (venceu em 13/12 sem aprova�
 - Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
 
 ## Fora da lista por enquanto
+- 11/01 19:00 posts/2026-12-14-link-espalhado: remarcado de 14/12 em 16/12 21:35 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1, slide 5, legenda e #1212shopee ainda falam do 12.12 e do Natal), re-render no tema padrao e nova revisão. Post de venda: processo obrigatório do EQUIPE.md.
 - 12/12 09:00 posts/2026-12-12-1212-no-ritmo: arquivado em 14/12 10:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
 - 08/12 19:00 posts/2026-12-08-lista-natal-preguica: arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).
 - 06/12 20:00 posts/2026-12-01-dezembro-no-celular: arquivado em 09/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12 e sem dia livre antes de 12/12. Se o Edu quiser aproveitar, a vaga é 23/12 12:00 tirando o 12.12 da capa, do slide 2 e da legenda).
