@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 16/12/2026 21:40 (fila de 17/12 a 23/12 conferida, todos com imagens e revisão; nada aprovado ainda; 18/12 e 19/12 não têm post no calendário; nota-por-marca de 16/12 12:00 e custo-por-quem-ficou de 15/12 19:00 não saíram; link-espalhado de 14/12 remarcado para 11/01 e fora da lista até ajustar o texto; novo rascunho revisado para 30/12; próximo é amanhã, 17/12 qui 09:00, duvidas-do-direct; 28/12 segue sem post revisado).
+Atualizado: 17/12/2026 10:40 (fila de 17/12 a 23/12 conferida, todos com imagens e revisão; nada aprovado ainda; duvidas-do-direct de hoje 09:00 não saiu (sem aprovação), nem nota-por-marca de 16/12 e custo-por-quem-ficou de 15/12; 18/12 e 19/12 não têm post no calendário; 28/12 ganhou pauta nova sem produto, cortamos-em-2026, revisada; próximo da lista no calendário é 20/12 dom 20:00, comissao-caiu).
 
 ## 15/12 ter 19:00  ·  carrossel  ·  posts/2026-12-15-custo-por-quem-ficou
 Nota do revisor (opcional): o print do slide 5 mostra entradas de 11/10; é tela real e o texto não cita esses valores.
@@ -93,6 +93,17 @@ Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou 
 - Legenda: grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais? / a resposta tá no próprio link de afiliado. / na Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho. / aí a venda do grupo fit aparece separada da venda do grupo de casa. / no Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho. / salva pra deixar isso pronto antes de virar o ano / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
 
+## 28/12 seg 19:00  ·  carrossel  ·  posts/2026-12-28-cortamos-em-2026
+Pauta nova de 17/12 10:30 (bastidor sem produto, no lugar do painel-em-2026 reprovado 2 vezes); copy + render natal + revisão de marca separada aprovou. Atenção: o slide 1 conta que a primeira leva de posts foi reprovada em novembro (seu nome não aparece); se não quiser expor isso, diga e trocamos.
+- Slide 1: O que a gente cortou dos posts em 2026. | Bastidor de fim de ano: regras que nasceram de post reprovado.
+- Slide 2: 1. Cara de página de vendas. | Em novembro a primeira leva voltou inteira: parece página de vendas. Refizemos com as dores de quem tem grupo.
+- Slide 3: 2. Promessa de ganho. | Aqui não tem "fature 10 mil". Comissão muda com o produto e a época. Ninguém garante isso por você.
+- Slide 4: 3. Número sem fonte. | Apareceu porcentagem num post, a fonte vai junto, no slide ou na legenda. Sem fonte, o número fica de fora.
+- Slide 5: 4. Produto em todo slide. | Regra da casa: ele aparece no máximo uma vez. O resto é pra você levar pro seu grupo.
+- Slide 6: Em 2027, a mesma régua. | Conta no direct o que você quer ver aqui. Teste 7 dias com garantia: link na bio. | Link na bio
+- Legenda: bastidor de fim de ano: o que a gente cortou dos posts daqui em 2026. / em novembro a primeira leva voltou inteira com um recado: parece página de vendas. refizemos com as dores de quem tem grupo. / nada de "fature 10 mil". comissão muda com produto e época. / número só com fonte junto. / o produto aparece no máximo uma vez por post. / vale pra mensagem do seu grupo também: menos anúncio, mais conversa de quem usa. / conta no direct o que você quer ver aqui em 2027 🎄 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #grupodeofertas #grupodeachadinhos #flashgrupos #blacknatalina
+
 ## 29/12 ter 19:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (remarcado de 09/12 em 11/12, não saiu por falta de aprovação; texto igual)
 - Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
 - Slide 2: Oferta escolhida a dedo. | Produto com boa avaliação e muitas vendas chama mais clique que produto aleatório.
@@ -136,6 +147,7 @@ Remarcado em 15/12 21:30 pelo estrategia-calendario (venceu em 13/12 sem aprova�
 - Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
 
 ## Fora da lista por enquanto
+- 28/12 19:00 posts/2026-12-28-painel-em-2026: arquivado em 17/12 10:40 (reprovado 2 vezes na revisão em 14/12; substituído por posts/2026-12-28-cortamos-em-2026).
 - 11/01 19:00 posts/2026-12-14-link-espalhado: remarcado de 14/12 em 16/12 21:35 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1, slide 5, legenda e #1212shopee ainda falam do 12.12 e do Natal), re-render no tema padrao e nova revisão. Post de venda: processo obrigatório do EQUIPE.md.
 - 12/12 09:00 posts/2026-12-12-1212-no-ritmo: arquivado em 14/12 10:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
 - 08/12 19:00 posts/2026-12-08-lista-natal-preguica: arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).

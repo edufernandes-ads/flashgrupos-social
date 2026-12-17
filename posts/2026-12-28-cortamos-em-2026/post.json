@@ -1,0 +1,64 @@
+{
+  "data": "2026-12-28",
+  "hora": "19:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Bastidores (calendário 28/12, segunda 19h), objetivo confiança e salvamento. Substitui o rascunho posts/2026-12-28-painel-em-2026 (reprovado 2 vezes em 14/12). Bastidor sem produto: as regras que o perfil passou a seguir em 2026 depois de post reprovado. Só fatos do próprio repositório: em 06/11 a primeira leva foi reprovada inteira por parecer página de vendas (git log, 383caf7); BRAND.md proíbe promessa de ganho, exige fonte para número e limita o produto a 1 slide; o slide 4 não cita outro post (o de 20/12 ainda não foi aprovado). Sem função do painel, sem número, depoimento ou print. Produto só no CTA final (teste 7 dias). Não repete fixados (o que faz, como funciona, vantagens), o mito-ban, as dúvidas de 17/12, o grupo-de-robo de 29/12 nem o meta-2027 de 30/12. Cola com o Produto de 27/12 e o Educação + produto de 29/12 sem formar 3 dias de produto.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "O que a gente cortou *dos posts em 2026*.",
+      "sub": "Bastidor de fim de ano: regras que nasceram de post reprovado.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "numero": "1",
+      "titulo": "Cara de *página de vendas*.",
+      "corpo": "Em novembro a primeira leva voltou inteira: parece página de vendas. Refizemos com as dores de quem tem grupo."
+    },
+    {
+      "tipo": "texto",
+      "numero": "2",
+      "titulo": "Promessa de *ganho*.",
+      "corpo": "Aqui não tem \"fature 10 mil\". Comissão muda com o produto e a época. Ninguém garante isso por você."
+    },
+    {
+      "tipo": "texto",
+      "numero": "3",
+      "titulo": "Número *sem fonte*.",
+      "corpo": "Apareceu porcentagem num post, a fonte vai junto, no slide ou na legenda. Sem fonte, o número fica de fora."
+    },
+    {
+      "tipo": "texto",
+      "numero": "4",
+      "titulo": "Produto *em todo slide*.",
+      "corpo": "Regra da casa: ele aparece no máximo uma vez. O resto é pra você levar pro seu grupo."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Em 2027, *a mesma régua*.",
+      "sub": "Conta no direct o que você quer ver aqui. Teste 7 dias com garantia: link na bio.",
+      "botao": "Link na bio"
+    }
+  ],
+  "legenda": "bastidor de fim de ano: o que a gente cortou dos posts daqui em 2026.\n\nem novembro a primeira leva voltou inteira com um recado: parece página de vendas. refizemos com as dores de quem tem grupo.\nnada de \"fature 10 mil\". comissão muda com produto e época.\nnúmero só com fonte junto.\no produto aparece no máximo uma vez por post.\n\nvale pra mensagem do seu grupo também: menos anúncio, mais conversa de quem usa.\nconta no direct o que você quer ver aqui em 2027 🎄\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "grupodeofertas",
+    "grupodeachadinhos",
+    "flashgrupos",
+    "blacknatalina"
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "tema_usado": "natal",
+  "revisao": "aprovado na revisão de marca 17/12 10:36 (agente separado); espera o Edu"
+}
