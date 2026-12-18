@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-31",
+  "hora": "10:00",
+  "formato": "imagem",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Humor, véspera de Réveillon, imagem única. Reescrito em 17/12 após reprovação da revisão de marca (repetia a capa e a frase de madrugada do 24/12 e o agradecimento do 25/12). Novo ângulo: manhã de 1º de janeiro, casa dormindo depois da virada, e a primeira oferta do ano já saiu no grupo. Funções reais do BRAND.md 'O que faz': monta a oferta com o link de afiliado e o cupom dela e envia nos grupos sozinho; janela de envio configurável (site-copy 'Janela de envio'). Gancho do calendário (10 palavras, fala de madrugada) trocado por 'Primeira oferta de 2027: saiu enquanto você dormia.' (8 palavras); a sugestão do revisor tinha 13 palavras, acima do limite de 9 da capa. Sem 21h, sem madrugada, sem regra recomendada, sem celular na gaveta, sem metas (30/12). Sub sem 'Feliz 2027' porque o post sai em 31/12. Hora 10:00: quinta tem 9h no plano, mas 31/12 o público sai cedo e acorda tarde; longe do 12h do 30/12. Sem número, depoimento ou desconto.",
+  "legenda": "1º de janeiro, 9h e pouco. a casa inteira dormindo, taça na pia, confete no sofá.\n\nno seu grupo a primeira oferta do ano já saiu, com seu link e seu cupom, no horário que você deixou configurado.\n\nvocê acorda, passa um café e só confere o grupo.\n\nfeliz ano novo pra você e pra quem vai acordar tarde com você 🥂\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "achadinhosshopee",
+    "grupodeofertas",
+    "grupodeachadinhos",
+    "apreguicadescansa"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Primeira oferta de 2027: *saiu enquanto você dormia.*",
+      "sub": "Feliz ano novo. Teste 7 dias com garantia: link na bio",
+      "mascote": true
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg"
+  ],
+  "tema_usado": "natal",
+  "revisao": "aprovado na revisão de marca 17/12 21:37 de Brasília (agente separado; v2, resolveu a repetição do 24/12 e do 25/12 apontada na v1); espera o Edu"
+}

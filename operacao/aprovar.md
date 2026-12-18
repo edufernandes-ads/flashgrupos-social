@@ -2,18 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 17/12/2026 10:40 (fila de 17/12 a 23/12 conferida, todos com imagens e revisão; nada aprovado ainda; duvidas-do-direct de hoje 09:00 não saiu (sem aprovação), nem nota-por-marca de 16/12 e custo-por-quem-ficou de 15/12; 18/12 e 19/12 não têm post no calendário; 28/12 ganhou pauta nova sem produto, cortamos-em-2026, revisada; próximo da lista no calendário é 20/12 dom 20:00, comissao-caiu).
-
-## 15/12 ter 19:00  ·  carrossel  ·  posts/2026-12-15-custo-por-quem-ficou
-Nota do revisor (opcional): o print do slide 5 mostra entradas de 11/10; é tela real e o texto não cita esses valores.
-- Slide 1: Custo por membro ou custo por quem ficou? | O anúncio do 12.12 encheu o grupo. Agora vem a conta.
-- Slide 2: Divida a verba por quem continua no grupo. | Esse membro vê a oferta do Natal. Quem saiu na mesma noite só deixou custo.
-- Slide 3: Mesma verba, duas contas. | Por quem entrou: Inclui quem já saiu; Relatório bonito | Por quem ficou: Só quem segue no grupo; Custo de verdade
-- Slide 4: Refaça a conta uns dias depois. | Na noite do anúncio todo mundo entrou. Decida a próxima verba por quem segue lá depois.
-- Slide 5: Análise de grupos: quem ficou. | No Flash Grupos: quando entrou, se saiu e há quanto tempo está. Com Meta Ads, custo real por membro. (tela: membros.jpg, colunas Entrou, Saiu e Ficou)
-- Slide 6: Teste 7 dias com garantia: link na bio. | Mede a campanha de Natal por quem ficou. Sem fidelidade. | Link na bio
-- Legenda: gestor de tráfego, seu custo por membro conta quem já saiu? / o anúncio do 12.12 rodou, o grupo encheu no sábado e o relatório de segunda ficou lindo. só que foi verba dividida por quem entrou, inclusive quem saiu na mesma noite. / a conta que vale: verba dividida por quem continua no grupo uns dias depois. é esse membro que vê a oferta do Natal 🎄 / na análise de grupos do Flash Grupos você vê quem entrou, quem saiu e quem ficou. com Meta Ads, aparece o custo real por membro. / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #grupodeofertas #marketingdeafiliados #gestordetrafego #trafegopago
+Atualizado: 17/12/2026 21:40 (fila de 18/12 a 24/12 conferida: 18/12 e 19/12 sem post no calendário; 20/12 a 24/12 com imagens e revisão; nada aprovado ainda; custo-por-quem-ficou de 15/12 remarcado para 19/01 e fora da lista até tirar 12.12/Natal do texto; nota-por-marca de 16/12 e duvidas-do-direct de 17/12 não saíram (sem aprovação); 31/12 ganhou rascunho novo, primeira-oferta-2027, revisado; próximo da lista é 20/12 dom 20:00, comissao-caiu).
 
 ## 16/12 qua 12:00  ·  carrossel  ·  posts/2026-11-16-nota-por-marca
 - Slide 1: Comissão extra de marca: receba certinho. | O que mudou em agosto, em 1 minuto.
@@ -122,6 +111,12 @@ Rascunho novo de 16/12 21:30 (copy + render natal + revisão de marca separada, 
 - Legenda: meta de 2027: menos celular, mais vida. / almoço de 30/12 na casa da sogra e você gerando meli.la debaixo da mesa, porque a oferta relâmpago não espera ninguém terminar a farofa. / a lista de metas já tá na porta da geladeira. "menos celular" é sempre a primeira e a que dura menos. / enquanto a farofa passa de mão em mão, o Flash Grupos manda a oferta nos seus grupos já com seu link e seu cupom. / conta aqui qual é a sua meta número 1 pra 2027 🥂 / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #afiliadoshopee #achadinhosdodia #grupodeachadinhos #apreguicadescansa
 
+## 31/12 qui 10:00  ·  imagem  ·  posts/2026-12-31-primeira-oferta-2027
+Rascunho novo de 17/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
+- Imagem: Primeira oferta de 2027: saiu enquanto você dormia. | Feliz ano novo. Teste 7 dias com garantia: link na bio
+- Legenda: 1º de janeiro, 9h e pouco. a casa inteira dormindo, taça na pia, confete no sofá. / no seu grupo a primeira oferta do ano já saiu, com seu link e seu cupom, no horário que você deixou configurado. / você acorda, passa um café e só confere o grupo. / feliz ano novo pra você e pra quem vai acordar tarde com você 🥂 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #achadinhosshopee #grupodeofertas #grupodeachadinhos #apreguicadescansa
+
 ## 05/01 ter 19:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml (remarcado de 10/12 em 12/12, não saiu por falta de aprovação; texto igual)
 - Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
 - Slide 2: As duas estão crescendo | Shopee: 5 milhões de afiliados; Pedidos +200% (abr/26, O Povo) | Mercado Livre: Programa +342% em 2025; Até 16% por categoria (Exame)
@@ -147,6 +142,7 @@ Remarcado em 15/12 21:30 pelo estrategia-calendario (venceu em 13/12 sem aprova�
 - Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
 
 ## Fora da lista por enquanto
+- 19/01 19:00 posts/2026-12-15-custo-por-quem-ficou: remarcado de 15/12 em 17/12 21:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1 "anúncio do 12.12", slide 2 e slide 6 "Natal", legenda com 12.12 e Natal), re-render no tema padrao e nova revisão.
 - 28/12 19:00 posts/2026-12-28-painel-em-2026: arquivado em 17/12 10:40 (reprovado 2 vezes na revisão em 14/12; substituído por posts/2026-12-28-cortamos-em-2026).
 - 11/01 19:00 posts/2026-12-14-link-espalhado: remarcado de 14/12 em 16/12 21:35 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1, slide 5, legenda e #1212shopee ainda falam do 12.12 e do Natal), re-render no tema padrao e nova revisão. Post de venda: processo obrigatório do EQUIPE.md.
 - 12/12 09:00 posts/2026-12-12-1212-no-ritmo: arquivado em 14/12 10:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
