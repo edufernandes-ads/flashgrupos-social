@@ -2,31 +2,9 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 17/12/2026 21:40 (fila de 18/12 a 24/12 conferida: 18/12 e 19/12 sem post no calendário; 20/12 a 24/12 com imagens e revisão; nada aprovado ainda; custo-por-quem-ficou de 15/12 remarcado para 19/01 e fora da lista até tirar 12.12/Natal do texto; nota-por-marca de 16/12 e duvidas-do-direct de 17/12 não saíram (sem aprovação); 31/12 ganhou rascunho novo, primeira-oferta-2027, revisado; próximo da lista é 20/12 dom 20:00, comissao-caiu).
+Atualizado: 21/12/2026 10:45 (fila de 21/12 a 27/12 conferida: 21, 22, 23, 24, 25 e 27/12 com imagens e revisão, 26/12 sábado sem post; nada aprovado ainda; nota-por-marca (16/12) remarcada para 13/01 e duvidas-do-direct (17/12) para 21/01, os dois fora da lista até ajustar texto; comissao-caiu de 20/12 não saiu e precisa de nova data se não for aprovado até 22/12 20h; shopee-x-ml (05/01) re-renderizado no tema padrao; rascunho novo de 03/01, planeje-janeiro, revisado; próximo da lista é 21/12 seg 19:00, ultima-hora-natal).
 
-## 16/12 qua 12:00  ·  carrossel  ·  posts/2026-11-16-nota-por-marca
-- Slide 1: Comissão extra de marca: receba certinho. | O que mudou em agosto, em 1 minuto.
-- Slide 2: A Shopee continua pagando. | Ela diz que não vai reter nem atrasar pagamento por causa da mudança. O que mudou foi a nota.
-- Slide 3: O que mudou em 1º de agosto. | A comissão extra paga por marcas ganhou modelo fiscal próprio. PJ emite uma NFS-e por marca.
-- Slide 4: Pessoa física ou PJ? | Pessoa física: RPA e IR com cada marca | Empresa (PJ): Uma NFS-e por marca; MEI não serve, dizem contadores
-- Slide 5: Antes de fechar o ano | Liste as marcas que pagaram extra; Leve a lista ao seu contador; Pergunte se vale sair do MEI
-- Slide 6: Menos hora postando, mais hora para organizar. | O Flash Grupos manda as ofertas com o seu link e cupom. Sobra tempo para a empresa.
-- Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sobre a nota, confirme com o seu contador. | Começar pelo link na bio
-- Legenda: a comissão extra de marca na Shopee continua caindo na conta. o que mudou foi a nota. / desde 01/08/2026 essa comissão extra tem um modelo fiscal próprio: quem é PJ emite uma NFS-e para cada marca que pagou extra, e quem é pessoa física resolve RPA e imposto de renda com cada marca. segundo os contadores, MEI não serve para essa atividade. a Shopee diz que não vai reter nem atrasar pagamento por causa disso. / fontes: DRE Contábil e Actana. / não sou contador: leva isso pro seu antes de decidir. e se o tempo anda curto, o Flash Grupos posta as ofertas por você e sobra hora para organizar a parte de empresa. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
-- Hashtags: #afiliadoshopee #marketingdeafiliados #afiliadainiciante #shopee #flashgrupos
-
-## 17/12 qui 09:00  ·  carrossel  ·  posts/2026-12-17-duvidas-do-direct
-Post de dúvidas (o produto aparece nas respostas, exceção aceita pelo revisor). Escrito, renderizado e aprovado na revisão em 03/12 10:40.
-- Slide 1: 4 dúvidas antes de ligar o automático. | Configurar, lojas, link e aprovação. Respondi aqui.
-- Slide 2: Preciso configurar tudo? | Não. Conecta o WhatsApp, marca os grupos e cola seus dados de afiliado. Horário e intervalo já vêm no recomendado.
-- Slide 3: 2. Quais lojas entram? | Amazon e Magalu: Pelos grupos que você acompanha; Ou link que você manda | Shopee e Mercado Livre: Montadas e enviadas sozinhas
-- Slide 4: Sai com o meu link? | Sai. Todo link é trocado pelo seu. Se não converter, a oferta fica bloqueada e não vai pro grupo.
-- Slide 5: Tenho que aprovar cada oferta? | Você escolhe. Na fila, ela espera seu toque. No automático, sai sozinha. Dá pra escolher por grupo de origem.
-- Slide 6: Teste 7 dias com garantia: link na bio. | Sem fidelidade. Ficou outra dúvida? Manda no direct. | Link na bio
-- Legenda: 4 dúvidas antes de ligar o automático no seu grupo de achadinhos: preciso configurar? quais lojas entram? / configurar: você conecta o WhatsApp, marca os grupos e cola seus dados de afiliado. horário, intervalo e modelo da mensagem já vêm no recomendado. / lojas: Shopee e Mercado Livre saem no automático. Amazon e Magalu entram pelos grupos que você acompanha ou pelo link que você manda no seu grupo de disparo. / aprovar: você escolhe. deixa na fila e aprova com um toque, ou no automático, por grupo de origem. / e todo link sai trocado pelo seu. se não converter, a oferta fica bloqueada e não vai pro grupo. / ficou outra dúvida? manda no direct 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #automacaowhatsapp #blacknatalina
-
-## 20/12 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu
+## 20/12 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu (VENCIDO: não saiu em 20/12; se aprovado agora, o robô publica na próxima rodada; sem aprovação até 22/12 ganha nova data)
 Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12 21:40, revisão de marca aprovou.
 - Slide 1: Os mesmos 3% de comissão. R$ 0,90 ou R$ 9. | A diferença está no produto que você escolhe.
 - Slide 2: R$ 9 | é 3% de um produto de R$ 300. | Num de R$ 30, dão R$ 0,90. O ticket pesa mais que a porcentagem.
@@ -117,7 +95,19 @@ Rascunho novo de 17/12 21:30 (copy + render natal + revisão de marca separada, 
 - Legenda: 1º de janeiro, 9h e pouco. a casa inteira dormindo, taça na pia, confete no sofá. / no seu grupo a primeira oferta do ano já saiu, com seu link e seu cupom, no horário que você deixou configurado. / você acorda, passa um café e só confere o grupo. / feliz ano novo pra você e pra quem vai acordar tarde com você 🥂 / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #achadinhosshopee #grupodeofertas #grupodeachadinhos #apreguicadescansa
 
+## 03/01 dom 20:00  ·  carrossel  ·  posts/2027-01-03-planeje-janeiro
+Rascunho novo de 21/12 10:30 (pauta do estrategia-calendario, copy, render no tema padrao, revisão de marca separada: aprovado na 2ª revisão, a 1ª reprovou a legenda). Observação do revisor: o slide 5 usa a mesma tela de Segmentos do qual-nicho-vende de 27/12, com ângulo diferente.
+- Slide 1: Seu grupo ainda está no modo Natal? | Planeje janeiro hoje: nichos, grupos e horários.
+- Slide 2: Nicho: o que sai em janeiro. | Panetone e pisca-pisca saem. Entram calor, férias das crianças e material escolar. Separe as ofertas assim.
+- Slide 3: Grupo: tira a cara de dezembro. | Descrição, foto e fixada ainda falam de Natal? Troca hoje. Quem entrou no 12.12 quer saber o que vem.
+- Slide 4: Horário: férias mudam a rotina. | Criança em casa, gente viajando. Teste a melhor oferta num horário diferente por 2 semanas e compare os cliques.
+- Slide 5: Nicho novo em janeiro? Vira um segmento. | Cada segmento tem seus grupos, suas regras e seus dados de afiliado. Na tela, o Fitness.
+- Slide 6: Salva e faz hoje à noite. | Teste 7 dias com garantia: link na bio. | Link na bio
+- Legenda: domingo, 3 de janeiro. a descrição do grupo ainda diz "ofertas de Natal" e amanhã a rotina volta. / 3 ajustes pra fazer hoje à noite: / nicho: sai panetone, entra ventilador, férias e material escolar / grupo: descrição, foto e fixada com cara de janeiro / horário: a melhor oferta num horário novo por 2 semanas, e compara os cliques / até o Dia do Consumidor, em março, dá tempo de chegar com o grupo arrumado. / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #grupodeofertas #grupodeachadinhos #afiliadashopee #flashgrupos
+
 ## 05/01 ter 19:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml (remarcado de 10/12 em 12/12, não saiu por falta de aprovação; texto igual)
+Imagens re-renderizadas no tema padrao em 21/12 10:40 (estavam com a arte de Natal); revisão de marca conferiu o render. Nota do revisor: slide 3 cita "Datas duplas: 11.11, 12.12", já passadas em janeiro (não reprova).
 - Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
 - Slide 2: As duas estão crescendo | Shopee: 5 milhões de afiliados; Pedidos +200% (abr/26, O Povo) | Mercado Livre: Programa +342% em 2025; Até 16% por categoria (Exame)
 - Slide 3: Onde cada uma brilha | Shopee: Ticket baixo, impulso; Datas duplas: 11.11, 12.12 | Mercado Livre: Frete grátis desde R$ 19 (Exame); Entrega rápida passa confiança
@@ -142,6 +132,8 @@ Remarcado em 15/12 21:30 pelo estrategia-calendario (venceu em 13/12 sem aprova�
 - Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
 
 ## Fora da lista por enquanto
+- 13/01 12:00 posts/2026-11-16-nota-por-marca: remarcado de 16/12 em 21/12 10:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o slide 5 "Antes de fechar o ano" (errado em janeiro), re-render no tema padrao e nova revisão.
+- 21/01 09:00 posts/2026-12-17-duvidas-do-direct: remarcado de 17/12 em 21/12 10:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de tirar 🎄 e #blacknatalina da legenda, reescrever o slide 5 (repete quase igual o slide 4 do fixado 2), re-render no tema padrao e nova revisão. Conta como venda: processo do EQUIPE.md.
 - 19/01 19:00 posts/2026-12-15-custo-por-quem-ficou: remarcado de 15/12 em 17/12 21:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1 "anúncio do 12.12", slide 2 e slide 6 "Natal", legenda com 12.12 e Natal), re-render no tema padrao e nova revisão.
 - 28/12 19:00 posts/2026-12-28-painel-em-2026: arquivado em 17/12 10:40 (reprovado 2 vezes na revisão em 14/12; substituído por posts/2026-12-28-cortamos-em-2026).
 - 11/01 19:00 posts/2026-12-14-link-espalhado: remarcado de 14/12 em 16/12 21:35 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1, slide 5, legenda e #1212shopee ainda falam do 12.12 e do Natal), re-render no tema padrao e nova revisão. Post de venda: processo obrigatório do EQUIPE.md.

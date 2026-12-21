@@ -1,0 +1,70 @@
+{
+  "data": "2027-01-03",
+  "hora": "20:00",
+  "formato": "carrossel",
+  "tema": "auto",
+  "aprovado": false,
+  "pauta": "Educação (planejamento), carrossel 6: planejar janeiro em 3 ajustes (nicho, grupo, horário). Produto só no slide 5 (tela de Segmentos, mesmo recorte do post de 27/12, sem os contadores de demonstração). Não é venda. Objetivo: salvamento. Fato da legenda trocado: o do cookie vinha do blog Divulga Ninja (concorrente, não pode ser fonte); entrou o frete grátis de R$ 19 do Mercado Livre, depois tirado na revisão de 21/12 por repetir o shopee-x-ml (05/01); a legenda ficou sem fato numérico.",
+  "legenda": "domingo, 3 de janeiro. a descrição do grupo ainda diz \"ofertas de Natal\" e amanhã a rotina volta.\n\n3 ajustes pra fazer hoje à noite:\nnicho: sai panetone, entra ventilador, férias e material escolar\ngrupo: descrição, foto e fixada com cara de janeiro\nhorário: a melhor oferta num horário novo por 2 semanas, e compara os cliques\n\naté o Dia do Consumidor, em março, dá tempo de chegar com o grupo arrumado.\n\nteste 7 dias com garantia: link na bio",
+  "hashtags": [
+    "achadinhos",
+    "grupodeofertas",
+    "grupodeachadinhos",
+    "afiliadashopee",
+    "flashgrupos"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Seu grupo ainda está *no modo Natal*?",
+      "sub": "Planeje janeiro hoje: nichos, grupos e horários.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "numero": "1",
+      "titulo": "Nicho: *o que sai em janeiro*.",
+      "corpo": "Panetone e pisca-pisca saem. Entram calor, férias das crianças e material escolar. Separe as ofertas assim."
+    },
+    {
+      "tipo": "texto",
+      "numero": "2",
+      "titulo": "Grupo: *tira a cara de dezembro*.",
+      "corpo": "Descrição, foto e fixada ainda falam de Natal? Troca hoje. Quem entrou no 12.12 quer saber o que vem."
+    },
+    {
+      "tipo": "texto",
+      "numero": "3",
+      "titulo": "Horário: *férias mudam a rotina*.",
+      "corpo": "Criança em casa, gente viajando. Teste a melhor oferta num horário diferente por 2 semanas e compare os cliques."
+    },
+    {
+      "tipo": "tela",
+      "titulo": "Nicho novo em janeiro? *Vira um segmento*.",
+      "imagem": "segmentos.jpg",
+      "recorte": [
+        0.03,
+        0.41,
+        0.97,
+        0.76
+      ],
+      "legenda": "Cada segmento tem seus grupos, suas regras e seus dados de afiliado. Na tela, o Fitness."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Salva e faz *hoje à noite*.",
+      "sub": "Teste 7 dias com garantia: link na bio.",
+      "botao": "Link na bio"
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "tema_usado": "padrao",
+  "revisao": "REPROVADO na revisão de marca 21/12 10:39 de Brasília (agente separado), só a legenda; slides e imagens ok. Motivo 1 (fato/coerência): \"a próxima data grande é o Dia do Consumidor, em março\" ignora as datas duplas da Shopee (2.2 e 3.3 vêm antes de 15/03) e contradiz o shopee-x-ml de 05/01, que diz \"datas duplas todo mês\". Trocar por \"até o Dia do Consumidor, em março, dá tempo de chegar com o grupo arrumado.\" ou citar a próxima data dupla. Motivo 2 (repetição): o fato do frete grátis de R$ 19 do Mercado Livre (Exame) sai 2 dias depois no shopee-x-ml (legenda e slide 3). Trocar por outro fato verificável do PESQUISA-PUBLICO.md ligado a janeiro, ou tirar e manter só a dica de material escolar. Sem travessão, sem promessa, função de Segmentos confere com o BRAND.md, produto só no slide 5, CTA ok, 5 hashtags da lista. | 21/12 10:45 legenda corrigida pelo vigia conforme a revisão: tirado o fato do frete (repetia o shopee-x-ml de 05/01) e o \"próxima data grande\"; slides sem mudança. | 2ª revisão 21/12 10:41: aprovado na revisão de marca (agente separado). Legenda nova sem travessão, sem fato repetido do shopee-x-ml e sem \"próxima data grande\"; 6 imagens conferidas (tema padrao, sem corte). Obs. não bloqueante: slide 5 usa a mesma tela e quase a mesma frase de Segmentos do qual-nicho-vende de 27/12; o campo \"pauta\" ainda cita o frete grátis que saiu da legenda."
+}
