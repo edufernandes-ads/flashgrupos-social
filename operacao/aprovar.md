@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 21/12/2026 10:45 (fila de 21/12 a 27/12 conferida: 21, 22, 23, 24, 25 e 27/12 com imagens e revisão, 26/12 sábado sem post; nada aprovado ainda; nota-por-marca (16/12) remarcada para 13/01 e duvidas-do-direct (17/12) para 21/01, os dois fora da lista até ajustar texto; comissao-caiu de 20/12 não saiu e precisa de nova data se não for aprovado até 22/12 20h; shopee-x-ml (05/01) re-renderizado no tema padrao; rascunho novo de 03/01, planeje-janeiro, revisado; próximo da lista é 21/12 seg 19:00, ultima-hora-natal).
+Atualizado: 21/12/2026 21:40 (fila de 22/12 a 28/12 conferida: 22, 23, 24, 25, 27 e 28/12 com imagens e revisão, 26/12 sábado sem post; nada aprovado ainda; comissao-caiu (20/12) e ultima-hora-natal (21/12) não saíram por falta de aprovação: se aprovados até 22/12, o robô publica na próxima rodada; sem aprovação, o comissao-caiu ganha nova data e o ultima-hora-natal (texto da semana do Natal) é arquivado na rodada de 23/12; próximo da lista com data futura é 22/12 ter 19:00, preguica-embrulhou).
 
 ## 20/12 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu (VENCIDO: não saiu em 20/12; se aprovado agora, o robô publica na próxima rodada; sem aprovação até 22/12 ganha nova data)
 Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12 21:40, revisão de marca aprovou.
