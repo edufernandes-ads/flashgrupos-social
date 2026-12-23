@@ -2,19 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 22/12/2026 10:40 (fila de 22/12 a 28/12 conferida de novo: 22, 23, 24, 25, 27 e 28/12 com imagens e revisão, 26/12 sábado sem post; 29, 30, 31/12 e 03/01 também prontos; nada aprovado ainda; comissao-caiu (20/12) e ultima-hora-natal (21/12) seguem sem aprovação: se aprovados hoje, o robô publica na próxima rodada; sem aprovação, o comissao-caiu ganha nova data na rodada de 22/12 21:30 e o ultima-hora-natal (texto da semana do Natal) é arquivado na rodada de 23/12; próximo da lista com data futura é hoje, 22/12 ter 19:00, preguica-embrulhou).
-
-## 20/12 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu (VENCIDO: não saiu em 20/12; se aprovado agora, o robô publica na próxima rodada; sem aprovação até 22/12 ganha nova data)
-Remarcado de 30/11 (não saiu sem aprovação); re-render no tema natal em 02/12 21:40, revisão de marca aprovou.
-- Slide 1: Os mesmos 3% de comissão. R$ 0,90 ou R$ 9. | A diferença está no produto que você escolhe.
-- Slide 2: R$ 9 | é 3% de um produto de R$ 300. | Num de R$ 30, dão R$ 0,90. O ticket pesa mais que a porcentagem.
-- Slide 3: Comissão extra da loja soma em cima. | Em alguns produtos ela vale bem mais que a padrão. Procure pelo navegador: o app não mostra tudo.
-- Slide 4: Mercado Livre no mesmo grupo. | O programa de lá cresceu 342% em 2025 e paga até 16%, conforme a categoria (Exame).
-- Slide 5: A comissão padrão caiu. Quem escolhe bem sente menos. | Muita afiliada relata perto de 3%. Ticket certo e duas lojas mudam a conta.
-- Slide 6: Escolher melhor sem passar o dia garimpando. | A vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link.
-- Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
-- Legenda: 3% de um produto de R$ 30 dá R$ 0,90. os mesmos 3% de um produto de R$ 300 dão R$ 9. / a comissão padrão da Shopee caiu, muita afiliada relata perto de 3% (tem reclamação no Reclame Aqui com o título "de 6% para 3% sem aviso prévio"). quem está sentindo menos é quem passou a escolher melhor o produto: / olhar o ticket antes da porcentagem / procurar comissão extra da loja, pelo navegador / misturar Mercado Livre no mesmo grupo (o programa de lá cresceu 342% em 2025 e paga até 16% em algumas categorias, segundo a Exame) / a vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
-- Hashtags: #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeachadinhos #flashgrupos
+Atualizado: 22/12/2026 21:40 (fila de 23/12 a 29/12 conferida: 23, 24, 25, 27, 28 e 29/12 com imagens e revisão, 26/12 sábado sem post; 30, 31/12 e 03/01 também prontos; nada aprovado ainda; o comissao-caiu (20/12) foi remarcado para 24/01 dom 20:00, texto igual, mas antes de aprovar as imagens precisam ser refeitas no tema padrao; o ultima-hora-natal (21/12) e o preguica-embrulhou (22/12) não saíram por falta de aprovação: se aprovados agora, o robô publica na próxima rodada; o ultima-hora-natal (texto da semana do Natal) é arquivado na rodada de 23/12 21:30 se seguir sem aprovação; próximo da lista com data futura é amanhã, 23/12 qua 12:00, horas-montando-oferta).
 
 ## 21/12 seg 19:00  ·  carrossel  ·  posts/2026-12-21-ultima-hora-natal
 - Slide 1: Semana do Natal: oferta de última hora que chega. | Ainda dá pra vender presente até a véspera. Desde que chegue a tempo.
@@ -130,6 +118,18 @@ Remarcado em 15/12 21:30 pelo estrategia-calendario (venceu em 13/12 sem aprova�
 - Legenda: 5 hábitos de quem vive de grupo de ofertas e quer cuidar do número pra ele durar. / o que mais derruba conta de WhatsApp, segundo matéria do Estado de Minas (fev/2026): versão modificada do app (GB, Plus, Aero), disparo em massa por ferramenta não oficial e mensagem para lista comprada. ter grupo de oferta, por si só, não está nessa lista. / e desde 2024 quem é adicionado num grupo vê quem adicionou e há quanto tempo o grupo existe (TNH1). por isso grupo bom cresce com convite, não adicionando gente. / no Flash Grupos o envio já vem espaçado, só de dia, com até 3 números revezando e aviso no seu WhatsApp se algo parar. ele conecta como o WhatsApp Web, sem API oficial, e nenhuma ferramenta garante que o número nunca caia: os hábitos 1 a 3 continuam com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #whatsapp #gruposdewhatsapp #grupodeachadinhos #grupodeofertas #flashgrupos
 - Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
+
+## 24/01 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu (remarcado de 20/12 em 22/12, não saiu por falta de aprovação; texto igual)
+Remarcado de 30/11 e de 20/12 (não saiu sem aprovação nas duas datas); re-render no tema natal em 02/12 21:40, revisão de marca aprovou. Em 22/12 21:30 ganhou 24/01 dom 20:00 (primeiro dia livre fora de sex/sáb que não cola com shopee-x-ml de 05/01 e nota-por-marca de 13/01, também de comissão). Imagens ainda no tema natal: re-render no tema padrao antes de aprovar.
+- Slide 1: Os mesmos 3% de comissão. R$ 0,90 ou R$ 9. | A diferença está no produto que você escolhe.
+- Slide 2: R$ 9 | é 3% de um produto de R$ 300. | Num de R$ 30, dão R$ 0,90. O ticket pesa mais que a porcentagem.
+- Slide 3: Comissão extra da loja soma em cima. | Em alguns produtos ela vale bem mais que a padrão. Procure pelo navegador: o app não mostra tudo.
+- Slide 4: Mercado Livre no mesmo grupo. | O programa de lá cresceu 342% em 2025 e paga até 16%, conforme a categoria (Exame).
+- Slide 5: A comissão padrão caiu. Quem escolhe bem sente menos. | Muita afiliada relata perto de 3%. Ticket certo e duas lojas mudam a conta.
+- Slide 6: Escolher melhor sem passar o dia garimpando. | A vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link.
+- Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
+- Legenda: 3% de um produto de R$ 30 dá R$ 0,90. os mesmos 3% de um produto de R$ 300 dão R$ 9. / a comissão padrão da Shopee caiu, muita afiliada relata perto de 3% (tem reclamação no Reclame Aqui com o título "de 6% para 3% sem aviso prévio"). quem está sentindo menos é quem passou a escolher melhor o produto: / olhar o ticket antes da porcentagem / procurar comissão extra da loja, pelo navegador / misturar Mercado Livre no mesmo grupo (o programa de lá cresceu 342% em 2025 e paga até 16% em algumas categorias, segundo a Exame) / a vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeachadinhos #flashgrupos
 
 ## Fora da lista por enquanto
 - 13/01 12:00 posts/2026-11-16-nota-por-marca: remarcado de 16/12 em 21/12 10:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o slide 5 "Antes de fechar o ano" (errado em janeiro), re-render no tema padrao e nova revisão.
