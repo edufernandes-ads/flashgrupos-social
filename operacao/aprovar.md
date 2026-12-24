@@ -2,16 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 23/12/2026 10:40 (fila de 23/12 a 29/12 conferida: 23, 24, 25, 27, 28 e 29/12 com imagens e revisão, 26/12 sábado sem post; 30, 31/12 e 03/01 também prontos; nada aprovado ainda; o comissao-caiu (24/01) teve as imagens refeitas no tema padrao e a revisão aprovou; o ultima-hora-natal (21/12) e o preguica-embrulhou (22/12) não saíram por falta de aprovação: se aprovados agora, o robô publica na próxima rodada; o ultima-hora-natal é arquivado na rodada de 23/12 21:30 se seguir sem aprovação; o próximo com data futura é hoje, 23/12 qua 12:00, horas-montando-oferta).
-
-## 21/12 seg 19:00  ·  carrossel  ·  posts/2026-12-21-ultima-hora-natal
-- Slide 1: Semana do Natal: oferta de última hora que chega. | Ainda dá pra vender presente até a véspera. Desde que chegue a tempo.
-- Slide 2: "Chega antes do Natal?" | Essa semana o privado enche dessa pergunta. Quem responde é a página do produto, não você.
-- Slide 3: Antes de postar, confere: | Prazo de entrega na página; Simula com um CEP da sua região; Na mensagem: "confere o prazo pro seu CEP"
-- Slide 4: Prazo passou do dia 24? Guarda a oferta. | Depois do Natal vem Ano Novo e criança de férias em casa. A oferta vende lá.
-- Slide 5: Salva e confere antes de postar. | Teste 7 dias com garantia: link na bio. | Link na bio
-- Legenda: semana do Natal e ainda tem gente comprando presente no grupo. / a pergunta da semana no privado: "chega antes do Natal?" / quem responde é a página do produto, não você. / antes de postar, confere o prazo de entrega com um CEP da sua região. / na mensagem, pede pra pessoa conferir o prazo pro CEP dela. / passou do dia 24? guarda a oferta pro Ano Novo e pras férias. / salva e manda pra amiga que tem grupo 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #natal #achadinhosshopee #grupodeofertas #grupodeachadinhos #blacknatalina
+Atualizado: 23/12/2026 21:40 (fila de 24/12 a 30/12 conferida: 24, 25, 27, 28, 29 e 30/12 com imagens e revisão, 26/12 sábado sem post; 31/12 e 03/01 também prontos; nada aprovado ainda; o ultima-hora-natal (21/12) foi arquivado nesta rodada por ser post de data vencido há mais de 2 dias; o preguica-embrulhou (22/12) e o horas-montando-oferta (23/12) não saíram por falta de aprovação: se aprovados agora, o robô publica na próxima rodada; o preguica-embrulhou é de Natal e é arquivado na rodada de 24/12 21:30 se seguir sem aprovação; o próximo com data futura é amanhã, 24/12 qui 09:00, vespera-para-21h).
 
 ## 22/12 ter 19:00  ·  imagem  ·  posts/2026-12-22-preguica-embrulhou
 - Slide 1: A preguiça embrulhou tudo. *O grupo segue enviando.* | Teste 7 dias com garantia: link na bio
