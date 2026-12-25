@@ -2,12 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 24/12/2026 10:40 (fila de 24/12 a 30/12 conferida: 24, 25, 27, 28, 29 e 30/12 com imagens e revisão, 26/12 sábado sem post; 31/12, 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda; o vespera-para-21h de hoje 09:00, o preguica-embrulhou (22/12) e o horas-montando-oferta (23/12) não saíram por falta de aprovação: se aprovados agora, o robô publica na próxima rodada; o vespera-para-21h só faz sentido hoje e o preguica-embrulhou é de Natal: os dois são arquivados quando passarem de 2 dias sem aprovação; o próximo com data futura é amanhã, 25/12 sex 10:00, feliz-natal-preguica).
-
-## 22/12 ter 19:00  ·  imagem  ·  posts/2026-12-22-preguica-embrulhou
-- Slide 1: A preguiça embrulhou tudo. *O grupo segue enviando.* | Teste 7 dias com garantia: link na bio
-- Legenda: a preguiça embrulhou tudo e foi deitar. / 20h, a criança dormiu e os presentes saíram de cima do guarda-roupa. faltou papel no último e a fita grudou no dedo. / o celular ficou no sofá, virado pra baixo. / no grupo, as ofertas seguem saindo no horário que você deixou configurado, montadas no seu padrão. / marca a amiga que embrulha presente escondida 🎁 / teste 7 dias com garantia: link na bio
-- Hashtags: #natal #achadinhosshopee #achadinhosdodia #grupodeachadinhos #apreguicadescansa
+Atualizado: 24/12/2026 21:40 (fila de 25/12 a 31/12 conferida: 25, 27, 28, 29, 30 e 31/12 com imagens e revisão, 26/12 sábado sem post; 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda; o preguica-embrulhou (22/12) foi arquivado por ser de Natal e passar de 2 dias sem aprovação; o horas-montando-oferta (23/12) e o vespera-para-21h (24/12) não saíram por falta de aprovação: o vespera-para-21h só fazia sentido hoje e será arquivado; o próximo com data futura é amanhã, 25/12 sex 10:00, feliz-natal-preguica).
 
 ## 23/12 qua 12:00  ·  carrossel  ·  posts/2026-12-23-horas-montando-oferta
 - Slide 1: Quantas horas você passou *montando oferta em 2026?* | Faz a conta antes do ano virar. Leva um minuto.
