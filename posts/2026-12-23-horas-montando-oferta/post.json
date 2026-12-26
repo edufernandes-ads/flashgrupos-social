@@ -4,6 +4,8 @@
   "formato": "carrossel",
   "tema": "auto",
   "aprovado": false,
+  "status": "arquivado",
+  "motivo": "Post de fim de ano (23/12 12:00) vencido há mais de 2 dias sem aprovação; arquivado pelo vigia em 25/12 21:30 (REVISAO-HORA.md item C). Texto preso a 2026 (\"montando oferta em 2026\", \"antes do ano virar\") e de 27 a 31/12 todos os dias fora de sex/sáb já têm pauta; em janeiro o texto não serve sem reescrever.",
   "revisao": "aprovado na revisão de marca 10/12 10:38 (agente separado); espera o Edu",
   "pauta": "Dor do tempo, objetivo salvamento: fim de ano, a afiliada faz a própria conta de quantas horas passou montando oferta na mão em 2026 (cronometra uma oferta, multiplica por ofertas por dia e dias postados). Sem número nosso: a única estimativa de horas na PESQUISA-PUBLICO.md é do blog DivulgaNinja, proibido como fonte. Produto só no CTA (envio automático com link e cupom dela), 1 slide.",
   "slides": [

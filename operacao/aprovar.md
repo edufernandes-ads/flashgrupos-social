@@ -2,16 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 24/12/2026 21:40 (fila de 25/12 a 31/12 conferida: 25, 27, 28, 29, 30 e 31/12 com imagens e revisão, 26/12 sábado sem post; 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda; o preguica-embrulhou (22/12) foi arquivado por ser de Natal e passar de 2 dias sem aprovação; o horas-montando-oferta (23/12) e o vespera-para-21h (24/12) não saíram por falta de aprovação: o vespera-para-21h só fazia sentido hoje e será arquivado; o próximo com data futura é amanhã, 25/12 sex 10:00, feliz-natal-preguica).
-
-## 23/12 qua 12:00  ·  carrossel  ·  posts/2026-12-23-horas-montando-oferta
-- Slide 1: Quantas horas você passou *montando oferta em 2026?* | Faz a conta antes do ano virar. Leva um minuto.
-- Slide 2: Cronometra *uma oferta só*. | Achar o produto, gerar o link, pôr o cupom, escrever, mandar até o último grupo. Para o relógio.
-- Slide 3: Agora *multiplica*. | Minutos de uma oferta, vezes ofertas por dia, vezes os dias que você postou no ano.
-- Slide 4: Lembra *onde você estava*. | Na fila da escola. No almoço de domingo. No sofá às 23h, gerando link com o celular na cara.
-- Slide 5: Em 2027, *a oferta sai sem cronômetro.* | Flash Grupos põe seu link e cupom e envia. Teste 7 dias com garantia: link na bio. | Link na bio
-- Legenda: quantas horas do seu 2026 ficaram montando oferta na mão? / faz o teste hoje: cronometra uma oferta, do achar o produto até mandar no último grupo. / multiplica pelas ofertas do dia e pelos dias que você postou no ano. / não precisa me contar o número. só olha pra ele. / no Flash Grupos a oferta sai montada com seu link e seu cupom, e esse tempo fica pra você em 2027. / salva pra fazer a conta com calma ⏱️ / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #afiliadoshopee #marketingdeafiliados #grupodeachadinhos #automacaowhatsapp
+Atualizado: 25/12/2026 21:40 (fila de 26/12 a 01/01 conferida: 27, 28, 29, 30 e 31/12 com imagens e revisão, 26/12 sábado e 01/01 sexta sem post; 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda. O horas-montando-oferta (23/12) foi arquivado por estar preso a 2026 e passar de 2 dias sem aprovação; o vespera-para-21h (24/12) e o feliz-natal-preguica (25/12) não saíram por falta de aprovação e serão arquivados ao passar de 2 dias. O próximo com data futura é dom 27/12 20:00, qual-nicho-vende).
 
 ## 24/12 qui 09:00  ·  imagem  ·  posts/2026-12-24-vespera-para-21h
 - Slide 1: Véspera: o grupo para às 21h. *Você também.* | Teste 7 dias com garantia: link na bio

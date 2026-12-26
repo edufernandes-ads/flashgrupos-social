@@ -122,7 +122,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 20/12 | dom | Carrossel 7 (20h) | Educação | auto | Não saiu (sem aprovação). Remarcado em 22/12 para 24/01: posts/2026-11-09-comissao-caiu |
 | 21/12 | seg | Carrossel 5 (19h) | Educação | natal | Não saiu (sem aprovação). Arquivado em 23/12 (post de data, texto preso a "até o dia 24"): posts/2026-12-21-ultima-hora-natal |
 | 22/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 24/12 (post de data, cena de embrulhar presente antes do Natal): posts/2026-12-22-preguica-embrulhou |
-| 23/12 | qua | Carrossel 5 | Dor do tempo | natal | posts/2026-12-23-horas-montando-oferta (12h): "Quantas horas você passou montando oferta em 2026?" (rascunho revisado em 10/12) |
+| 23/12 | qua | Carrossel 5 | Dor do tempo | natal | Não saiu (sem aprovação). Arquivado em 25/12 (texto preso a 2026 e à virada do ano, sem dia livre até 31/12): posts/2026-12-23-horas-montando-oferta |
 | 24/12 | qui | Imagem única (9h) | Humor | natal | posts/2026-12-24-vespera-para-21h: "Véspera: o grupo para às 21h. Você também." (rascunho revisado em 10/12) |
 | 25/12 | sex | Imagem única (10h) | Bastidores | natal | posts/2026-12-25-feliz-natal-preguica: "Feliz Natal da preguiça e do time." (sem venda; rascunho revisado em 11/12) |
 | 27/12 | dom | Carrossel 5 (20h) | Produto | natal | EVERGREEN posts/2026-12-02-qual-nicho-vende: "Fit, casa ou pet: qual grupo vende mais?" (remarcado de 02/12 em 04/12; antes do 12.12 só havia sexta 11/12; 13/12 colaria com o Produto de 14/12. Legenda: trocar "antes do 12.12" antes de aprovar) |
