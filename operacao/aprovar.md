@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 26/12/2026 10:40 (fila de 26/12 a 01/01 conferida: 27, 28, 29, 30 e 31/12 com imagens e revisão, 26/12 sábado e 01/01 sexta sem post; 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda. O vespera-para-21h (24/12) foi arquivado por ser post de data vencido há mais de 2 dias sem aprovação; o feliz-natal-preguica (25/12) não saiu por falta de aprovação e será arquivado ao passar de 2 dias. O próximo com data futura é dom 27/12 20:00, qual-nicho-vende).
+Atualizado: 26/12/2026 21:40 (fila de 27/12 a 02/01 conferida: 27, 28, 29, 30 e 31/12 com imagens e revisão, 01/01 sexta e 02/01 sábado sem post; 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda. O feliz-natal-preguica (25/12) não saiu por falta de aprovação e será arquivado ao passar de 2 dias. O próximo com data futura é amanhã, dom 27/12 20:00, qual-nicho-vende: só sai se você disser "aprovado 27/12" e o IG_TOKEN estiver configurado).
 
 ## 25/12 sex 10:00  ·  imagem  ·  posts/2026-12-25-feliz-natal-preguica
 Bastidores, sem venda (calendário). Revisão de marca aprovou em 11/12; nota do revisor: "gaveta" também aparece na legenda de 24/12, troque se quiser variar.
