@@ -2,13 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 26/12/2026 21:40 (fila de 27/12 a 02/01 conferida: 27, 28, 29, 30 e 31/12 com imagens e revisão, 01/01 sexta e 02/01 sábado sem post; 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda. O feliz-natal-preguica (25/12) não saiu por falta de aprovação e será arquivado ao passar de 2 dias. O próximo com data futura é amanhã, dom 27/12 20:00, qual-nicho-vende: só sai se você disser "aprovado 27/12" e o IG_TOKEN estiver configurado).
-
-## 25/12 sex 10:00  ·  imagem  ·  posts/2026-12-25-feliz-natal-preguica
-Bastidores, sem venda (calendário). Revisão de marca aprovou em 11/12; nota do revisor: "gaveta" também aparece na legenda de 24/12, troque se quiser variar.
-- Slide 1: Feliz Natal da preguiça *e do time.* | Hoje o celular pode ficar na gaveta.
-- Legenda: feliz Natal de todo o time Flash Grupos 🎄 / dezembro foi de 12.12, Black Natalina e muita oferta montada tarde da noite por aí. / hoje a gente só deseja uma coisa: celular na gaveta e prato cheio. / obrigado por acompanhar a preguiça desde novembro. / um abraço de gorro e fone daqui da equipe.
-- Hashtags: #natal #achadinhosshopee #blacknatalina #apreguicadescansa #grupodeachadinhos
+Atualizado: 27/12/2026 10:40 (fila de 27/12 a 02/01 conferida: 27, 28, 29, 30 e 31/12 com imagens e revisão, 01/01 sexta e 02/01 sábado sem post; 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda. O feliz-natal-preguica (25/12) foi arquivado hoje por ter passado 2 dias sem aprovação. O próximo é hoje, dom 27/12 20:00, qual-nicho-vende: só sai se você disser "aprovado 27/12" e o IG_TOKEN estiver configurado).
 
 ## 27/12 dom 20:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende (remarcado de 02/12)
 Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou vaga); legenda trocou "antes do 12.12 🎄" por "antes de virar o ano" e #blacknatalina por #gruposdewhatsapp; revisão de marca aprovou.
