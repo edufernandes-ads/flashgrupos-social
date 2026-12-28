@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 27/12/2026 10:40 (fila de 27/12 a 02/01 conferida: 27, 28, 29, 30 e 31/12 com imagens e revisão, 01/01 sexta e 02/01 sábado sem post; 03/01, 05/01 e 07/01 também prontos; nada aprovado ainda. O feliz-natal-preguica (25/12) foi arquivado hoje por ter passado 2 dias sem aprovação. O próximo é hoje, dom 27/12 20:00, qual-nicho-vende: só sai se você disser "aprovado 27/12" e o IG_TOKEN estiver configurado).
+Atualizado: 27/12/2026 21:40 (fila de 28/12 a 03/01 conferida: 28, 29, 30 e 31/12 e 03/01 com imagens e revisão, 01/01 sexta e 02/01 sábado sem post; 05/01 e 07/01 também prontos; nada aprovado ainda. O qual-nicho-vende de hoje, dom 27/12 20:00, não saiu por falta de aprovação e do IG_TOKEN; fica na lista até 29/12 e depois ganha nova data. O próximo é seg 28/12 19:00, cortamos-em-2026: só sai se você disser "aprovado 28/12" e o IG_TOKEN estiver configurado).
 
 ## 27/12 dom 20:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende (remarcado de 02/12)
 Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou vaga); legenda trocou "antes do 12.12 🎄" por "antes de virar o ano" e #blacknatalina por #gruposdewhatsapp; revisão de marca aprovou.
