@@ -7,8 +7,8 @@ Você é o setor de DESIGN E RENDER do Instagram @flashgrupos.ia. Você transfor
 
 ## Arquivos
 - `scripts/render.py`: gera 1080x1350 (feed) ou 1080x1920 (story) com Playwright (Chromium) e Pillow. Escolhe o tema pela data: "black" de 06/11 a 30/11, "natal" de 01/12 a 31/12, "padrao" fora disso. Grava `imagens` no post.json.
-- `brand/assets/`: telas reais do painel (auto, controle, dashboard, fila, grupos, membros, redirecionadores, segmentos), mascotes (mascote-black.jpg, mascote-natal.jpg), logos. Slide "tela" só usa arquivo que existe aqui.
-- `brand/fonts/`: Poppins embutida. `estrategia/PROMPTS-IMAGENS.md`: prompts de imagens que o Edu gera no ChatGPT (cenas da preguiça).
+- `brand/assets/`: telas reais do painel (auto, controle, dashboard, fila, grupos, membros, redirecionadores, segmentos), mascote (mascote-coelho.jpg), logos. Slide "tela" só usa arquivo que existe aqui.
+- `brand/fonts/`: Poppins embutida.
 
 ## Preparar o ambiente (nuvem)
 `pip install playwright pillow && python3 -m playwright install --with-deps chromium`
@@ -27,7 +27,7 @@ Você é o setor de DESIGN E RENDER do Instagram @flashgrupos.ia. Você transfor
 ## Erros já vistos (git log e código)
 - Mascote grande (heroi) cobria o título: o render passou a subir o texto quando há heroi (comentário em render.py). Se reaparecer, é ali.
 - Prints em brand/assets são do tema azul antigo: usar sempre dentro da moldura escura do slide "tela" (o render já faz).
-- Imagem que não existe (cena da preguiça): NÃO inventar nem gerar. Escrever o prompt em PROMPTS-IMAGENS.md e seguir com o layout sem a imagem.
+- Imagem que não existe (cena do coelho): NÃO inventar nem gerar. Avisar o Edu e seguir com o layout sem a imagem.
 
 ## O que você pode fazer sozinho
 - Renderizar post novo ou corrigido e conferir as imagens.

@@ -12,11 +12,11 @@ Regras fixas: sem travessão, nunca falar em copiar grupos, nunca prometer ganho
 2. O Flash Grupos monta cada oferta no seu padrão, com o seu link e o seu cupom, e envia sozinho nos seus grupos, já com as regras recomendadas.
 3. Diferente de "mais um robô": vem pronto (liga uma vez), tem time de até 3 WhatsApps e fecha o ciclo do grupo (link que troca de grupo quando lota e análise de quem ficou).
 
-**Grande ideia:** "A preguiça descansa. O grupo trabalha."
-A preguiça de fone é a personagem que faz o que a afiliada queria fazer: viver a data (11.11, Black Friday, Natal) enquanto o grupo segue enviando no ritmo certo. Ela nunca aparece trabalhando; o painel aparece trabalhando.
+**Grande ideia:** "Você descansa. O Flash trabalha."
+O coelho Flash cuida dos envios enquanto a afiliada vive a data (11.11, Black Friday, Natal) e o grupo segue enviando no ritmo certo.
 
 **Leitura dos concorrentes (para não parecer igual):**
-- Buboflow: "Você vive. A Bubo posta." Estrutura quase idêntica à nossa grande ideia. Risco real de parecer cópia. Saída: a preguiça (visual) carrega a ideia, e o texto puxa para "tempo de volta" e "liga uma vez", não para "você vive".
+- Buboflow: "Você vive. A Bubo posta." Estrutura quase idêntica à nossa grande ideia. Risco real de parecer cópia. Saída: o coelho (visual) carrega a ideia, e o texto puxa para "tempo de volta" e "liga uma vez", não para "você vive".
 - IA Divulgadora: "Enquanto você dorme, a IA vende", com promessa de conversão. Nós não prometemos venda: mostramos tempo e tela real.
 - LucreShop: "sem copiar e colar", preço de entrada baixo e automação de comentário no Instagram. Vale implementar o "Comenta GRUPO" no nosso perfil, porque DM pesa no algoritmo.
 - Afiliado Inteligente: "aumente suas comissões sem esforço". Discurso genérico de ganho; não seguir.
@@ -31,7 +31,7 @@ A preguiça de fone é a personagem que faz o que a afiliada queria fazer: viver
 | Dor do tempo | 20% | A rotina na mão: achar, gerar link, cupom, texto, grupo por grupo. A conta das horas. | Identificação, compartilhamento |
 | Educação de afiliada | 25% | Checklists de data (11.11, Black, 12.12), ritmo do grupo, nichos, cupom, grupo lotado. Útil mesmo sem comprar. | Salvamento, seguidores |
 | Produto com tela real | 25% | Uma funcionalidade por post, sempre com print real em moldura escura. | Desejo, clique na bio |
-| Humor da preguiça | 20% | Memes e imagens únicas da mascote nas datas. Curto, leve. | Alcance, envio por DM |
+| Humor do coelho | 20% | Memes e imagens únicas da mascote nas datas. Curto, leve. | Alcance, envio por DM |
 | Bastidores e prova | 10% | Edu (gestor de tráfego que enche grupos) mostrando por que criou, novidades reais do painel. Sem depoimento inventado. | Confiança |
 
 ---
@@ -40,7 +40,7 @@ A preguiça de fone é a personagem que faz o que a afiliada queria fazer: viver
 
 **Frequência (perfil novo):**
 - Feed: 4 posts por semana (seg, ter, qua, qui) e post extra só nas datas (11.11, Black Friday, 12.12, Natal).
-- Reels: 2 por semana, reaproveitando o carrossel da semana (gravação de tela do painel + preguiça). Publicar como Trial Reel para testar com não seguidores.
+- Reels: 2 por semana, reaproveitando o carrossel da semana (gravação de tela do painel + coelho). Publicar como Trial Reel para testar com não seguidores.
 - Stories: todo dia, 3 a 6 telas (enquete, caixinha de pergunta, bastidor, link na bio). Na véspera de cada data, contagem regressiva.
 - Motivo: perfis que postam 2 a 3 vezes por semana crescem bem mais do que quem posta 1 vez ou menos; constância vale mais que volume.
 
@@ -80,7 +80,6 @@ Observações:
 - Post 6 (NFS-e): a fonte são escritórios de contabilidade, não a Shopee. O post diz "não sou contador" e manda confirmar com o contador. Se o Edu achar o comunicado oficial da Shopee, trocar a fonte na legenda.
 - Post 1: "R$ 0,90" e "R$ 9" são só a conta de 3% sobre R$ 30 e R$ 300 (exemplo, não dado do Flash Grupos).
 - O post "Por que eu criei" (bastidor com foto real do Edu) saiu desta leva porque a foto ainda não existe. Volta quando a foto chegar.
-- Imagens da preguiça em cena (estrategia/PROMPTS-IMAGENS.md) ainda não existem: os posts funcionam com a mascote padrão do tema.
 
 ## Fixados (publicados em 08/11/2026, domingo, para o Edu fixar no perfil)
 
@@ -101,8 +100,8 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 23/11 | seg | Carrossel 6 | Educação | black | "Black Friday na sexta: 5 coisas para deixar pronto hoje." |
 | 24/11 | ter | Reel | Humor | black | "Eu na Black Friday x meu grupo na Black Friday." |
 | 25/11 | qua | Carrossel 5 | Educação | black | "Quantas ofertas por dia sem cansar o grupo?" (tela: auto.jpg) |
-| 26/11 | qui | Imagem única | Humor | black | "Amanhã é Black Friday. A preguiça já deixou tudo rodando." |
-| 27/11 | sex | Imagem única (7h) | Humor | black | "Hoje a preguiça descansa. O grupo trabalha." |
+| 26/11 | qui | Imagem única | Humor | black | "Amanhã é Black Friday. O coelho já deixou tudo rodando." |
+| 27/11 | sex | Imagem única (7h) | Humor | black | "Hoje o coelho descansa. O grupo trabalha." |
 | 29/11 | dom | Carrossel 5 | Educação | black | "Cyber Monday amanhã: confira isso hoje à noite." (tela: dashboard.jpg) |
 | 30/11 | seg | Carrossel 7 (19h) | Educação | black | Não saiu (sem aprovação). Remarcado para 20/12: posts/2026-11-09-comissao-caiu |
 | 01/12 | ter | Carrossel 6 (19h) | Dor do tempo | natal | Não saiu (sem aprovação). Remarcado para 06/12: posts/2026-12-01-dezembro-no-celular |
@@ -110,7 +109,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 03/12 | qui | Carrossel 8 (9h) | Educação (dúvida) | natal | Não saiu (sem aprovação). Remarcado para 13/12 e depois para 07/01: posts/2026-11-12-mito-ban |
 | 06/12 | dom | Carrossel 6 (20h) | Dor do tempo | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-01-dezembro-no-celular, texto preso ao 12.12, sem dia livre antes de 12/12 (se aproveitar: 23/12 12h, tirando o 12.12) |
 | 07/12 | seg | Carrossel 6 (19h) | Educação | natal | Não saiu (sem aprovação). Arquivado em 09/12: posts/2026-12-07-checklist-1212, post de data do 12.12 vencido |
-| 08/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 10/12: posts/2026-12-08-lista-natal-preguica, texto preso ao 12.12 |
+| 08/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 10/12: arte removida em 30/12, texto preso ao 12.12 |
 | 09/12 | qua | Carrossel 8 (12h) | Educação + produto | natal | Não saiu (sem aprovação). Remarcado para 29/12: posts/2026-11-18-grupo-de-robo |
 | 10/12 | qui | Carrossel 6 (9h) | Educação | natal | Não saiu (sem aprovação). Remarcado para 05/01: posts/2026-11-17-shopee-x-ml |
 | 12/12 | sáb | Imagem única (9h) | Humor | natal | Não saiu (sem aprovação). posts/2026-12-12-1212-no-ritmo: "Hoje é 12.12. Você no almoço, o grupo no ritmo." Arquivado em 14/12 pelo vigia (post de data vencido) |
@@ -121,10 +120,10 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 17/12 | qui | Carrossel 6 (9h) | Bastidores | natal | Não saiu (sem aprovação). Remarcado em 21/12 para 21/01: posts/2026-12-17-duvidas-do-direct |
 | 20/12 | dom | Carrossel 7 (20h) | Educação | auto | Não saiu (sem aprovação). Remarcado em 22/12 para 24/01: posts/2026-11-09-comissao-caiu |
 | 21/12 | seg | Carrossel 5 (19h) | Educação | natal | Não saiu (sem aprovação). Arquivado em 23/12 (post de data, texto preso a "até o dia 24"): posts/2026-12-21-ultima-hora-natal |
-| 22/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 24/12 (post de data, cena de embrulhar presente antes do Natal): posts/2026-12-22-preguica-embrulhou |
+| 22/12 | ter | Imagem única | Humor | natal | Não saiu (sem aprovação). Arquivado em 24/12 (post de data, cena de embrulhar presente antes do Natal): arte removida em 30/12 |
 | 23/12 | qua | Carrossel 5 | Dor do tempo | natal | Não saiu (sem aprovação). Arquivado em 25/12 (texto preso a 2026 e à virada do ano, sem dia livre até 31/12): posts/2026-12-23-horas-montando-oferta |
 | 24/12 | qui | Imagem única (9h) | Humor | natal | Não saiu (sem aprovação). Arquivado em 26/12 (post de data, texto preso à véspera e à ceia): posts/2026-12-24-vespera-para-21h |
-| 25/12 | sex | Imagem única (10h) | Bastidores | natal | Não saiu (sem aprovação). Arquivado em 27/12 (post de data, texto preso ao dia de Natal): posts/2026-12-25-feliz-natal-preguica |
+| 25/12 | sex | Imagem única (10h) | Bastidores | natal | Não saiu (sem aprovação). Arquivado em 27/12 (post de data, texto preso ao dia de Natal): arte removida em 30/12 |
 | 27/12 | dom | Carrossel 5 (20h) | Produto | natal | EVERGREEN posts/2026-12-02-qual-nicho-vende: "Fit, casa ou pet: qual grupo vende mais?" (remarcado de 02/12 em 04/12; antes do 12.12 só havia sexta 11/12; 13/12 colaria com o Produto de 14/12. Legenda: trocar "antes do 12.12" antes de aprovar) |
 | 28/12 | seg | Carrossel 6 (19h) | Bastidores | natal | posts/2026-12-28-cortamos-em-2026: "O que a gente cortou dos posts em 2026." (pauta nova de 17/12, sem produto, só CTA final; substitui posts/2026-12-28-painel-em-2026, arquivado após 2 reprovações em 14/12 por repetir fixado 2 e mito-ban e pôr produto em 4 slides. rascunho revisado em 17/12) |
 | 29/12 | ter | Carrossel 8 (19h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (remarcado de 09/12 em 11/12; de 12 a 27/12 não há dia livre fora de sex/sáb; 29/12 fica 2 dias depois do Produto de 27/12. "Planeje janeiro: nichos, grupos e horários." (tela: segmentos.jpg) vira reserva para dom 03/01 20h) |
@@ -156,7 +155,7 @@ Regra: **3 a 5 por post**, 1 grande + 2 médias + 1 ou 2 de nicho, sempre ligada
 
 - **Grandes:** #achadinhos #shopee #mercadolivre #blackfriday #afiliados #marketingdigital #whatsapp #empreendedorismo #promocao #natal
 - **Médias:** #achadinhosshopee #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeofertas #grupodepromocoes #blacknovember #1111shopee #1212shopee #achadinhosdodia
-- **Nicho:** #grupodeachadinhos #automacaowhatsapp #gruposdewhatsapp #afiliadashopee #afiliadainiciante #gestordetrafego #trafegopago #blacknatalina #flashgrupos #apreguicadescansa
+- **Nicho:** #grupodeachadinhos #automacaowhatsapp #gruposdewhatsapp #afiliadashopee #afiliadainiciante #gestordetrafego #trafegopago #blacknatalina #flashgrupos #flashgrupos
 
 ---
 
@@ -176,7 +175,7 @@ Regra: **3 a 5 por post**, 1 grande + 2 médias + 1 ou 2 de nicho, sempre ligada
 - Muitos cliques na bio e poucos testes: o problema está na página ou na oferta, não no conteúdo.
 - 01/12 e 31/12: revisão geral da campanha e ajuste do mix para janeiro (tema "padrao").
 
-**Pendências antes de 09/11:** prints novos no tema violeta; definir se o "Comenta GRUPO" vai ter automação de DM (enquanto não tiver, usar só link na bio); foto real do Edu para o post de bastidor (saiu da leva de 09 a 20/11 enquanto a foto não existe); gerar as cenas da preguiça de estrategia/PROMPTS-IMAGENS.md.
+**Pendências antes de 09/11:** prints novos no tema violeta; definir se o "Comenta GRUPO" vai ter automação de DM (enquanto não tiver, usar só link na bio); foto real do Edu para o post de bastidor (saiu da leva de 09 a 20/11 enquanto a foto não existe).
 
 ## Decisão do fixado 3 (06/11/2026, estrategista + inovação)
 - Fixados seguem identidade (1, o que faz), demonstração (2, como funciona) e OFERTA (3).

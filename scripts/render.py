@@ -32,17 +32,17 @@ HANDLE = "@flashgrupos.ia"
 
 TEMAS = {
     "padrao": dict(acc="#8b5cf6", acc2="#c4b5fd", deep="#7c3aed", deep3="#4c1d95", apoio="#f472b6",
-                   selo="", logo="rosto-padrao.png", heroi="", glow="139,92,246"),
+                   selo="", logo="logo-coelho-512.png", heroi="mascote-coelho.jpg", glow="139,92,246"),
     "black": dict(acc="#8b5cf6", acc2="#c4b5fd", deep="#7c3aed", deep3="#4c1d95", apoio="#f472b6",
-                  selo="BLACK NOVEMBER", logo="rosto-padrao.png", heroi="mascote-black.jpg", glow="139,92,246"),
+                  selo="BLACK NOVEMBER", logo="logo-coelho-512.png", heroi="mascote-coelho.jpg", glow="139,92,246"),
     "natal": dict(acc="#e23b4e", acc2="#ff8a96", deep="#c8283c", deep3="#7a1220", apoio="#f3c766",
-                  selo="BLACK NATALINA", logo="logo-preguica-natal-512.png", heroi="mascote-natal.jpg", glow="226,59,78"),
+                  selo="BLACK NATALINA", logo="logo-coelho-512.png", heroi="mascote-coelho.jpg", glow="226,59,78"),
 }
 
 
 def tema_da_data(d: str) -> str:
     dt = date.fromisoformat(d)
-    if date(2026, 12, 1) <= dt <= date(2026, 12, 31):
+    if date(2026, 12, 1) <= dt <= date(2026, 12, 25):
         return "natal"
     if date(2026, 11, 6) <= dt <= date(2026, 11, 30):
         return "black"

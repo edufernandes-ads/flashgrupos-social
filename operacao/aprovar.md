@@ -41,13 +41,13 @@ Pauta nova de 17/12 10:30 (bastidor sem produto, no lugar do painel-em-2026 repr
 Rascunho novo de 16/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
 - Imagem: Meta de 2027: menos celular, mais vida. | Teste 7 dias com garantia: link na bio
 - Legenda: meta de 2027: menos celular, mais vida. / almoço de 30/12 na casa da sogra e você gerando meli.la debaixo da mesa, porque a oferta relâmpago não espera ninguém terminar a farofa. / a lista de metas já tá na porta da geladeira. "menos celular" é sempre a primeira e a que dura menos. / enquanto a farofa passa de mão em mão, o Flash Grupos manda a oferta nos seus grupos já com seu link e seu cupom. / conta aqui qual é a sua meta número 1 pra 2027 🥂 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #afiliadoshopee #achadinhosdodia #grupodeachadinhos #apreguicadescansa
+- Hashtags: #achadinhos #afiliadoshopee #achadinhosdodia #grupodeachadinhos #flashgrupos
 
 ## 31/12 qui 10:00  ·  imagem  ·  posts/2026-12-31-primeira-oferta-2027
 Rascunho novo de 17/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
 - Imagem: Primeira oferta de 2027: saiu enquanto você dormia. | Feliz ano novo. Teste 7 dias com garantia: link na bio
 - Legenda: 1º de janeiro, 9h e pouco. a casa inteira dormindo, taça na pia, confete no sofá. / no seu grupo a primeira oferta do ano já saiu, com seu link e seu cupom, no horário que você deixou configurado. / você acorda, passa um café e só confere o grupo. / feliz ano novo pra você e pra quem vai acordar tarde com você 🥂 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #achadinhosshopee #grupodeofertas #grupodeachadinhos #apreguicadescansa
+- Hashtags: #achadinhos #achadinhosshopee #grupodeofertas #grupodeachadinhos #flashgrupos
 
 ## 03/01 dom 20:00  ·  carrossel  ·  posts/2027-01-03-planeje-janeiro
 Rascunho novo de 21/12 10:30 (pauta do estrategia-calendario, copy, render no tema padrao, revisão de marca separada: aprovado na 2ª revisão, a 1ª reprovou a legenda). Observação do revisor: o slide 5 usa a mesma tela de Segmentos do qual-nicho-vende de 27/12, com ângulo diferente.
@@ -104,7 +104,7 @@ Remarcado de 30/11 e de 20/12 (não saiu sem aprovação nas duas datas); re-ren
 - 28/12 19:00 posts/2026-12-28-painel-em-2026: arquivado em 17/12 10:40 (reprovado 2 vezes na revisão em 14/12; substituído por posts/2026-12-28-cortamos-em-2026).
 - 11/01 19:00 posts/2026-12-14-link-espalhado: remarcado de 14/12 em 16/12 21:35 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1, slide 5, legenda e #1212shopee ainda falam do 12.12 e do Natal), re-render no tema padrao e nova revisão. Post de venda: processo obrigatório do EQUIPE.md.
 - 12/12 09:00 posts/2026-12-12-1212-no-ritmo: arquivado em 14/12 10:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
-- 08/12 19:00 posts/2026-12-08-lista-natal-preguica: arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).
+- 08/12 19:00 (arte removida em 30/12): arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).
 - 06/12 20:00 posts/2026-12-01-dezembro-no-celular: arquivado em 09/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12 e sem dia livre antes de 12/12. Se o Edu quiser aproveitar, a vaga é 23/12 12:00 tirando o 12.12 da capa, do slide 2 e da legenda).
 - 07/12 19:00 posts/2026-12-07-checklist-1212: arquivado em 09/12 21:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
 - 29/11 20:00 posts/2026-11-29-cyber-monday-amanha: arquivado em 01/12 21:40 (post de data vencido há mais de 2 dias, sem aprovação).

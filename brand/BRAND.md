@@ -10,7 +10,7 @@ Acha a oferta, põe seu link e cupom e posta nos seus grupos sozinho
 👇 Teste 7 dias
 
 ## Imagens novas
-Quando um post precisar de imagem que não existe em brand/assets (cena da preguiça, ilustração), o Designer NÃO inventa: escreve o prompt em estrategia/PROMPTS-IMAGENS.md (usando a mascote de referência) e avisa o Edu, que gera no ChatGPT e salva em brand/assets com o nome indicado. Até chegar, o post usa o layout sem a imagem.
+Quando um post precisar de imagem que não existe em brand/assets (cena do coelho, ilustração), o Designer NÃO inventa: escreve o prompt no próprio post.json (campo obs, com a mascote de referência) e avisa o Edu, que gera no ChatGPT e salva em brand/assets com o nome indicado. Até chegar, o post usa o layout sem a imagem.
 
 ## O produto
 Flash Grupos (antigo Redirect Pro) é a automação para donas e donos de grupos de ofertas ("achadinhos") no WhatsApp.
@@ -54,7 +54,7 @@ Desejo: grupo vendendo sozinho, renda previsível, liberdade.
 
 ### Temas por data (o render escolhe sozinho pela data do post)
 - "black" (Black November, 06/11 a 30/11/2026): mesma base preta com violeta mais intenso; selo "BLACK NOVEMBER".
-- "natal" (Black Natalina, 01/12 a 31/12/2026): destaque vermelho #e23b4e (claro #ff8a96, forte #c8283c, profundo #7a1220 e #8e1424), dourado #f3c766 e verde #1f7a45 como apoio. Logo da preguiça de gorro (logo-preguica-natal-512.png). Selo "BLACK NATALINA".
+- "natal" (Black Natalina, 01/12 a 31/12/2026): destaque vermelho #e23b4e (claro #ff8a96, forte #c8283c, profundo #7a1220 e #8e1424), dourado #f3c766 e verde #1f7a45 como apoio. Logo do coelho de gorro (logo-coelho-512.png). Selo "BLACK NATALINA".
 - "padrao" (a partir de 01/01/2027): violeta.
 - A campanha de dezembro se chama "Black Natalina". Não existe desconto anunciado: NUNCA inventar desconto ou cupom do Flash Grupos.
 
@@ -64,16 +64,16 @@ Desejo: grupo vendendo sozinho, renda previsível, liberdade.
 
 ### Prints do painel
 - Os prints em brand/assets são do tema azul antigo. Usar dentro de moldura de celular/navegador escura; trocar por prints novos no tema violeta assim que existirem.
-- Mascote por época (o render escolhe pela data): brand/assets/mascote-black.jpg (Flash Black Friday, novembro) e mascote-natal.jpg (Flash Natalino, dezembro). Cada época nova recebe uma imagem feita pelo Edu: avisar ele com antecedência.
-- Mascote base: a preguiça de fone (brand/assets/logo-preguica-512.png e flash-rosto.webp). Ideia da marca: "a preguiça descansa, o grupo trabalha".
+- Mascote: SÓ o coelho Flash de moletom roxo (brand/assets/mascote-coelho.jpg, sorrindo de braços abertos, e logo-coelho-512.png). O mascote anterior foi abolido pelo Edu em 30/12/2026: nunca usar nem citar, em nenhuma época do ano.
+- Ideia da marca: "o Flash trabalha, você descansa".
 - Formato do feed: 1080x1350 (4:5). Stories e Reels: 1080x1920.
 - Sempre: @ e logo pequeno no rodapé, muito respiro, no máximo 25 palavras por slide.
 
 ## Tom de voz
-Leve, direto, com humor sutil da preguiça. Exemplos de frases da marca:
+Leve, direto, com humor sutil do coelho. Exemplos de frases da marca:
 - "Seu grupo de ofertas, sem você preso nele."
 - "Você liga uma vez. O grupo roda sozinho."
-- "A preguiça descansa. O grupo trabalha."
+- "Você descansa. O Flash trabalha."
 - "Quero meu tempo de volta."
 
 ## Vantagens primeiro (regra do Edu, 06/11/2026)

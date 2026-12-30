@@ -128,7 +128,7 @@ Stickers usados: Enquete, Caixinha (perguntas), Quiz, Contagem regressiva, Link,
 5. "Amanhã é a Black." | Contagem regressiva
 
 ### 27/11 sex (Black Friday)
-1. "Black Friday. Hoje a preguiça descansa e o grupo trabalha." (frase da marca: usar só hoje no mês) | sem sticker
+1. "Black Friday. Hoje o coelho descansa e o grupo trabalha." (frase da marca: usar só hoje no mês) | sem sticker
 2. Repost do post das 7h | Repost
 3. "Qual oferta mais saiu no seu grupo hoje?" | Caixinha
 4. "Pausa pra almoçar. O grupo segue." | sem sticker
