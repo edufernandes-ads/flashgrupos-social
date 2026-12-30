@@ -1,11 +1,11 @@
 {
-  "data": "2026-12-27",
-  "hora": "20:00",
+  "data": "2027-01-28",
+  "hora": "09:00",
   "formato": "carrossel",
   "tema": "auto",
   "aprovado": false,
   "pauta": "Produto (venda), Conceito B: qual nicho vende mais? Ensina Sub ID na Shopee e etiqueta no Mercado Livre por nicho, 1 slide de produto com a tela de Segmentos (recorte sem os contadores de demonstração). Junção revisada das versões v1 e v2. Objetivo: venda e salvamento.",
-  "legenda": "grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais?\n\na resposta tá no próprio link de afiliado.\nna Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho.\naí a venda do grupo fit aparece separada da venda do grupo de casa.\nno Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho.\nsalva pra deixar isso pronto antes de virar o ano\n\nteste 7 dias com garantia: link na bio",
+  "legenda": "grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais?\n\na resposta tá no próprio link de afiliado.\nna Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho.\naí a venda do grupo fit aparece separada da venda do grupo de casa.\nno Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho.\nsalva pra deixar isso pronto antes de fechar o mês\n\nteste 7 dias com garantia: link na bio",
   "hashtags": [
     "achadinhos",
     "afiliadoshopee",
@@ -22,7 +22,7 @@
     },
     {
       "tipo": "texto",
-      "titulo": "2 de janeiro, *relatório aberto*.",
+      "titulo": "Fim do mês, *relatório aberto*.",
       "corpo": "Saiu legging, panela e caminha de pet. Está tudo somado. Qual grupo vendeu o quê?"
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "tipo": "cta",
-      "titulo": "Em janeiro, você já sabe *qual nicho puxar*.",
+      "titulo": "No mês que vem, você já sabe *qual nicho puxar*.",
       "sub": "Teste 7 dias com garantia: link na bio",
       "botao": "Link na bio"
     }

@@ -2,17 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 28/12/2026 10:40 (fila de 28/12 a 03/01 conferida: 28, 29, 30 e 31/12 e 03/01 com imagens e revisão, 01/01 sexta e 02/01 sábado sem post; 05/01 e 07/01 também prontos; nada aprovado ainda. O qual-nicho-vende (dom 27/12 20:00) não saiu por falta de aprovação e do IG_TOKEN; fica na lista até 29/12 e depois ganha nova data. O próximo é hoje, seg 28/12 19:00, cortamos-em-2026: só sai se você disser "aprovado 28/12" e o IG_TOKEN estiver configurado).
-
-## 27/12 dom 20:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende (remarcado de 02/12)
-Remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou vaga); legenda trocou "antes do 12.12 🎄" por "antes de virar o ano" e #blacknatalina por #gruposdewhatsapp; revisão de marca aprovou.
-- Slide 1: Fit, casa ou pet: qual grupo vende mais? | Dá pra saber. É só marcar o link de cada nicho.
-- Slide 2: 2 de janeiro, relatório aberto. | Saiu legging, panela e caminha de pet. Está tudo somado. Qual grupo vendeu o quê?
-- Slide 3: Marque o link de cada nicho: | Shopee: um Sub ID por nicho; Mercado Livre: uma etiqueta por nicho; A venda volta marcada com o nicho
-- Slide 4: No Flash Grupos, cada segmento sai com a sua etiqueta. | (tela real: segmentos.jpg)
-- Slide 5: Em janeiro, você já sabe qual nicho puxar. | Teste 7 dias com garantia: link na bio | Link na bio
-- Legenda: grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais? / a resposta tá no próprio link de afiliado. / na Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho. / aí a venda do grupo fit aparece separada da venda do grupo de casa. / no Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho. / salva pra deixar isso pronto antes de virar o ano / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
+Atualizado: 30/12/2026 10:40 (fila de 30/12 a 05/01 conferida: 30 e 31/12, 03 e 05/01 com imagens e revisão, 01/01 sexta, 02/01 sábado e 04/01 segunda sem post pelo calendário; nada aprovado ainda. O qual-nicho-vende (27/12) foi remarcado para qui 28/01 9h com 3 trocas de texto. O cortamos-em-2026 (28/12) e o grupo-de-robo (29/12) não saíram por falta de aprovação e do IG_TOKEN; ganham nova data se passarem 2 dias. O próximo é hoje, qua 30/12 12:00, meta-2027: só sai se você disser "aprovado 30/12" e o IG_TOKEN estiver configurado).
 
 ## 28/12 seg 19:00  ·  carrossel  ·  posts/2026-12-28-cortamos-em-2026
 Pauta nova de 17/12 10:30 (bastidor sem produto, no lugar do painel-em-2026 reprovado 2 vezes); copy + render natal + revisão de marca separada aprovou. Atenção: o slide 1 conta que a primeira leva de posts foi reprovada em novembro (seu nome não aparece); se não quiser expor isso, diga e trocamos.
@@ -96,6 +86,16 @@ Remarcado de 30/11 e de 20/12 (não saiu sem aprovação nas duas datas); re-ren
 - Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
 - Legenda: 3% de um produto de R$ 30 dá R$ 0,90. os mesmos 3% de um produto de R$ 300 dão R$ 9. / a comissão padrão da Shopee caiu, muita afiliada relata perto de 3% (tem reclamação no Reclame Aqui com o título "de 6% para 3% sem aviso prévio"). quem está sentindo menos é quem passou a escolher melhor o produto: / olhar o ticket antes da porcentagem / procurar comissão extra da loja, pelo navegador / misturar Mercado Livre no mesmo grupo (o programa de lá cresceu 342% em 2025 e paga até 16% em algumas categorias, segundo a Exame) / a vitrine do Flash Grupos mostra comissão e vendas de cada produto, já com o seu link. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #afiliadoshopee #afiliadomercadolivre #marketingdeafiliados #grupodeachadinhos #flashgrupos
+
+## 28/01 qui 09:00  ·  carrossel  ·  posts/2026-12-02-qual-nicho-vende (remarcado de 02/12 e de 27/12)
+Remarcado em 30/12 10:30 para 28/01 9h (venceu em 27/12 sem aprovação); trocas de texto para tirar a virada do ano: slide 2 "Fim do mês", slide 5 "No mês que vem", legenda "antes de fechar o mês"; imagens refeitas no tema padrao; revisão de marca separada aprovou em 30/12. Antes: remarcado em 04/12 21:40 pelo estrategia-calendario (antes do 12.12 não sobrou vaga); legenda trocou "antes do 12.12 🎄" por "antes de fechar o mês" e #blacknatalina por #gruposdewhatsapp; revisão de marca aprovou.
+- Slide 1: Fit, casa ou pet: qual grupo vende mais? | Dá pra saber. É só marcar o link de cada nicho.
+- Slide 2: Fim do mês, relatório aberto. | Saiu legging, panela e caminha de pet. Está tudo somado. Qual grupo vendeu o quê?
+- Slide 3: Marque o link de cada nicho: | Shopee: um Sub ID por nicho; Mercado Livre: uma etiqueta por nicho; A venda volta marcada com o nicho
+- Slide 4: No Flash Grupos, cada segmento sai com a sua etiqueta. | (tela real: segmentos.jpg)
+- Slide 5: No mês que vem, você já sabe qual nicho puxar. | Teste 7 dias com garantia: link na bio | Link na bio
+- Legenda: grupo fit, grupo de casa, grupo de pet. qual deles vendeu mais? / a resposta tá no próprio link de afiliado. / na Shopee, um Sub ID por nicho. no Mercado Livre, uma etiqueta por nicho. / aí a venda do grupo fit aparece separada da venda do grupo de casa. / no Flash Grupos cada segmento tem seus grupos e seus dados de afiliado, então a oferta já sai com a etiqueta do nicho. / salva pra deixar isso pronto antes de fechar o mês / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
 
 ## Fora da lista por enquanto
 - 13/01 12:00 posts/2026-11-16-nota-por-marca: remarcado de 16/12 em 21/12 10:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o slide 5 "Antes de fechar o ano" (errado em janeiro), re-render no tema padrao e nova revisão.
