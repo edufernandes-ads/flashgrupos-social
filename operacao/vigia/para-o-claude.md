@@ -2,6 +2,11 @@
 
 O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e não conseguiu corrigir sozinho, no formato `## AAAA-MM-DD HH:MM título curto` com a prova, o que tentou e a suspeita. O Claude lê este arquivo no começo de toda sessão do repositório flashgrupos-social, corrige e troca o título para começar com RESOLVIDO e o commit.
 
+## 2026-12-31 10:40 Revisão geral de 31/12 e mix de janeiro sem dados
+- Prova: a seção 7 do estrategia/ESTRATEGIA.md marca "31/12: revisão geral da campanha e ajuste do mix para janeiro (tema padrao)". Nenhum post saiu desde que o IG_TOKEN falta (todos os logs: "Secret IG_TOKEN ainda não configurado"), então não há Insights para o metricas comparar. O calendário da seção 5 termina em 31/12; janeiro só tem remarcações e, depois desta rodada, a pauta nova de 06/01 (mesma-air-fryer).
+- O que fiz: preenchi só a quarta 06/01 (único dia de seg a qui sem post nos próximos 7). Ficam sem pauta em janeiro: 06 já resolvido; 12/01 ter, 14/01 qui, 18/01 seg, 20/01 qua, 25 a 27/01 (o 28/01 já pede 1 educação sem produto). Não escrevi mais para não forçar volume.
+- Sugestão: o Claude/estrategia-calendario monta o calendário de janeiro (seção 5) com o mix da seção 2; o vigia vai preenchendo os rascunhos da janela de 7 a 14 dias.
+
 ## 2026-12-21 10:40 Rodadas do vigia de 18/12 a 20/12 não deixaram commit
 - Prova: último commit do vigia na main é efed11c (17/12 21:30); depois dele nenhum commit até esta rodada de 21/12 10:30, e operacao/avisados.txt não tem linhas de 18/12, 19/12 nem 20/12 (6 rodadas sem rastro). Nesse intervalo venceram sem remarcação nota-por-marca (16/12) e duvidas-do-direct (17/12), e o comissao-caiu de 20/12 20:00 não saiu (sem aprovação).
 - O que tentei: nesta rodada remarquei os vencidos e refiz a conferência; não tenho acesso ao histórico do agendador da rotina.
@@ -52,6 +57,7 @@ O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e 
 - Visto de novo 2026-12-29 21:40: nesta rodada não houve render (fila de 30/12 a 05/01 completa, com imagens).
 - Visto de novo 2026-12-30 10:40: re-render do qual-nicho-vende (remarcado para 28/01, tema padrao) ok com `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` + `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
 - Visto de novo 2026-12-30 21:40: re-render do cortamos-em-2026 (04/01), link-espalhado (11/01) e nota-por-marca (13/01) no tema padrao ok com `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` + `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`.
+- Visto de novo 2026-12-31 10:40: de novo necessário `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` + `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers` (Chromium abriu ok).
 - Sugestão: trocar a linha do ambiente no item E do REVISAO-HORA.md por `python3 -m pip install "playwright==1.63.0" --force-reinstall pillow` (ou fixar versões num requirements), sem `playwright install`. Não mexi porque o REVISAO-HORA.md é a regra da rotina.
 
 ## 2026-11-26 21:40 Cron do Actions atrasando muito (até 17 h sem rodar)
@@ -115,5 +121,6 @@ O vigia (REVISAO-HORA.md, 2 vezes por dia) escreve aqui, no topo, o que achou e 
 - Visto de novo 2026-12-29 21:40: em 29/12 de 8h a 22h de Brasília só 2 runs (18:40 UTC = 15:40, run 52588088606; 30/12 00:18 UTC = 21:18, run 52644512871); antes deles o último foi 00:55, então nenhum run de 8h às 15:40 (7 h 40 min, nenhum na hora 9). Log do run 52644512871: "Secret IG_TOKEN ainda não configurado: nada publicado." O grupo-de-robo (29/12 19:00) não saiu por falta de aprovação.
 - Visto de novo 2026-12-30 10:40: runs desde 29/12: 18:40 UTC (15:40 de Brasília), 30/12 00:18 UTC (21:18 de 29/12) e 30/12 07:02 UTC (04:02, fora do horário, run 52699613127); nenhum run de 8h às 10:32 de hoje, nenhum na hora 9 (refresh_token não roda). Log do job 163095558440: "Secret IG_TOKEN ainda não configurado: nada publicado."
 - Visto de novo 2026-12-30 21:40: runs de 30/12 em Brasília: 04:02, 15:21 (run 52811880091) e 20:54 (run 52865871116); de 8h a 15:21 nenhum run (mais de 7 h, cron atrasado), nenhum na hora 9. Log do job 163658825314: "Secret IG_TOKEN ainda não configurado: nada publicado."
+- Visto de novo 2026-12-31 10:40: depois de 30/12 23:54 UTC (20:54 de Brasília) só 1 run, 31/12 05:48 UTC (02:48, fora do horário, run 52911082382); nenhum run de 8h às 10:33 de hoje, nenhum na hora 9 (refresh_token não roda). O primeira-oferta-2027 (31/12 10:00) não teria saído na hora nem com aprovação e token. Log do job 163808430006: "Secret IG_TOKEN ainda não configurado: nada publicado."
 - O que tentei: nada (mexer em agenda do workflow muda a operação; é decisão do Claude). Suspeita: GitHub despriorizando cron de repositório com pouca atividade. Ideias: renovar o token em qualquer run se a última renovação tiver mais de 7 dias (gravar a data num arquivo), e/ou um gatilho externo (workflow_dispatch chamado pela rotina do vigia nos horários de post).
 

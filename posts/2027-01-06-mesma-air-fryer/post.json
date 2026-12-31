@@ -1,0 +1,29 @@
+{
+  "data": "2027-01-06",
+  "hora": "12:00",
+  "formato": "imagem",
+  "tema": "padrao",
+  "aprovado": false,
+  "pauta": "Humor (comunidade), imagem única ao meio-dia de quarta, pauta nova do vigia em 31/12 (ESTRATEGIA.md seção 5, linha 06/01). Capa com mascote (mascote-coelho.jpg). EXCEÇÃO DO CTA, para o revisor: este post não tem produto, não tem 'Teste 7 dias com garantia' nem 'link na bio', de propósito. O CTA é o comentário (pergunta no fim da legenda), porque é post de comunidade e fica entre dois posts com CTA de teste (shopee-x-ml 05/01 e mito-ban 07/01); repetir o CTA de teste colaria os três. Gancho da pauta tinha 10 palavras ('Ontem todo grupo...'); tirei 'Ontem' da capa para caber no limite de 9 e a legenda usa cena genérica ('meio-dia de terça'), não relato em primeira pessoa, por sugestão do revisor. Sem número nem fonte: 'três grupos' é a cena, não estatística (base: gancho 28 e seção 1.6 da PESQUISA-PUBLICO, percepção 'todo mundo posta a mesma oferta na mesma hora'). Não cita último clique nem cookie, nem horário de envio, nem curadoria do próprio grupo. Nada de Natal ou Ano Novo.",
+  "legenda": "todo grupo de achadinhos postou a mesma air fryer.\n\nmeio-dia de terça: abre três grupos e é a mesma air fryer, mesmo cupom, mesma foto, mesmo minuto.\n\nquem tá nos três viu a mesma oferta três vezes e clicou num link só.\n\nfaz parte. todo mundo garimpa nos mesmos lugares, então a oferta boa aparece pra todo mundo junto.\n\nconta aqui nos comentários: qual produto você viu em todos os grupos essa semana? 👇",
+  "hashtags": [
+    "achadinhos",
+    "achadinhosshopee",
+    "grupodeofertas",
+    "grupodeachadinhos",
+    "afiliadashopee"
+  ],
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Todo grupo de achadinhos postou *a mesma air fryer*.",
+      "sub": "No meu, no seu e no da vizinha. No mesmo minuto.",
+      "mascote": true
+    }
+  ],
+  "imagens": [
+    "slide-01.jpg"
+  ],
+  "tema_usado": "padrao",
+  "revisao": "aprovado na revisão de marca 31/12 10:38 (agente separado); espera o Edu"
+}

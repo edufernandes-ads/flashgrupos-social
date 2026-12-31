@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 30/12/2026 21:40 (fila de 31/12 a 06/01 conferida: 31/12, 03, 04 e 05/01 com imagens e revisão; 01/01 sexta, 02/01 sábado e 06/01 quarta sem post pelo calendário; nada aprovado ainda. O cortamos-em-2026 (28/12) foi remarcado para seg 04/01 19h com 3 trocas de texto. O link-espalhado (11/01) e o nota-por-marca (13/01) foram atualizados para janeiro e entraram na lista. O grupo-de-robo (29/12) e o meta-2027 (30/12) não saíram por falta de aprovação e do IG_TOKEN. O próximo é amanhã, qui 31/12 10:00, primeira-oferta-2027: só sai se você disser "aprovado 31/12" e o IG_TOKEN estiver configurado).
+Atualizado: 31/12/2026 10:40 (fila de 31/12 a 06/01 conferida: 03, 04, 05 e 06/01 com imagens e revisão; 01/01 sexta e 02/01 sábado sem post pelo calendário; nada aprovado ainda. Novo: qua 06/01 12:00, mesma-air-fryer (Humor, sem produto, CTA é o comentário), pauta do estrategia-calendario, copy, render no tema padrao e revisão de marca separada aprovada nesta rodada. O primeira-oferta-2027 (31/12 10:00) passou da hora sem aprovação e sem IG_TOKEN; o grupo-de-robo (29/12) e o meta-2027 (30/12) também não saíram. O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
 
 ## 29/12 ter 19:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (remarcado de 09/12 em 11/12, não saiu por falta de aprovação; texto igual)
 - Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
@@ -60,6 +60,13 @@ Imagens re-renderizadas no tema padrao em 21/12 10:40 (estavam com a arte de Nat
 - Slide 6: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
 - Legenda: Shopee ou Mercado Livre no grupo de achadinhos? coloquei lado a lado e a minha resposta é: as duas. / Shopee: mais de 5 milhões de afiliados e pedidos via afiliados mais de 200% maiores em abril/2026 contra abril/2025 (dados da empresa, no O Povo). ticket baixo e datas duplas todo mês. / Mercado Livre: programa de afiliados cresceu 342% em 2025, comissão de até 16% conforme a categoria e frete grátis a partir de R$ 19 (Exame). / juntas, uma cobre a outra. o Flash Grupos monta ofertas das duas com o seu link e cupom, dos grupos de monitoramento que você escolher. / qual vende mais no seu? comenta Shopee ou ML. e se quiser as duas no automático, testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #achadinhosshopee #afiliadomercadolivre #mercadolivre #grupodeachadinhos #flashgrupos
+
+## 06/01 qua 12:00  ·  imagem  ·  posts/2027-01-06-mesma-air-fryer
+Rascunho novo de 31/12 10:30 (pauta do estrategia-calendario, copy, render no tema padrao, revisão de marca separada aprovada). Sem produto e sem "link na bio" de propósito: fica entre dois posts com CTA de teste (05 e 07/01); o CTA é a pergunta nos comentários.
+- Imagem: Todo grupo de achadinhos postou a mesma air fryer. | No meu, no seu e no da vizinha. No mesmo minuto.
+- Legenda: todo grupo de achadinhos postou a mesma air fryer. / meio-dia de terça: abre três grupos e é a mesma air fryer, mesmo cupom, mesma foto, mesmo minuto. / quem tá nos três viu a mesma oferta três vezes e clicou num link só. / faz parte. todo mundo garimpa nos mesmos lugares, então a oferta boa aparece pra todo mundo junto. / conta aqui nos comentários: qual produto você viu em todos os grupos essa semana? 👇
+- Hashtags: #achadinhos #achadinhosshopee #grupodeofertas #grupodeachadinhos #afiliadashopee
+- Nota do revisor: pode puxar comentários do tipo "é tudo robô"; vale ficar de olho nas respostas.
 
 ## 07/01 qui 09:00  ·  carrossel  ·  posts/2026-11-12-mito-ban (remarcado de 03/12 e de 13/12)
 Remarcado em 15/12 21:30 pelo estrategia-calendario (venceu em 13/12 sem aprovação; texto igual). Não foi para 28/12 para não juntar 3 dias de venda (27, 28 e 29/12) nem colar com o grupo-de-robo de 29/12, de mesma estrutura.
