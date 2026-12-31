@@ -4,12 +4,12 @@
   "formato": "carrossel",
   "tema": "auto",
   "aprovado": false,
-  "pauta": "Produto (redirecionador), conceito B. Junção revisada das versões v1 e v2 pelo Social media revisor: segunda depois do 12.12, o link do grupo 1 lotado ficou espalhado na bio, no Reel, no anúncio e no status. Um link fixo com fila de grupos manda quem clica para o próximo com vaga. Tela: redirecionadores.jpg, só a tabela da fila, sem citar número dela no texto.",
+  "pauta": "Produto (redirecionador), conceito B. Junção revisada das versões v1 e v2 pelo Social media revisor: segunda de janeiro, depois das festas de fim de ano, o link do grupo 1 lotado ficou espalhado na bio, no Reel, no anúncio e no status. Um link fixo com fila de grupos manda quem clica para o próximo com vaga. Tela: redirecionadores.jpg, só a tabela da fila, sem citar número dela no texto.",
   "slides": [
     {
       "tipo": "capa",
       "titulo": "Um link só, *mesmo com o grupo 1 lotado*.",
-      "sub": "O grupo 1 lotou no 12.12. E o link dele ainda está por aí.",
+      "sub": "O grupo 1 lotou nas festas. E o link dele ainda está por aí.",
       "mascote": true
     },
     {
@@ -42,14 +42,14 @@
     {
       "tipo": "cta",
       "titulo": "Teste 7 dias com garantia: *link na bio*.",
-      "sub": "Monta a fila de grupos antes do Natal. Sem fidelidade.",
+      "sub": "Monta a fila de grupos antes do próximo lotar. Sem fidelidade.",
       "botao": "Link na bio"
     }
   ],
-  "legenda": "o grupo 1 lotou no 12.12, mas o link dele ficou espalhado por aí.\n\nsegunda à noite você já abriu o grupo 2. só que o link do 1 continua na bio, no Reel que manda pra bio, no anúncio no ar e no status que a amiga repostou.\n\ne Reel virou rotina: desde 01/07/2026 afiliada Shopee pode marcar produto em Reels e Feed do Instagram (fonte: Mobile Time). a marcação leva pra Shopee, mas o vídeo antigo segue rodando e falando \"link na bio\". quem clica na bio dá de cara com grupo cheio.\n\nno redirecionador do Flash Grupos você usa um link fixo com uma fila de grupos. põe uma vez na bio, no anúncio e no status. encheu um, quem clica entra no próximo.\n\nmonta a fila antes do Natal 🎄\n\nteste 7 dias com garantia: link na bio",
+  "legenda": "o grupo 1 lotou nas festas de fim de ano, mas o link dele ficou espalhado por aí.\n\nsegunda à noite você já abriu o grupo 2. só que o link do 1 continua na bio, no Reel que manda pra bio, no anúncio no ar e no status que a amiga repostou.\n\ne Reel virou rotina: desde 01/07/2026 afiliada Shopee pode marcar produto em Reels e Feed do Instagram (fonte: Mobile Time). a marcação leva pra Shopee, mas o vídeo antigo segue rodando e falando \"link na bio\". quem clica na bio dá de cara com grupo cheio.\n\nno redirecionador do Flash Grupos você usa um link fixo com uma fila de grupos. põe uma vez na bio, no anúncio e no status. encheu um, quem clica entra no próximo.\n\nmonta a fila antes do próximo grupo lotar.\n\nteste 7 dias com garantia: link na bio",
   "hashtags": [
     "achadinhos",
-    "1212shopee",
+    "achadinhosshopee",
     "grupodeachadinhos",
     "gruposdewhatsapp",
     "flashgrupos"
@@ -61,5 +61,6 @@
     "slide-04.jpg",
     "slide-05.jpg"
   ],
-  "tema_usado": "padrao"
+  "tema_usado": "padrao",
+  "revisao": "30/12 21:40 copy: tirado 12.12 e Natal (capa sub, CTA sub, legenda, pauta), hashtag 1212shopee virou achadinhosshopee; slides 1 e 5 mudaram; precisa re-render no tema padrao e nova revisão de marca | 30/12 21:45 revisão de marca (agente separado): APROVADO. Sem 12.12 e Natal nos slides e na legenda; tema padrao, só o coelho, nada cortado ou sobreposto; tela redirecionadores.jpg de brand/assets; produto só no slide 4 (CTA no 5); número da legenda com fonte (Mobile Time); 5 hashtags da lista; 0 emoji; sem travessão. Atenção do calendário: 19/01 (custo-por-quem-ficou) também é complemento para quem anuncia, 8 dias depois; aceitável."
 }

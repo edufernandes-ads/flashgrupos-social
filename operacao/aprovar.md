@@ -2,18 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 30/12/2026 10:40 (fila de 30/12 a 05/01 conferida: 30 e 31/12, 03 e 05/01 com imagens e revisão, 01/01 sexta, 02/01 sábado e 04/01 segunda sem post pelo calendário; nada aprovado ainda. O qual-nicho-vende (27/12) foi remarcado para qui 28/01 9h com 3 trocas de texto. O cortamos-em-2026 (28/12) e o grupo-de-robo (29/12) não saíram por falta de aprovação e do IG_TOKEN; ganham nova data se passarem 2 dias. O próximo é hoje, qua 30/12 12:00, meta-2027: só sai se você disser "aprovado 30/12" e o IG_TOKEN estiver configurado).
-
-## 28/12 seg 19:00  ·  carrossel  ·  posts/2026-12-28-cortamos-em-2026
-Pauta nova de 17/12 10:30 (bastidor sem produto, no lugar do painel-em-2026 reprovado 2 vezes); copy + render natal + revisão de marca separada aprovou. Atenção: o slide 1 conta que a primeira leva de posts foi reprovada em novembro (seu nome não aparece); se não quiser expor isso, diga e trocamos.
-- Slide 1: O que a gente cortou dos posts em 2026. | Bastidor de fim de ano: regras que nasceram de post reprovado.
-- Slide 2: 1. Cara de página de vendas. | Em novembro a primeira leva voltou inteira: parece página de vendas. Refizemos com as dores de quem tem grupo.
-- Slide 3: 2. Promessa de ganho. | Aqui não tem "fature 10 mil". Comissão muda com o produto e a época. Ninguém garante isso por você.
-- Slide 4: 3. Número sem fonte. | Apareceu porcentagem num post, a fonte vai junto, no slide ou na legenda. Sem fonte, o número fica de fora.
-- Slide 5: 4. Produto em todo slide. | Regra da casa: ele aparece no máximo uma vez. O resto é pra você levar pro seu grupo.
-- Slide 6: Em 2027, a mesma régua. | Conta no direct o que você quer ver aqui. Teste 7 dias com garantia: link na bio. | Link na bio
-- Legenda: bastidor de fim de ano: o que a gente cortou dos posts daqui em 2026. / em novembro a primeira leva voltou inteira com um recado: parece página de vendas. refizemos com as dores de quem tem grupo. / nada de "fature 10 mil". comissão muda com produto e época. / número só com fonte junto. / o produto aparece no máximo uma vez por post. / vale pra mensagem do seu grupo também: menos anúncio, mais conversa de quem usa. / conta no direct o que você quer ver aqui em 2027 🎄 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #grupodeofertas #grupodeachadinhos #flashgrupos #blacknatalina
+Atualizado: 30/12/2026 21:40 (fila de 31/12 a 06/01 conferida: 31/12, 03, 04 e 05/01 com imagens e revisão; 01/01 sexta, 02/01 sábado e 06/01 quarta sem post pelo calendário; nada aprovado ainda. O cortamos-em-2026 (28/12) foi remarcado para seg 04/01 19h com 3 trocas de texto. O link-espalhado (11/01) e o nota-por-marca (13/01) foram atualizados para janeiro e entraram na lista. O grupo-de-robo (29/12) e o meta-2027 (30/12) não saíram por falta de aprovação e do IG_TOKEN. O próximo é amanhã, qui 31/12 10:00, primeira-oferta-2027: só sai se você disser "aprovado 31/12" e o IG_TOKEN estiver configurado).
 
 ## 29/12 ter 19:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (remarcado de 09/12 em 11/12, não saiu por falta de aprovação; texto igual)
 - Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
@@ -50,6 +39,17 @@ Rascunho novo de 21/12 10:30 (pauta do estrategia-calendario, copy, render no te
 - Legenda: domingo, 3 de janeiro. a descrição do grupo ainda diz "ofertas de Natal" e amanhã a rotina volta. / 3 ajustes pra fazer hoje à noite: / nicho: sai panetone, entra ventilador, férias e material escolar / grupo: descrição, foto e fixada com cara de janeiro / horário: a melhor oferta num horário novo por 2 semanas, e compara os cliques / até o Dia do Consumidor, em março, dá tempo de chegar com o grupo arrumado. / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #grupodeofertas #grupodeachadinhos #afiliadashopee #flashgrupos
 
+## 04/01 seg 19:00  ·  carrossel  ·  posts/2026-12-28-cortamos-em-2026 (remarcado de 28/12 em 30/12, não saiu por falta de aprovação)
+Remarcado em 30/12 21:30 pelo estrategia-calendario. Trocas para janeiro: capa "Bastidor de 2026" (era "de fim de ano"), legenda sem 🎄, #blacknatalina virou #marketingdeafiliados; re-render no tema padrao; revisão de marca separada aprovou na 2ª revisão. Atenção: o slide 2 conta que a primeira leva de posts foi reprovada em novembro (seu nome não aparece); se não quiser expor isso, diga e trocamos.
+- Slide 1: O que a gente cortou dos posts em 2026. | Bastidor de 2026: regras que nasceram de post reprovado.
+- Slide 2: 1. Cara de página de vendas. | Em novembro a primeira leva voltou inteira: parece página de vendas. Refizemos com as dores de quem tem grupo.
+- Slide 3: 2. Promessa de ganho. | Aqui não tem "fature 10 mil". Comissão muda com o produto e a época. Ninguém garante isso por você.
+- Slide 4: 3. Número sem fonte. | Apareceu porcentagem num post, a fonte vai junto, no slide ou na legenda. Sem fonte, o número fica de fora.
+- Slide 5: 4. Produto em todo slide. | Regra da casa: ele aparece no máximo uma vez. O resto é pra você levar pro seu grupo.
+- Slide 6: Em 2027, a mesma régua. | Conta no direct o que você quer ver aqui. Teste 7 dias com garantia: link na bio. | Link na bio
+- Legenda: bastidor: o que a gente cortou dos posts daqui em 2026. / em novembro a primeira leva voltou inteira com um recado: parece página de vendas. refizemos com as dores de quem tem grupo. / nada de "fature 10 mil". comissão muda com produto e época. / número só com fonte junto. / o produto aparece no máximo uma vez por post. / vale pra mensagem do seu grupo também: menos anúncio, mais conversa de quem usa. / conta no direct o que você quer ver aqui em 2027 / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #grupodeofertas #grupodeachadinhos #flashgrupos #marketingdeafiliados
+
 ## 05/01 ter 19:00  ·  carrossel  ·  posts/2026-11-17-shopee-x-ml (remarcado de 10/12 em 12/12, não saiu por falta de aprovação; texto igual)
 Imagens re-renderizadas no tema padrao em 21/12 10:40 (estavam com a arte de Natal); revisão de marca conferiu o render. Nota do revisor: slide 3 cita "Datas duplas: 11.11, 12.12", já passadas em janeiro (não reprova).
 - Slide 1: Shopee e Mercado Livre: o melhor das duas. | No mesmo grupo. Coloquei lado a lado.
@@ -75,6 +75,28 @@ Remarcado em 15/12 21:30 pelo estrategia-calendario (venceu em 13/12 sem aprova�
 - Hashtags: #whatsapp #gruposdewhatsapp #grupodeachadinhos #grupodeofertas #flashgrupos
 - Nota do revisor: corrigido nesta rodada (capa "Número mais protegido", slide 7 e legenda deixam claro que nenhuma ferramenta garante que o número nunca caia).
 
+## 11/01 seg 19:00  ·  carrossel  ·  posts/2026-12-14-link-espalhado (remarcado de 14/12 em 16/12)
+Post de venda que já passou pelo processo do EQUIPE.md (2 conceitos, junção revisada). Em 30/12 21:30: só trocas de data, tirado 12.12 e Natal (capa, CTA, legenda), #1212shopee virou #achadinhosshopee; re-render no tema padrao; revisão de marca separada aprovou.
+- Slide 1: Um link só, mesmo com o grupo 1 lotado. | O grupo 1 lotou nas festas. E o link dele ainda está por aí.
+- Slide 2: Você abriu o grupo 2. O link do 1 ficou: | Bio do Instagram; Reel que manda pra bio; Anúncio no ar; Status que a amiga repostou
+- Slide 3: O Reel não sabe que o grupo lotou. | Vídeo antigo segue pedindo "link na bio". E a bio ainda leva pro grupo 1, cheio.
+- Slide 4: Redirecionador do Flash Grupos: um link fixo. | Põe uma vez na bio, no anúncio e no status. Grupo encheu, quem clica entra no próximo.
+- Slide 5: Teste 7 dias com garantia: link na bio. | Monta a fila de grupos antes do próximo lotar. Sem fidelidade. | Link na bio
+- Legenda: o grupo 1 lotou nas festas de fim de ano, mas o link dele ficou espalhado por aí. / segunda à noite você já abriu o grupo 2. só que o link do 1 continua na bio, no Reel que manda pra bio, no anúncio no ar e no status que a amiga repostou. / e Reel virou rotina: desde 01/07/2026 afiliada Shopee pode marcar produto em Reels e Feed do Instagram (fonte: Mobile Time). a marcação leva pra Shopee, mas o vídeo antigo segue rodando e falando "link na bio". quem clica na bio dá de cara com grupo cheio. / no redirecionador do Flash Grupos você usa um link fixo com uma fila de grupos. põe uma vez na bio, no anúncio e no status. encheu um, quem clica entra no próximo. / monta a fila antes do próximo grupo lotar. / teste 7 dias com garantia: link na bio
+- Hashtags: #achadinhos #achadinhosshopee #grupodeachadinhos #gruposdewhatsapp #flashgrupos
+
+## 13/01 qua 12:00  ·  carrossel  ·  posts/2026-11-16-nota-por-marca (remarcado de 16/12 em 21/12)
+Em 30/12 21:30: slide 5 "Antes de fechar o ano" virou "Para organizar 2027"; re-render no tema padrao; revisão de marca separada aprovou.
+- Slide 1: Comissão extra de marca: receba certinho. | O que mudou em agosto, em 1 minuto.
+- Slide 2: A Shopee continua pagando. | Ela diz que não vai reter nem atrasar pagamento por causa da mudança. O que mudou foi a nota.
+- Slide 3: O que mudou em 1º de agosto. | A comissão extra paga por marcas ganhou modelo fiscal próprio. PJ emite uma NFS-e por marca.
+- Slide 4: Pessoa física ou PJ? | Pessoa física: RPA e IR com cada marca | Empresa (PJ): Uma NFS-e por marca; MEI não serve, dizem contadores
+- Slide 5: Para organizar 2027 | Liste as marcas que pagaram extra; Leve a lista ao seu contador; Pergunte se vale sair do MEI
+- Slide 6: Menos hora postando, mais hora para organizar. | O Flash Grupos manda as ofertas com o seu link e cupom. Sobra tempo para a empresa.
+- Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sobre a nota, confirme com o seu contador. | Começar pelo link na bio
+- Legenda: a comissão extra de marca na Shopee continua caindo na conta. o que mudou foi a nota. / desde 01/08/2026 essa comissão extra tem um modelo fiscal próprio: quem é PJ emite uma NFS-e para cada marca que pagou extra, e quem é pessoa física resolve RPA e imposto de renda com cada marca. segundo os contadores, MEI não serve para essa atividade. a Shopee diz que não vai reter nem atrasar pagamento por causa disso. / fontes: DRE Contábil e Actana. / não sou contador: leva isso pro seu antes de decidir. e se o tempo anda curto, o Flash Grupos posta as ofertas por você e sobra hora para organizar a parte de empresa. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #afiliadoshopee #marketingdeafiliados #afiliadainiciante #shopee #flashgrupos
+
 ## 24/01 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu (remarcado de 20/12 em 22/12, não saiu por falta de aprovação; texto igual)
 Remarcado de 30/11 e de 20/12 (não saiu sem aprovação nas duas datas); re-render no tema natal em 02/12 21:40, revisão de marca aprovou. Em 22/12 21:30 ganhou 24/01 dom 20:00 (primeiro dia livre fora de sex/sáb que não cola com shopee-x-ml de 05/01 e nota-por-marca de 13/01, também de comissão). Re-render no tema padrao em 23/12 10:30, revisão de marca separada aprovou (sem nada de Natal, nenhum slide cortado).
 - Slide 1: Os mesmos 3% de comissão. R$ 0,90 ou R$ 9. | A diferença está no produto que você escolhe.
@@ -98,11 +120,9 @@ Remarcado em 30/12 10:30 para 28/01 9h (venceu em 27/12 sem aprovação); trocas
 - Hashtags: #achadinhos #afiliadoshopee #afiliadomercadolivre #grupodeachadinhos #gruposdewhatsapp
 
 ## Fora da lista por enquanto
-- 13/01 12:00 posts/2026-11-16-nota-por-marca: remarcado de 16/12 em 21/12 10:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o slide 5 "Antes de fechar o ano" (errado em janeiro), re-render no tema padrao e nova revisão.
 - 21/01 09:00 posts/2026-12-17-duvidas-do-direct: remarcado de 17/12 em 21/12 10:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de tirar 🎄 e #blacknatalina da legenda, reescrever o slide 5 (repete quase igual o slide 4 do fixado 2), re-render no tema padrao e nova revisão. Conta como venda: processo do EQUIPE.md.
 - 19/01 19:00 posts/2026-12-15-custo-por-quem-ficou: remarcado de 15/12 em 17/12 21:40 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1 "anúncio do 12.12", slide 2 e slide 6 "Natal", legenda com 12.12 e Natal), re-render no tema padrao e nova revisão.
 - 28/12 19:00 posts/2026-12-28-painel-em-2026: arquivado em 17/12 10:40 (reprovado 2 vezes na revisão em 14/12; substituído por posts/2026-12-28-cortamos-em-2026).
-- 11/01 19:00 posts/2026-12-14-link-espalhado: remarcado de 14/12 em 16/12 21:35 (vencido há mais de 2 dias, sem aprovação). Volta para a lista depois de ajustar o texto (slide 1, slide 5, legenda e #1212shopee ainda falam do 12.12 e do Natal), re-render no tema padrao e nova revisão. Post de venda: processo obrigatório do EQUIPE.md.
 - 12/12 09:00 posts/2026-12-12-1212-no-ritmo: arquivado em 14/12 10:40 (post de data do 12.12 vencido há mais de 2 dias, sem aprovação).
 - 08/12 19:00 (arte removida em 30/12): arquivado em 10/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12: "12.12 chegando" e #1212shopee).
 - 06/12 20:00 posts/2026-12-01-dezembro-no-celular: arquivado em 09/12 21:40 (vencido há mais de 2 dias, sem aprovação; texto preso ao 12.12 e sem dia livre antes de 12/12. Se o Edu quiser aproveitar, a vaga é 23/12 12:00 tirando o 12.12 da capa, do slide 2 e da legenda).

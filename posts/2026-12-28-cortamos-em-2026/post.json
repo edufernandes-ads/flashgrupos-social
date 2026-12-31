@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-28",
+  "data": "2027-01-04",
   "hora": "19:00",
   "formato": "carrossel",
   "tema": "auto",
@@ -9,7 +9,7 @@
     {
       "tipo": "capa",
       "titulo": "O que a gente cortou *dos posts em 2026*.",
-      "sub": "Bastidor de fim de ano: regras que nasceram de post reprovado.",
+      "sub": "Bastidor de 2026: regras que nasceram de post reprovado.",
       "mascote": true
     },
     {
@@ -43,13 +43,13 @@
       "botao": "Link na bio"
     }
   ],
-  "legenda": "bastidor de fim de ano: o que a gente cortou dos posts daqui em 2026.\n\nem novembro a primeira leva voltou inteira com um recado: parece página de vendas. refizemos com as dores de quem tem grupo.\nnada de \"fature 10 mil\". comissão muda com produto e época.\nnúmero só com fonte junto.\no produto aparece no máximo uma vez por post.\n\nvale pra mensagem do seu grupo também: menos anúncio, mais conversa de quem usa.\nconta no direct o que você quer ver aqui em 2027 🎄\n\nteste 7 dias com garantia: link na bio",
+  "legenda": "bastidor: o que a gente cortou dos posts daqui em 2026.\n\nem novembro a primeira leva voltou inteira com um recado: parece página de vendas. refizemos com as dores de quem tem grupo.\nnada de \"fature 10 mil\". comissão muda com produto e época.\nnúmero só com fonte junto.\no produto aparece no máximo uma vez por post.\n\nvale pra mensagem do seu grupo também: menos anúncio, mais conversa de quem usa.\nconta no direct o que você quer ver aqui em 2027\n\nteste 7 dias com garantia: link na bio",
   "hashtags": [
     "achadinhos",
     "grupodeofertas",
     "grupodeachadinhos",
     "flashgrupos",
-    "blacknatalina"
+    "marketingdeafiliados"
   ],
   "imagens": [
     "slide-01.jpg",
@@ -60,5 +60,5 @@
     "slide-06.jpg"
   ],
   "tema_usado": "padrao",
-  "revisao": "aprovado na revisão de marca 17/12 10:36 (agente separado); espera o Edu"
+  "revisao": "aprovado na revisão de marca 17/12 10:36 (agente separado); espera o Edu | 30/12 21:40 vigia: remarcado de 28/12 para 04/01 19:00 (estrategia-calendario); legenda sem 🎄 e \"bastidor de fim de ano\" virou \"bastidor\"; #blacknatalina trocada por #afiliadashopee; slides sem mudança. | 30/12 21:45 revisão de marca (agente separado): REPROVADO (item 10 coerência e item 9 tema da data). Slide 1, sub \"Bastidor de fim de ano: regras que nasceram de post reprovado.\" fica velho em 04/01 e contradiz a legenda, que já trocou \"bastidor de fim de ano\" por \"bastidor\". Correção: sub do slide 1 vira \"Bastidor de 2026: regras que nasceram de post reprovado.\" e re-render só do slide 1 (design-render). CTA \"Em 2027, a mesma régua\" vale em janeiro, manter. Resto ok: sem travessão, sem promessa, sem produto fora do CTA, tema padrao, só o coelho, nada cortado. Sugestão: o conjunto de hashtags é idêntico ao do planeje-janeiro de 03/01 (dia anterior); trocar #afiliadashopee por #marketingdeafiliados. | 30/12 21:50 vigia: capa sub virou \"Bastidor de 2026: regras que nasceram de post reprovado.\" e #afiliadashopee virou #marketingdeafiliados, conforme a revisão; slides re-renderizados. | 30/12 21:55 2ª revisão de marca (agente separado): APROVADO. 6 imagens abertas: nada cortado, sem sobreposição, nenhum slide vazio, só o coelho de moletom roxo (capa e CTA), tema padrao sem Natal. Capa com \"Bastidor de 2026\" coerente com a legenda e com 04/01; CTA \"Em 2027, a mesma régua\" ok em janeiro. Sem travessão, sem promessa (\"fature 10 mil\" aparece só como exemplo do que foi cortado), sem número do Flash Grupos, sem função do painel, produto só no CTA, legenda fala dos mesmos 4 cortes, 5 hashtags da lista e diferente do conjunto de 03/01. Ângulo não repete o planeje-janeiro (03/01) nem o shopee-x-ml (05/01). Espera o Edu."
 }

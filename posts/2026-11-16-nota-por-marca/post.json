@@ -48,7 +48,7 @@
     },
     {
       "tipo": "lista",
-      "titulo": "Antes de fechar o ano",
+      "titulo": "Para organizar 2027",
       "itens": [
         "Liste as marcas que pagaram extra",
         "Leve a lista ao seu contador",
@@ -76,5 +76,7 @@
     "slide-05.jpg",
     "slide-06.jpg",
     "slide-07.jpg"
-  ]
+  ],
+  "aprovado": false,
+  "revisao": "30/12 21:40 copy: slide 5 título \"Antes de fechar o ano\" virou \"Para organizar 2027\"; precisa re-render no tema padrao e nova revisão de marca | 30/12 21:45 revisão de marca (agente separado): APROVADO. Slide 5 \"Para organizar 2027\" re-renderizado e coerente com 13/01; tema padrao, só o coelho, nada cortado; fontes na legenda (DRE Contábil e Actana); produto só no slide 6 (CTA no 7); 5 hashtags da lista; 0 emoji; sem travessão. Não repete o comissao-caiu de 24/01 (lá é comissão extra da loja e ticket, aqui é nota fiscal por marca)."
 }
