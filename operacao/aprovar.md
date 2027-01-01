@@ -2,19 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 31/12/2026 10:40 (fila de 31/12 a 06/01 conferida: 03, 04, 05 e 06/01 com imagens e revisão; 01/01 sexta e 02/01 sábado sem post pelo calendário; nada aprovado ainda. Novo: qua 06/01 12:00, mesma-air-fryer (Humor, sem produto, CTA é o comentário), pauta do estrategia-calendario, copy, render no tema padrao e revisão de marca separada aprovada nesta rodada. O primeira-oferta-2027 (31/12 10:00) passou da hora sem aprovação e sem IG_TOKEN; o grupo-de-robo (29/12) e o meta-2027 (30/12) também não saíram. O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
-
-## 29/12 ter 19:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (remarcado de 09/12 em 11/12, não saiu por falta de aprovação; texto igual)
-- Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
-- Slide 2: Oferta escolhida a dedo. | Produto com boa avaliação e muitas vendas chama mais clique que produto aleatório.
-- Slide 3: Chamada que dá vontade. | Uma frase com o jeito do seu grupo antes do link: urgência, desejo ou humor.
-- Slide 4: Cupom na cara. | O código logo antes do link. Menos passos entre ver a oferta e comprar.
-- Slide 5: Hora certa. | Oferta espaçada, nada de madrugada. Promoção boa chega quando a pessoa está acordada.
-- Slide 6: Você presente. | Uma enquete de vez em quando e resposta para quem pergunta. O grupo percebe.
-- Slide 7: O Flash Grupos ajuda nos quatro primeiros. | Vitrine com comissão e vendas, chamada por IA, cupom e horário certos. O quinto é com você.
-- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
-- Legenda: o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir. / os detalhes que fazem diferença: / oferta escolhida, com avaliação e vendas / uma chamada com o jeito do seu grupo / cupom pronto antes do link / horário certo / você aparecendo de vez em quando, numa enquete ou respondendo dúvida / o Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
-- Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #grupodeachadinhos #blacknatalina
+Atualizado: 31/12/2026 21:40 (fila de 01/01 a 07/01 conferida: 03, 04, 05, 06 e 07/01 com imagens e revisão; 01/01 sexta e 02/01 sábado sem post pelo calendário; nada aprovado ainda. Novo: ter 12/01 19:00, entre-a-mamadeira-e-a-louca (Dor do tempo, sem produto). O grupo-de-robo (29/12) venceu e foi remarcado para qui 14/01 09:00, só com a hashtag de Natal trocada. O meta-2027 (30/12) e o primeira-oferta-2027 (31/12) passaram da hora sem aprovação e sem IG_TOKEN; têm texto da virada do ano e serão arquivados quando passarem de 2 dias. O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
 
 ## 30/12 qua 12:00  ·  imagem  ·  posts/2026-12-30-meta-2027
 Rascunho novo de 16/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
@@ -92,6 +80,17 @@ Post de venda que já passou pelo processo do EQUIPE.md (2 conceitos, junção r
 - Legenda: o grupo 1 lotou nas festas de fim de ano, mas o link dele ficou espalhado por aí. / segunda à noite você já abriu o grupo 2. só que o link do 1 continua na bio, no Reel que manda pra bio, no anúncio no ar e no status que a amiga repostou. / e Reel virou rotina: desde 01/07/2026 afiliada Shopee pode marcar produto em Reels e Feed do Instagram (fonte: Mobile Time). a marcação leva pra Shopee, mas o vídeo antigo segue rodando e falando "link na bio". quem clica na bio dá de cara com grupo cheio. / no redirecionador do Flash Grupos você usa um link fixo com uma fila de grupos. põe uma vez na bio, no anúncio e no status. encheu um, quem clica entra no próximo. / monta a fila antes do próximo grupo lotar. / teste 7 dias com garantia: link na bio
 - Hashtags: #achadinhos #achadinhosshopee #grupodeachadinhos #gruposdewhatsapp #flashgrupos
 
+## 12/01 ter 19:00  ·  carrossel  ·  posts/2027-01-12-entre-a-mamadeira-e-a-louca
+Rascunho novo de 31/12 21:30 (pauta do estrategia-calendario, pilar Dor do tempo, copy, render no tema padrao, revisão de marca separada: aprovado na 2ª revisão, a 1ª reprovou a legenda e as hashtags). Sem produto e sem "link na bio" de propósito, como o 06/01; o CTA é mandar pra amiga e comentar.
+- Slide 1: Seu grupo funciona entre a mamadeira e a louça? | Janeiro, criança em casa e o grupo pedindo oferta do mesmo jeito.
+- Slide 2: Link gerado com uma mão só. | Sete da manhã. Numa mão, o café passando. Na outra, o link da oferta sendo gerado.
+- Slide 3: Já colei nesse grupo? | Alguém chama do quarto e você larga o celular. Volta e não lembra em qual grupo a oferta já foi.
+- Slide 4: O cupom ficou num print perdido. | Fim de tarde na pracinha. O cupom da oferta sumiu na galeria, entre foto das crianças e figurinha.
+- Slide 5: O que mais some é o intervalo. | Aquele tempo entre uma coisa e outra, que era só seu, virou hora de colar link.
+- Slide 6: Manda pra amiga que também posta assim. | Conta aqui: sua oferta sai entre o quê e o quê? | Envia pra uma amiga
+- Legenda: mamadeira numa mão, celular na outra. / janeiro com criança em casa e o grupo de achadinhos pedindo oferta do mesmo jeito. / de manhã o link sai com uma mão só. no meio da manhã alguém chama, você larga o celular e volta sem saber em qual grupo já colou. / à tarde, na pracinha, o cupom tá num print perdido na galeria. e se você para de colar link grupo por grupo, o grupo esfria. / quem é afiliada Shopee e posta de casa conhece esse tempo espremido entre uma coisa e outra. / a sua oferta sai entre o quê e o quê? conta aqui embaixo e manda pra amiga que também posta assim 💜
+- Hashtags: #achadinhos #achadinhosshopee #achadinhosdodia #afiliadashopee #grupodeachadinhos
+
 ## 13/01 qua 12:00  ·  carrossel  ·  posts/2026-11-16-nota-por-marca (remarcado de 16/12 em 21/12)
 Em 30/12 21:30: slide 5 "Antes de fechar o ano" virou "Para organizar 2027"; re-render no tema padrao; revisão de marca separada aprovou.
 - Slide 1: Comissão extra de marca: receba certinho. | O que mudou em agosto, em 1 minuto.
@@ -103,6 +102,19 @@ Em 30/12 21:30: slide 5 "Antes de fechar o ano" virou "Para organizar 2027"; re-
 - Slide 7: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sobre a nota, confirme com o seu contador. | Começar pelo link na bio
 - Legenda: a comissão extra de marca na Shopee continua caindo na conta. o que mudou foi a nota. / desde 01/08/2026 essa comissão extra tem um modelo fiscal próprio: quem é PJ emite uma NFS-e para cada marca que pagou extra, e quem é pessoa física resolve RPA e imposto de renda com cada marca. segundo os contadores, MEI não serve para essa atividade. a Shopee diz que não vai reter nem atrasar pagamento por causa disso. / fontes: DRE Contábil e Actana. / não sou contador: leva isso pro seu antes de decidir. e se o tempo anda curto, o Flash Grupos posta as ofertas por você e sobra hora para organizar a parte de empresa. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
 - Hashtags: #afiliadoshopee #marketingdeafiliados #afiliadainiciante #shopee #flashgrupos
+
+## 14/01 qui 09:00  ·  carrossel  ·  posts/2026-11-18-grupo-de-robo (remarcado de 09/12 e de 29/12, não saiu por falta de aprovação)
+Remarcado em 31/12 21:30 pelo estrategia-calendario (vencido há mais de 2 dias). Só mudou a hashtag #blacknatalina, trocada por #gruposdewhatsapp; revisão de marca separada aprovou de novo. Nota do revisor: o slide 5 fala do mesmo que o slide 5 do mito-ban (07/01).
+- Slide 1: O que faz um grupo de ofertas vender mais. | 5 detalhes que quem está no grupo sente.
+- Slide 2: Oferta escolhida a dedo. | Produto com boa avaliação e muitas vendas chama mais clique que produto aleatório.
+- Slide 3: Chamada que dá vontade. | Uma frase com o jeito do seu grupo antes do link: urgência, desejo ou humor.
+- Slide 4: Cupom na cara. | O código logo antes do link. Menos passos entre ver a oferta e comprar.
+- Slide 5: Hora certa. | Oferta espaçada, nada de madrugada. Promoção boa chega quando a pessoa está acordada.
+- Slide 6: Você presente. | Uma enquete de vez em quando e resposta para quem pergunta. O grupo percebe.
+- Slide 7: O Flash Grupos ajuda nos quatro primeiros. | Vitrine com comissão e vendas, chamada por IA, cupom e horário certos. O quinto é com você.
+- Slide 8: Testa 7 dias no seu grupo. | Não gostou, devolvemos seu dinheiro. Sem fidelidade. | Começar pelo link na bio
+- Legenda: o grupo que vende não é o que manda mais link. é o que a pessoa tem vontade de abrir. / os detalhes que fazem diferença: / oferta escolhida, com avaliação e vendas / uma chamada com o jeito do seu grupo / cupom pronto antes do link / horário certo / você aparecendo de vez em quando, numa enquete ou respondendo dúvida / o Flash Grupos ajuda nos quatro primeiros: vitrine com comissão e vendas, chamada escrita por IA no estilo que você escolher (Padrão, Urgência, Desejo, Humor), cupom no lugar e envio das 9h às 21h. o quinto é com você. / testa 7 dias no seu grupo. não gostou, devolvemos seu dinheiro. / link na bio
+- Hashtags: #achadinhos #grupodeofertas #achadinhosshopee #grupodeachadinhos #gruposdewhatsapp
 
 ## 24/01 dom 20:00  ·  carrossel  ·  posts/2026-11-09-comissao-caiu (remarcado de 20/12 em 22/12, não saiu por falta de aprovação; texto igual)
 Remarcado de 30/11 e de 20/12 (não saiu sem aprovação nas duas datas); re-render no tema natal em 02/12 21:40, revisão de marca aprovou. Em 22/12 21:30 ganhou 24/01 dom 20:00 (primeiro dia livre fora de sex/sáb que não cola com shopee-x-ml de 05/01 e nota-por-marca de 13/01, também de comissão). Re-render no tema padrao em 23/12 10:30, revisão de marca separada aprovou (sem nada de Natal, nenhum slide cortado).

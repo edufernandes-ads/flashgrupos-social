@@ -1,0 +1,60 @@
+{
+  "data": "2027-01-12",
+  "hora": "19:00",
+  "formato": "carrossel",
+  "tema": "padrao",
+  "aprovado": false,
+  "pauta": "Dor do tempo (identificação e envio por DM), carrossel 6, terça 19:00, pauta do estrategia-calendario de 31/12 21:30 (PAUTA.md da pasta). Base: gancho 37 e seção 2 da PESQUISA-PUBLICO (percepção: trabalhar de casa cuidando dos filhos, mandando oferta entre uma tarefa e outra). Escrito em segunda pessoa, sem relato inventado. EXCEÇÃO DO CTA, para o revisor: sem slide de produto, sem 'Teste 7 dias' e sem 'link na bio', de propósito (mesma exceção do mesma-air-fryer de 06/01): fica entre link-espalhado (11/01) e nota-por-marca (13/01), que têm produto. O CTA é compartilhar e comentar; o botão do slide 6 foi preenchido para o render não pôr o padrão 'Teste 7 dias'. Sem número, sem fonte a citar, sem função do painel. Janeiro e criança em casa aparecem sem data. Capa com mascote (mascote-coelho.jpg), nenhuma imagem nova.",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Seu grupo funciona *entre a mamadeira e a louça*?",
+      "sub": "Janeiro, criança em casa e o grupo pedindo oferta do mesmo jeito.",
+      "mascote": true
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Link gerado *com uma mão só*.",
+      "corpo": "Sete da manhã. Numa mão, o café passando. Na outra, o link da oferta sendo gerado."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Já colei *nesse grupo*?",
+      "corpo": "Alguém chama do quarto e você larga o celular. Volta e não lembra em qual grupo a oferta já foi."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O cupom ficou *num print perdido*.",
+      "corpo": "Fim de tarde na pracinha. O cupom da oferta sumiu na galeria, entre foto das crianças e figurinha."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "O que mais some *é o intervalo*.",
+      "corpo": "Aquele tempo entre uma coisa e outra, que era só seu, virou hora de colar link."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Manda pra amiga que *também posta assim*.",
+      "sub": "Conta aqui:\nsua oferta sai entre o quê e o quê?",
+      "botao": "Envia pra uma amiga"
+    }
+  ],
+  "legenda": "mamadeira numa mão, celular na outra.\n\njaneiro com criança em casa e o grupo de achadinhos pedindo oferta do mesmo jeito.\n\nde manhã o link sai com uma mão só. no meio da manhã alguém chama, você larga o celular e volta sem saber em qual grupo já colou.\n\nà tarde, na pracinha, o cupom tá num print perdido na galeria. e se você para de colar link grupo por grupo, o grupo esfria.\n\nquem é afiliada Shopee e posta de casa conhece esse tempo espremido entre uma coisa e outra.\n\na sua oferta sai entre o quê e o quê? conta aqui embaixo e manda pra amiga que também posta assim 💜",
+  "hashtags": [
+    "achadinhos",
+    "achadinhosshopee",
+    "achadinhosdodia",
+    "afiliadashopee",
+    "grupodeachadinhos"
+  ],
+  "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "tema_usado": "padrao",
+  "revisao": "aprovado na 2ª revisão de marca 31/12 21:30 (agente separado; a 1ª reprovou a legenda e as hashtags); espera o Edu"
+}
