@@ -2,7 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 31/12/2026 21:40 (fila de 01/01 a 07/01 conferida: 03, 04, 05, 06 e 07/01 com imagens e revisão; 01/01 sexta e 02/01 sábado sem post pelo calendário; nada aprovado ainda. Novo: ter 12/01 19:00, entre-a-mamadeira-e-a-louca (Dor do tempo, sem produto). O grupo-de-robo (29/12) venceu e foi remarcado para qui 14/01 09:00, só com a hashtag de Natal trocada. O meta-2027 (30/12) e o primeira-oferta-2027 (31/12) passaram da hora sem aprovação e sem IG_TOKEN; têm texto da virada do ano e serão arquivados quando passarem de 2 dias. O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
+Atualizado: 01/01/2027 10:40 (fila de 01/01 a 07/01 conferida: 03, 04, 05, 06 e 07/01 com imagens e revisão; 01/01 sexta e 02/01 sábado sem post pelo calendário; 08 a 14/01 também com rascunho revisado; nada aprovado ainda. O meta-2027 (30/12) e o primeira-oferta-2027 (31/12) passaram da hora sem aprovação e sem IG_TOKEN; têm texto da virada do ano e serão arquivados quando passarem de 2 dias (não precisa aprovar). O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
 
 ## 30/12 qua 12:00  ·  imagem  ·  posts/2026-12-30-meta-2027
 Rascunho novo de 16/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
