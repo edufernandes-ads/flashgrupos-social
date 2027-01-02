@@ -2,13 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 01/01/2027 10:40 (fila de 01/01 a 07/01 conferida: 03, 04, 05, 06 e 07/01 com imagens e revisão; 01/01 sexta e 02/01 sábado sem post pelo calendário; 08 a 14/01 também com rascunho revisado; nada aprovado ainda. O meta-2027 (30/12) e o primeira-oferta-2027 (31/12) passaram da hora sem aprovação e sem IG_TOKEN; têm texto da virada do ano e serão arquivados quando passarem de 2 dias (não precisa aprovar). O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
-
-## 30/12 qua 12:00  ·  imagem  ·  posts/2026-12-30-meta-2027
-Rascunho novo de 16/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
-- Imagem: Meta de 2027: menos celular, mais vida. | Teste 7 dias com garantia: link na bio
-- Legenda: meta de 2027: menos celular, mais vida. / almoço de 30/12 na casa da sogra e você gerando meli.la debaixo da mesa, porque a oferta relâmpago não espera ninguém terminar a farofa. / a lista de metas já tá na porta da geladeira. "menos celular" é sempre a primeira e a que dura menos. / enquanto a farofa passa de mão em mão, o Flash Grupos manda a oferta nos seus grupos já com seu link e seu cupom. / conta aqui qual é a sua meta número 1 pra 2027 🥂 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #afiliadoshopee #achadinhosdodia #grupodeachadinhos #flashgrupos
+Atualizado: 01/01/2027 21:40 (fila de 02/01 a 08/01 conferida: 03, 04, 05, 06 e 07/01 com imagens e revisão; sáb 02/01 e sex 08/01 sem post pelo calendário; 11 a 14/01 também com rascunho revisado; nada aprovado ainda. O meta-2027 (30/12) foi arquivado: texto da virada do ano, passou de 2 dias. O primeira-oferta-2027 (31/12) será arquivado na rodada de amanhã, não precisa aprovar. O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
 
 ## 31/12 qui 10:00  ·  imagem  ·  posts/2026-12-31-primeira-oferta-2027
 Rascunho novo de 17/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
