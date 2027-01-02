@@ -128,7 +128,7 @@ Tema "padrao" (violeta, sem selo de Black Friday) de propósito: ficam fixados d
 | 28/12 | seg | Carrossel 6 (19h) | Bastidores | natal | Não saiu (sem aprovação). Remarcado em 30/12 para 04/01 19h: posts/2026-12-28-cortamos-em-2026: "O que a gente cortou dos posts em 2026." (pauta nova de 17/12, sem produto, só CTA final; substitui posts/2026-12-28-painel-em-2026, arquivado após 2 reprovações em 14/12 por repetir fixado 2 e mito-ban e pôr produto em 4 slides. rascunho revisado em 17/12) |
 | 29/12 | ter | Carrossel 8 (19h) | Educação + produto | natal | EVERGREEN posts/2026-11-18-grupo-de-robo: "O que faz um grupo de ofertas vender mais." (remarcado de 09/12 em 11/12; de 12 a 27/12 não há dia livre fora de sex/sáb; 29/12 fica 2 dias depois do Produto de 27/12. "Planeje janeiro: nichos, grupos e horários." (tela: segmentos.jpg) vira reserva para dom 03/01 20h) |
 | 30/12 | qua | Imagem única (12h) | Dor do tempo | natal | posts/2026-12-30-meta-2027: "Meta de 2027: menos celular, mais vida." (rascunho revisado em 16/12) |
-| 31/12 | qui | Imagem única (10h) | Humor | natal | posts/2026-12-31-primeira-oferta-2027: "Primeira oferta de 2027: saiu enquanto você dormia." (rascunho revisado em 17/12; o gancho antigo "À meia-noite o grupo descansa" foi reprovado na revisão por repetir o 24/12) |
+| 31/12 | qui | Imagem única (10h) | Humor | natal | Não saiu (sem aprovação e sem IG_TOKEN). Arquivado em 02/01 (texto de Réveillon, passou de 2 dias): posts/2026-12-31-primeira-oferta-2027: "Primeira oferta de 2027: saiu enquanto você dormia." (rascunho revisado em 17/12; o gancho antigo "À meia-noite o grupo descansa" foi reprovado na revisão por repetir o 24/12) |
 
 Janeiro 2027 (remarcações):
 

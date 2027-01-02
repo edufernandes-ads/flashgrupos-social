@@ -2,13 +2,7 @@
 
 Mantido pelo vigia (REVISAO-HORA.md, item D). Todos abaixo já passaram pela revisão de marca (agente separado). Do mais próximo ao mais distante. Para aprovar, diga numa sessão do Claude: "aprovado" + as datas (ex.: "aprovado 29/11, 30/11 e 01/12"). Nada sai enquanto o secret IG_TOKEN não estiver configurado no GitHub.
 
-Atualizado: 01/01/2027 21:40 (fila de 02/01 a 08/01 conferida: 03, 04, 05, 06 e 07/01 com imagens e revisão; sáb 02/01 e sex 08/01 sem post pelo calendário; 11 a 14/01 também com rascunho revisado; nada aprovado ainda. O meta-2027 (30/12) foi arquivado: texto da virada do ano, passou de 2 dias. O primeira-oferta-2027 (31/12) será arquivado na rodada de amanhã, não precisa aprovar. O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
-
-## 31/12 qui 10:00  ·  imagem  ·  posts/2026-12-31-primeira-oferta-2027
-Rascunho novo de 17/12 21:30 (copy + render natal + revisão de marca separada, aprovado na 2ª revisão).
-- Imagem: Primeira oferta de 2027: saiu enquanto você dormia. | Feliz ano novo. Teste 7 dias com garantia: link na bio
-- Legenda: 1º de janeiro, 9h e pouco. a casa inteira dormindo, taça na pia, confete no sofá. / no seu grupo a primeira oferta do ano já saiu, com seu link e seu cupom, no horário que você deixou configurado. / você acorda, passa um café e só confere o grupo. / feliz ano novo pra você e pra quem vai acordar tarde com você 🥂 / teste 7 dias com garantia: link na bio
-- Hashtags: #achadinhos #achadinhosshopee #grupodeofertas #grupodeachadinhos #flashgrupos
+Atualizado: 02/01/2027 10:40 (fila de 02/01 a 08/01 conferida: 03, 04, 05, 06 e 07/01 com imagens e revisão; sáb 02/01 e sex 08/01 sem post pelo calendário; 11 a 14/01 também com rascunho revisado; nada aprovado ainda. O primeira-oferta-2027 (31/12) foi arquivado: texto de Réveillon, passou de 2 dias. O próximo é dom 03/01 20:00, planeje-janeiro: só sai se você disser "aprovado 03/01" e o IG_TOKEN estiver configurado).
 
 ## 03/01 dom 20:00  ·  carrossel  ·  posts/2027-01-03-planeje-janeiro
 Rascunho novo de 21/12 10:30 (pauta do estrategia-calendario, copy, render no tema padrao, revisão de marca separada: aprovado na 2ª revisão, a 1ª reprovou a legenda). Observação do revisor: o slide 5 usa a mesma tela de Segmentos do qual-nicho-vende de 27/12, com ângulo diferente.
